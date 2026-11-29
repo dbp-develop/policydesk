@@ -1,5 +1,15 @@
 {
  "member_id": "fed-james-paterson",
  "member_name": "James Paterson",
- "items": []
+ "items": [
+  {
+   "title": "Who is Jess Wilson, Victoria’s new premier?",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287",
+   "published": "2026-11-28",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }

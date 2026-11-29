@@ -3,6 +3,15 @@
  "member_name": "Ben Carroll",
  "items": [
   {
+   "title": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265",
+   "published": "2026-11-28",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  },
+  {
    "title": "Coalition set for a big win in Victorian election as One Nation fades in final polls",
    "source": "The Conversation",
    "url": "https://theconversation.com/coalition-set-for-a-big-win-in-victorian-election-as-one-nation-fades-in-final-polls-297630",
@@ -17,8 +26,8 @@
    "url": "https://theconversation.com/view-from-the-hill-ben-carroll-has-elevated-integrity-in-his-campaign-after-passing-it-by-in-2023-296273",
    "published": "2026-11-24",
    "verified": true,
-   "match_reason": "headline",
-   "licence": "CC BY-ND 4.0"
+   "licence": "CC BY-ND 4.0",
+   "match_reason": "headline"
   }
  ]
 }
