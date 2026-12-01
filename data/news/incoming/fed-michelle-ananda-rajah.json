@@ -1,5 +1,24 @@
 {
  "member_id": "fed-michelle-ananda-rajah",
  "member_name": "Michelle Ananda-Rajah",
- "items": []
+ "items": [
+  {
+   "title": "Ed Husic tells ministers to pull their heads in",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/ed-husic-tells-ministers-to-pull-their-heads-in-297524",
+   "published": "2026-12-01",
+   "verified": true,
+   "match_reason": "headline",
+   "licence": "CC BY-ND 4.0"
+  },
+  {
+   "title": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265",
+   "published": "2026-11-30",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }
