@@ -1,5 +1,15 @@
 {
  "member_id": "fed-david-shoebridge",
  "member_name": "David Shoebridge",
- "items": []
+ "items": [
+  {
+   "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/politics-with-michelle-grattan-david-shoebridge-on-why-urgent-data-centre-moratorium-is-needed-298000",
+   "published": "2026-12-02",
+   "verified": true,
+   "match_reason": "headline",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }

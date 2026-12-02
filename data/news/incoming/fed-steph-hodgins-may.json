@@ -1,5 +1,15 @@
 {
  "member_id": "fed-steph-hodgins-may",
  "member_name": "Steph Hodgins-May",
- "items": []
+ "items": [
+  {
+   "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/politics-with-michelle-grattan-david-shoebridge-on-why-urgent-data-centre-moratorium-is-needed-298000",
+   "published": "2026-12-02",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }
