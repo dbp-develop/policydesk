@@ -13,6 +13,7 @@
 </head>
 <body>
   <a class="skip-link" href="#find-seat">Skip to find my seat</a>
+  <a class="skip-link" href="#compare-seats">Skip to compare seats</a>
   <a class="skip-link" href="#results">Skip to results</a>
 
   <header class="site-header">
@@ -50,6 +51,76 @@
         Lookup data: <a href="https://politicalgadgets.com/electorate_finder/">Political Gadgets</a>
         (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>),
         from AEC federal boundaries and Geoscape state electoral boundaries.</p>
+    </section>
+
+    <section id="compare-seats" class="compare-seats" aria-labelledby="compare-seats-title">
+      <h2 id="compare-seats-title">Compare seats</h2>
+      <p class="compare-seats-lede">Pick two electorates — from the same parliament or different ones — to see current members, party, chamber and official links side by side.</p>
+      <div class="compare-seats-grid">
+        <fieldset class="compare-seat-side" data-side="a">
+          <legend>Seat A</legend>
+          <div class="field">
+            <label for="compare-parliament-a">Parliament</label>
+            <select id="compare-parliament-a" name="compare-parliament-a">
+              <option value="vic">Victoria</option>
+              <option value="federal">Federal (House + Senate)</option>
+              <option value="nsw">New South Wales</option>
+              <option value="qld">Queensland</option>
+              <option value="wa">Western Australia</option>
+              <option value="sa">South Australia</option>
+              <option value="tas">Tasmania</option>
+              <option value="act">Australian Capital Territory</option>
+              <option value="nt">Northern Territory</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-chamber-a">Chamber</label>
+            <select id="compare-chamber-a" name="compare-chamber-a">
+              <option value="lower">Lower house</option>
+              <option value="upper">Upper house</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-seat-a">Seat</label>
+            <select id="compare-seat-a" name="compare-seat-a">
+              <option value="">Choose a seat</option>
+            </select>
+          </div>
+        </fieldset>
+        <fieldset class="compare-seat-side" data-side="b">
+          <legend>Seat B</legend>
+          <div class="field">
+            <label for="compare-parliament-b">Parliament</label>
+            <select id="compare-parliament-b" name="compare-parliament-b">
+              <option value="vic">Victoria</option>
+              <option value="federal">Federal (House + Senate)</option>
+              <option value="nsw">New South Wales</option>
+              <option value="qld">Queensland</option>
+              <option value="wa">Western Australia</option>
+              <option value="sa">South Australia</option>
+              <option value="tas">Tasmania</option>
+              <option value="act">Australian Capital Territory</option>
+              <option value="nt">Northern Territory</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-chamber-b">Chamber</label>
+            <select id="compare-chamber-b" name="compare-chamber-b">
+              <option value="lower">Lower house</option>
+              <option value="upper">Upper house</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-seat-b">Seat</label>
+            <select id="compare-seat-b" name="compare-seat-b">
+              <option value="">Choose a seat</option>
+            </select>
+          </div>
+        </fieldset>
+      </div>
+      <div id="compare-seats-status" class="compare-seats-status" role="status" aria-live="polite"></div>
+      <div id="compare-seats-results" class="compare-seats-results" hidden></div>
+      <p class="compare-seats-note">Facts only from our directory (official parliament member lists). Party is shown as text — no party colours. This is not voting advice.</p>
     </section>
 
     <section class="notice" aria-label="About this data">
@@ -185,5 +256,6 @@
 
   <script src="js/app.js" defer></script>
   <script src="js/find-seat.js" defer></script>
+  <script src="js/compare-seats.js" defer></script>
 </body>
 </html>

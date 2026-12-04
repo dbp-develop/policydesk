@@ -97,7 +97,7 @@ data/boundaries/vic_*.json, federal_*.json, nsw_*.json, qld_districts.json,
 data/seat_lookup/, data/news/, data/photos.json, data/socials_review.json, data/socials.json
 docs/data-sources.md, docs/ROADMAP.md, docs/review/stage{5,6,7,8,9,10,11,12,13}-*.md
 ```
-index.html, css/style.css, js/app.js, js/find-seat.js — list + map + Find my seat
+index.html, css/style.css, js/app.js, js/find-seat.js, js/compare-seats.js — list + map + Find my seat + Compare seats
 
 ## Commands
 ```bash
