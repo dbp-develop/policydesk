@@ -3,21 +3,6 @@
  "note": "Candidates only. Nothing here is shown on the site until the owner approves it.",
  "generated_at": "2026-11-25T03:30:27+00:00",
  "candidates": {
-  "adem-somyurek": {
-   "name": "Adem Somyurek",
-   "wikidata": "https://www.wikidata.org/wiki/Q4682122",
-   "candidates": {
-    "x": {
-     "handle": "AdemSomyurek",
-     "url": "https://x.com/AdemSomyurek"
-    },
-    "facebook": {
-     "handle": "ademsomyurek",
-     "url": "https://www.facebook.com/ademsomyurek"
-    }
-   },
-   "approved": false
-  },
   "aiv-puglielli": {
    "name": "Aiv Puglielli",
    "wikidata": "https://www.wikidata.org/wiki/Q115557735",
@@ -140,17 +125,6 @@
    },
    "approved": false
   },
-  "harriet-shing": {
-   "name": "Harriet Shing",
-   "wikidata": "https://www.wikidata.org/wiki/Q18720249",
-   "candidates": {
-    "x": {
-     "handle": "ShingvWorld",
-     "url": "https://x.com/ShingvWorld"
-    }
-   },
-   "approved": false
-  },
   "ingrid-stitt": {
    "name": "Ingrid Stitt",
    "wikidata": "https://www.wikidata.org/wiki/Q59660398",
@@ -158,36 +132,6 @@
     "x": {
      "handle": "IngridStitt",
      "url": "https://x.com/IngridStitt"
-    }
-   },
-   "approved": false
-  },
-  "jacinta-allan": {
-   "name": "Jacinta Allan",
-   "wikidata": "https://www.wikidata.org/wiki/Q6110749",
-   "candidates": {
-    "x": {
-     "handle": "JacintaAllanMP",
-     "url": "https://x.com/JacintaAllanMP"
-    },
-    "facebook": {
-     "handle": "JacintaAllanBendigoEast",
-     "url": "https://www.facebook.com/JacintaAllanBendigoEast"
-    },
-    "instagram": {
-     "handle": "jacintaallanmp",
-     "url": "https://www.instagram.com/jacintaallanmp/"
-    }
-   },
-   "approved": false
-  },
-  "jackson-taylor": {
-   "name": "Jackson Taylor",
-   "wikidata": "https://www.wikidata.org/wiki/Q59412736",
-   "candidates": {
-    "x": {
-     "handle": "JacksonTaylorMP",
-     "url": "https://x.com/JacksonTaylorMP"
     }
    },
    "approved": false
@@ -229,17 +173,6 @@
    },
    "approved": false
   },
-  "jordan-crugnale": {
-   "name": "Jordan Crugnale",
-   "wikidata": "https://www.wikidata.org/wiki/Q59176147",
-   "candidates": {
-    "instagram": {
-     "handle": "crugnaleforbass",
-     "url": "https://www.instagram.com/crugnaleforbass/"
-    }
-   },
-   "approved": false
-  },
   "kat-theophanous": {
    "name": "Kat Theophanous",
    "wikidata": "https://www.wikidata.org/wiki/Q59167929",
@@ -266,17 +199,6 @@
     "instagram": {
      "handle": "katie_for_footscray",
      "url": "https://www.instagram.com/katie_for_footscray/"
-    }
-   },
-   "approved": false
-  },
-  "lily-d-ambrosio": {
-   "name": "Lily D'Ambrosio",
-   "wikidata": "https://www.wikidata.org/wiki/Q16195488",
-   "candidates": {
-    "facebook": {
-     "handle": "lily.dambrosio.7",
-     "url": "https://www.facebook.com/lily.dambrosio.7"
     }
    },
    "approved": false
@@ -355,17 +277,6 @@
    },
    "approved": false
   },
-  "peter-walsh": {
-   "name": "Peter Walsh",
-   "wikidata": "https://www.wikidata.org/wiki/Q51777857",
-   "candidates": {
-    "x": {
-     "handle": "PeterWalshMP",
-     "url": "https://x.com/PeterWalshMP"
-    }
-   },
-   "approved": false
-  },
   "rachel-westaway": {
    "name": "Rachel Westaway",
    "wikidata": "https://www.wikidata.org/wiki/Q132177892",
@@ -440,17 +351,6 @@
     "x": {
      "handle": "Steve_Dimo",
      "url": "https://x.com/Steve_Dimo"
-    }
-   },
-   "approved": false
-  },
-  "steve-mcghie": {
-   "name": "Steve McGhie",
-   "wikidata": "https://www.wikidata.org/wiki/Q59487902",
-   "candidates": {
-    "x": {
-     "handle": "McghieMp",
-     "url": "https://x.com/McghieMp"
     }
    },
    "approved": false

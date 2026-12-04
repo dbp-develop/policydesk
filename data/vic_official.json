@@ -1,7 +1,7 @@
 {
   "source": "Parliament of Victoria",
   "source_url": "https://www.parliament.vic.gov.au/members/",
-  "fetched_at": "2026-11-02T23:13:19+00:00",
+  "fetched_at": "2026-12-04T00:20:49+00:00",
   "api_url": "https://www.parliament.vic.gov.au/api/search/members",
   "expected_counts": {
     "Assembly": 88,
@@ -62,14 +62,6 @@
       "party": "Australian Labor Party",
       "url": "https://www.parliament.vic.gov.au/members/ben-carroll/",
       "electorate": "Niddrie",
-      "region": null
-    },
-    {
-      "name": "Bill Tilley",
-      "chamber": "Assembly",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/bill-tilley/",
-      "electorate": "Benambra",
       "region": null
     },
     {
@@ -153,30 +145,6 @@
       "region": null
     },
     {
-      "name": "Danny Pearson",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/danny-pearson/",
-      "electorate": "Essendon",
-      "region": null
-    },
-    {
-      "name": "Darren Cheeseman",
-      "chamber": "Assembly",
-      "party": "Independent",
-      "url": "https://www.parliament.vic.gov.au/members/darren-cheeseman/",
-      "electorate": "South Barwon",
-      "region": null
-    },
-    {
-      "name": "David Hodgett",
-      "chamber": "Assembly",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/david-hodgett/",
-      "electorate": "Croydon",
-      "region": null
-    },
-    {
       "name": "David Southwick",
       "chamber": "Assembly",
       "party": "Liberal Party",
@@ -225,14 +193,6 @@
       "region": null
     },
     {
-      "name": "Emma Vulin",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/emma-vulin/",
-      "electorate": "Pakenham",
-      "region": null
-    },
-    {
       "name": "Gabrielle de Vietri",
       "chamber": "Assembly",
       "party": "The Australian Greens - Victoria",
@@ -249,35 +209,11 @@
       "region": null
     },
     {
-      "name": "Gary Maas",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/gary-maas/",
-      "electorate": "Narre Warren South",
-      "region": null
-    },
-    {
       "name": "Iwan Walters",
       "chamber": "Assembly",
       "party": "Australian Labor Party",
       "url": "https://www.parliament.vic.gov.au/members/iwan-walters/",
       "electorate": "Greenvale",
-      "region": null
-    },
-    {
-      "name": "Jacinta Allan",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/jacinta-allan/",
-      "electorate": "Bendigo East",
-      "region": null
-    },
-    {
-      "name": "Jackson Taylor",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/jackson-taylor/",
-      "electorate": "Bayswater",
       "region": null
     },
     {
@@ -329,14 +265,6 @@
       "region": null
     },
     {
-      "name": "Jordan Crugnale",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/jordan-crugnale/",
-      "electorate": "Bass",
-      "region": null
-    },
-    {
       "name": "Josh Bull",
       "chamber": "Assembly",
       "party": "Australian Labor Party",
@@ -377,35 +305,11 @@
       "region": null
     },
     {
-      "name": "Kim O'Keeffe",
-      "chamber": "Assembly",
-      "party": "The Nationals",
-      "url": "https://www.parliament.vic.gov.au/members/kim-okeeffe/",
-      "electorate": "Shepparton",
-      "region": null
-    },
-    {
-      "name": "Kim Wells",
-      "chamber": "Assembly",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/kim-wells/",
-      "electorate": "Rowville",
-      "region": null
-    },
-    {
       "name": "Lauren Kathage",
       "chamber": "Assembly",
       "party": "Australian Labor Party",
       "url": "https://www.parliament.vic.gov.au/members/lauren-kathage/",
       "electorate": "Yan Yean",
-      "region": null
-    },
-    {
-      "name": "Lily D'Ambrosio",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/lily-dambrosio/",
-      "electorate": "Mill Park",
       "region": null
     },
     {
@@ -438,14 +342,6 @@
       "party": "The Nationals",
       "url": "https://www.parliament.vic.gov.au/members/martin-cameron/",
       "electorate": "Morwell",
-      "region": null
-    },
-    {
-      "name": "Mary-Anne Thomas",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/mary-anne-thomas/",
-      "electorate": "Macedon",
       "region": null
     },
     {
@@ -489,27 +385,11 @@
       "region": null
     },
     {
-      "name": "Michael O'Brien",
-      "chamber": "Assembly",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/michael-obrien/",
-      "electorate": "Malvern",
-      "region": null
-    },
-    {
       "name": "Michaela Settle",
       "chamber": "Assembly",
       "party": "Australian Labor Party",
       "url": "https://www.parliament.vic.gov.au/members/michaela-settle/",
       "electorate": "Eureka",
-      "region": null
-    },
-    {
-      "name": "Natalie Hutchins",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/natalie-hutchins/",
-      "electorate": "Sydenham",
       "region": null
     },
     {
@@ -585,14 +465,6 @@
       "region": null
     },
     {
-      "name": "Peter Walsh",
-      "chamber": "Assembly",
-      "party": "The Nationals",
-      "url": "https://www.parliament.vic.gov.au/members/peter-walsh/",
-      "electorate": "Murray Plains",
-      "region": null
-    },
-    {
       "name": "Rachel Westaway",
       "chamber": "Assembly",
       "party": "Liberal Party",
@@ -649,22 +521,6 @@
       "region": null
     },
     {
-      "name": "Steve McGhie",
-      "chamber": "Assembly",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/steve-mcghie/",
-      "electorate": "Melton",
-      "region": null
-    },
-    {
-      "name": "Tim Bull",
-      "chamber": "Assembly",
-      "party": "The Nationals",
-      "url": "https://www.parliament.vic.gov.au/members/tim-bull/",
-      "electorate": "Gippsland East",
-      "region": null
-    },
-    {
       "name": "Tim McCurdy",
       "chamber": "Assembly",
       "party": "The Nationals",
@@ -695,22 +551,6 @@
       "url": "https://www.parliament.vic.gov.au/members/wayne-farnham/",
       "electorate": "Narracan",
       "region": null
-    },
-    {
-      "name": "Will Fowles",
-      "chamber": "Assembly",
-      "party": "Independent",
-      "url": "https://www.parliament.vic.gov.au/members/will-fowles/",
-      "electorate": "Ringwood",
-      "region": null
-    },
-    {
-      "name": "Adem Somyurek",
-      "chamber": "Council",
-      "party": "Independent",
-      "url": "https://www.parliament.vic.gov.au/members/adem-somyurek/",
-      "electorate": null,
-      "region": "Northern Metropolitan"
     },
     {
       "name": "Aiv Puglielli",
@@ -753,14 +593,6 @@
       "region": "Southern Metropolitan"
     },
     {
-      "name": "David Ettershank",
-      "chamber": "Council",
-      "party": "Legalise Cannabis Victoria",
-      "url": "https://www.parliament.vic.gov.au/members/david-ettershank/",
-      "electorate": null,
-      "region": "Western Metropolitan"
-    },
-    {
       "name": "David Limbrick",
       "chamber": "Council",
       "party": "Libertarian Party",
@@ -793,14 +625,6 @@
       "region": "Northern Victoria"
     },
     {
-      "name": "Gayle Tierney",
-      "chamber": "Council",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/gayle-tierney/",
-      "electorate": null,
-      "region": "Western Victoria"
-    },
-    {
       "name": "Georgie Crozier",
       "chamber": "Council",
       "party": "Liberal Party",
@@ -815,14 +639,6 @@
       "url": "https://www.parliament.vic.gov.au/members/georgie-purcell/",
       "electorate": null,
       "region": "Northern Victoria"
-    },
-    {
-      "name": "Harriet Shing",
-      "chamber": "Council",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/harriet-shing/",
-      "electorate": null,
-      "region": "Eastern Victoria"
     },
     {
       "name": "Ingrid Stitt",
@@ -855,14 +671,6 @@
       "url": "https://www.parliament.vic.gov.au/members/jeff-bourman/",
       "electorate": null,
       "region": "Eastern Victoria"
-    },
-    {
-      "name": "Joe McCracken",
-      "chamber": "Council",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/joe-mccracken/",
-      "electorate": null,
-      "region": "Western Victoria"
     },
     {
       "name": "John Berger",
@@ -993,14 +801,6 @@
       "region": "Northern Metropolitan"
     },
     {
-      "name": "Sonja Terpstra",
-      "chamber": "Council",
-      "party": "Australian Labor Party",
-      "url": "https://www.parliament.vic.gov.au/members/sonja-terpstra/",
-      "electorate": null,
-      "region": "North-Eastern Metropolitan"
-    },
-    {
       "name": "Tom McIntosh",
       "chamber": "Council",
       "party": "Australian Labor Party",
@@ -1015,14 +815,6 @@
       "url": "https://www.parliament.vic.gov.au/members/trung-luu/",
       "electorate": null,
       "region": "Western Metropolitan"
-    },
-    {
-      "name": "Wendy Lovell",
-      "chamber": "Council",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/wendy-lovell/",
-      "electorate": null,
-      "region": "Northern Victoria"
     }
   ]
 }
