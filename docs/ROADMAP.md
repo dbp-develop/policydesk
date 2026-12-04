@@ -34,7 +34,7 @@ report if a source does not allow reuse.
 
 | # | Stage | Status | Notes |
 |---|-------|--------|-------|
-| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | ⏳ | Paused until results. Update Vic data + vacancies.json; validators green; then election-night / results view. Do not start now |
+| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | 🔄 | Member refresh from Parliament of Victoria current list (fetched 4 Dec 2026): 68 Assembly + 33 Council sitting; 20 Assembly + 7 Council seats vacant until Parliament lists them (no invented winners). Validators green. Results-mode UI still pending |
 | 15 | Compliance and launch | ⛔ | Last phase. About page, sitemap, robots.txt, privacy, final review. See blockers |
 
 ## Product value backlog (owner 26 Nov 2026)

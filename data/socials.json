@@ -2,14 +2,6 @@
  "source": "Wikidata (CC0) candidates in data/socials_review.json, approved by the owner",
  "approved_by": "Owner, 2026-11-24: approved all candidates except Jordan Crugnale, Katie Hall, Lily D'Ambrosio, Paul Edbrooke, Sarah Connolly (campaign/personal accounts)",
  "socials": {
-  "adem-somyurek": {
-   "name": "Adem Somyurek",
-   "links": {
-    "x": "https://x.com/AdemSomyurek",
-    "facebook": "https://www.facebook.com/ademsomyurek"
-   },
-   "source": "https://www.wikidata.org/wiki/Q4682122"
-  },
   "aiv-puglielli": {
    "name": "Aiv Puglielli",
    "links": {
@@ -83,35 +75,12 @@
    },
    "source": "https://www.wikidata.org/wiki/Q116642610"
   },
-  "harriet-shing": {
-   "name": "Harriet Shing",
-   "links": {
-    "x": "https://x.com/ShingvWorld"
-   },
-   "source": "https://www.wikidata.org/wiki/Q18720249"
-  },
   "ingrid-stitt": {
    "name": "Ingrid Stitt",
    "links": {
     "x": "https://x.com/IngridStitt"
    },
    "source": "https://www.wikidata.org/wiki/Q59660398"
-  },
-  "jacinta-allan": {
-   "name": "Jacinta Allan",
-   "links": {
-    "x": "https://x.com/JacintaAllanMP",
-    "facebook": "https://www.facebook.com/JacintaAllanBendigoEast",
-    "instagram": "https://www.instagram.com/jacintaallanmp/"
-   },
-   "source": "https://www.wikidata.org/wiki/Q6110749"
-  },
-  "jackson-taylor": {
-   "name": "Jackson Taylor",
-   "links": {
-    "x": "https://x.com/JacksonTaylorMP"
-   },
-   "source": "https://www.wikidata.org/wiki/Q59412736"
   },
   "jaclyn-symes": {
    "name": "Jaclyn Symes",
@@ -179,13 +148,6 @@
    },
    "source": "https://www.wikidata.org/wiki/Q59179398"
   },
-  "peter-walsh": {
-   "name": "Peter Walsh",
-   "links": {
-    "x": "https://x.com/PeterWalshMP"
-   },
-   "source": "https://www.wikidata.org/wiki/Q51777857"
-  },
   "rachel-westaway": {
    "name": "Rachel Westaway",
    "links": {
@@ -222,13 +184,6 @@
     "x": "https://x.com/Steve_Dimo"
    },
    "source": "https://www.wikidata.org/wiki/Q18685736"
-  },
-  "steve-mcghie": {
-   "name": "Steve McGhie",
-   "links": {
-    "x": "https://x.com/McghieMp"
-   },
-   "source": "https://www.wikidata.org/wiki/Q59487902"
   }
  }
 }
