@@ -53,14 +53,17 @@ resolve_src() {
 # Vacancy files are edited by a person, not by the fetch. Any other file
 # that is still byte-for-byte the job-start copy is left alone too, so a
 # newer edit on main is not reverted.
+# Use lu_* names so this function never clobbers copy_changed_dir's _src
+# (plain sh has no local scope; overwriting _src nested news under
+# data/news/incoming/ and then deleted the real files).
 leave_unchanged() {
-  _path=$1
-  _src=$2
-  case $_path in
+  _lu_path=$1
+  _lu_file=$2
+  case $_lu_path in
     */vacancies.json | vacancies.json) return 0 ;;
   esac
-  if [ -n "${BASE_SHA:-}" ] && git cat-file -e "${BASE_SHA}:${_path}" 2>/dev/null; then
-    if git show "${BASE_SHA}:${_path}" | cmp -s - "$_src"; then
+  if [ -n "${BASE_SHA:-}" ] && git cat-file -e "${BASE_SHA}:${_lu_path}" 2>/dev/null; then
+    if git show "${BASE_SHA}:${_lu_path}" | cmp -s - "$_lu_file"; then
       return 0
     fi
   fi
@@ -90,15 +93,18 @@ copy_changed_dir() {
     mkdir -p "$(dirname "$_target")"
     cp "$_file" "$_target"
   done < "$_list"
-  git ls-tree -r --name-only "${BASE_SHA}" "$_dest" > "$_list"
+  # Drop every file under dest that the fetch did not produce (BASE_SHA
+  # deletions and stray paths such as a corrupted data/news/incoming/).
+  find "$_dest" -type f | sort > "$_list"
   while IFS= read -r _rel; do
     [ -n "$_rel" ] || continue
     _rest=${_rel#"$_dest"/}
     if [ ! -f "$_src/$_rest" ]; then
-      rm -f "$_dest/$_rest"
+      rm -f "$_rel"
       echo "Removing $_rel (fetch deleted it)"
     fi
   done < "$_list"
+  find "$_dest" -type d -empty -delete 2>/dev/null || true
   rm -f "$_list"
 }
 
