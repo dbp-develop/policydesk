@@ -88,6 +88,7 @@ a:hover { text-decoration-thickness: 2px; }
 .btn:focus-visible,
 .news-btn:focus-visible,
 .find-seat-open:focus-visible,
+.compare-seat-open:focus-visible,
 .toggle[aria-pressed="true"]:focus-visible,
 .seat-btn[aria-current="true"]:focus-visible,
 #zoom-australia[aria-current="true"]:focus-visible,
@@ -258,6 +259,116 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .find-seat-note a { color: var(--muted); }
 
+.compare-seats {
+  margin: 0 0 24px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.compare-seats h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+.compare-seats-lede {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+}
+.compare-seats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.compare-seat-side {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--page);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.compare-seat-side legend {
+  padding: 0 4px;
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+.compare-seats-status {
+  min-height: 1.25rem;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.compare-seats-status.is-error { color: var(--ink); font-weight: 600; }
+.compare-seats-results {
+  margin: 8px 0 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.compare-seats-panels {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.compare-seat-panel {
+  margin: 0;
+  padding: 12px;
+  background: var(--page);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  min-width: 0;
+}
+.compare-seat-panel h3 {
+  margin: 0 0 8px;
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+.compare-seat-meta,
+.compare-seat-chamber,
+.compare-seat-party,
+.compare-seat-role,
+.compare-seat-empty,
+.compare-seat-member {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+.compare-seat-name {
+  margin: 0 0 6px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+.compare-seat-member strong { color: var(--ink); font-weight: 600; }
+.compare-seat-person {
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.compare-seat-person:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.compare-seat-profile {
+  display: inline-block;
+  margin: 0 12px 8px 0;
+  font-size: 0.9375rem;
+}
+.compare-seat-open { margin-top: 8px; }
+.compare-seats-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
 /* Filters. Search is its own row. The other controls wrap together. */
 .filters {
   display: flex;
@@ -273,7 +384,8 @@ a:hover { text-decoration-thickness: 2px; }
 .field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 /* display:flex above would otherwise override the HTML hidden attribute */
 .field[hidden],
-.find-seat-results[hidden] { display: none !important; }
+.find-seat-results[hidden],
+.compare-seats-results[hidden] { display: none !important; }
 .field label {
   font-weight: 600;
   font-size: 0.875rem;
@@ -823,6 +935,15 @@ a:hover { text-decoration-thickness: 2px; }
   }
   .find-seat-form .field { flex: 1 1 12rem; }
   .find-seat-form .field-actions { flex: 0 0 auto; }
+  .compare-seats-grid,
+  .compare-seats-panels {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .compare-seat-side,
+  .compare-seat-panel {
+    flex: 1 1 0;
+  }
   .cards {
     grid-template-columns: 1fr 1fr;
     gap: 16px;
