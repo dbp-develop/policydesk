@@ -156,7 +156,8 @@
       chamberEl: chamberEl,
       seatEl: seatEl,
       loadToken: 0,
-      loading: false
+      loading: false,
+      error: null
     };
   }
 
@@ -169,6 +170,36 @@
   function setStatus(msg, isError) {
     statusEl.textContent = msg || "";
     statusEl.classList.toggle("is-error", !!isError);
+  }
+
+  function anySideLoading() {
+    return !!(sides.a.loading || sides.b.loading);
+  }
+
+  function anySideError() {
+    return !!(sides.a.error || sides.b.error);
+  }
+
+  // Shared status line: loading > per-side errors > compare message.
+  // A successful fill on one side must never wipe the other side's error.
+  function syncStatusLine(compareMsg) {
+    if (anySideLoading()) {
+      setStatus("Loading seats…", false);
+      return;
+    }
+    var errors = [];
+    if (sides.a.error) errors.push(sides.a.error);
+    if (sides.b.error) errors.push(sides.b.error);
+    if (errors.length) {
+      var unique = errors.filter(function (msg, i) {
+        return errors.indexOf(msg) === i;
+      });
+      setStatus(unique.join(" · "), true);
+      return;
+    }
+    if (arguments.length > 0) {
+      setStatus(compareMsg || "", false);
+    }
   }
 
   function syncChamberOptions(side) {
@@ -224,19 +255,15 @@
     side.seatEl.value = "";
   }
 
-  function anySideLoading() {
-    return !!(sides.a.loading || sides.b.loading);
-  }
-
   function refreshSeatList(side) {
     var parliament = side.parliamentEl.value;
     var chamber = side.chamberEl.value || "lower";
     var token = ++side.loadToken;
     side.loading = true;
+    side.error = null;
     resetSeatSelect(side, "Loading seats…");
-    setStatus("Loading seats…");
-    // Keep the loading/error status; do not let the other side overwrite it.
-    renderCompare({ preserveStatus: true });
+    syncStatusLine();
+    renderCompare({ skipStatus: true });
 
     return loadMembers(parliament)
       .then(function (doc) {
@@ -245,15 +272,12 @@
         var seats = seatsForChamber(doc, chamber);
         fillSeatSelect(side, seats);
         if (!seats.length) {
-          setStatus("No seats found for that chamber.", true);
-          renderCompare({ preserveStatus: true });
-        } else if (anySideLoading()) {
-          // Other side still loading — keep the loading line.
-          setStatus("Loading seats…");
-          renderCompare({ preserveStatus: true });
+          side.error = "No seats found for that chamber.";
+          syncStatusLine();
+          renderCompare({ skipStatus: true });
         } else {
-          // Menus filled; clear leftover "Loading seats…" even if both selects are empty.
-          setStatus("");
+          side.error = null;
+          // Re-sync: keeps the other side's error, or clears our own loading line.
           renderCompare();
         }
         return token;
@@ -261,9 +285,10 @@
       .catch(function () {
         if (token !== side.loadToken) return token;
         side.loading = false;
+        side.error = "Sorry, member data could not be loaded.";
         resetSeatSelect(side, "Choose a seat");
-        setStatus("Sorry, member data could not be loaded.", true);
-        renderCompare({ preserveStatus: true });
+        syncStatusLine();
+        renderCompare({ skipStatus: true });
         return token;
       });
   }
@@ -354,23 +379,28 @@
     if (!aSeat && !bSeat) {
       resultsEl.hidden = true;
       resultsEl.replaceChildren();
-      // Successful fills call here without preserveStatus — drop leftover loading text.
-      if (!opts.preserveStatus) setStatus("");
+    } else {
+      resultsEl.replaceChildren();
+      var row = el("div", "compare-seats-panels");
+      row.appendChild(renderPanel(sides.a, "Seat A"));
+      row.appendChild(renderPanel(sides.b, "Seat B"));
+      resultsEl.appendChild(row);
+      resultsEl.hidden = false;
+    }
+
+    if (opts.skipStatus) return;
+
+    if (anySideLoading() || anySideError()) {
+      syncStatusLine();
       return;
     }
-    resultsEl.replaceChildren();
-    var row = el("div", "compare-seats-panels");
-    row.appendChild(renderPanel(sides.a, "Seat A"));
-    row.appendChild(renderPanel(sides.b, "Seat B"));
-    resultsEl.appendChild(row);
-    resultsEl.hidden = false;
 
-    if (opts.preserveStatus) return;
-
-    if (aSeat && bSeat) {
-      setStatus("Comparing " + aSeat + " and " + bSeat + ".");
+    if (!aSeat && !bSeat) {
+      syncStatusLine("");
+    } else if (aSeat && bSeat) {
+      syncStatusLine("Comparing " + aSeat + " and " + bSeat + ".");
     } else {
-      setStatus("Choose a seat on the other side to finish the comparison.");
+      syncStatusLine("Choose a seat on the other side to finish the comparison.");
     }
   }
 
@@ -405,11 +435,8 @@
   Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function (tokens) {
     // Only apply starter seats if neither side has been superseded by a newer load.
     if (tokens[0] !== sides.a.loadToken || tokens[1] !== sides.b.loadToken) {
-      // Starters aborted; clear a stuck loading line once no side is still in flight.
-      if (!anySideLoading() && statusEl.textContent === "Loading seats…") {
-        setStatus("");
-        renderCompare();
-      }
+      // Starters aborted; drop stuck loading once idle (keeps any per-side errors).
+      if (!anySideLoading()) renderCompare();
       return;
     }
 
@@ -430,5 +457,6 @@
     renderCompare();
   });
 })();
+
 
 
