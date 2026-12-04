@@ -155,7 +155,8 @@
       parliamentEl: parliamentEl,
       chamberEl: chamberEl,
       seatEl: seatEl,
-      loadToken: 0
+      loadToken: 0,
+      loading: false
     };
   }
 
@@ -223,10 +224,15 @@
     side.seatEl.value = "";
   }
 
+  function anySideLoading() {
+    return !!(sides.a.loading || sides.b.loading);
+  }
+
   function refreshSeatList(side) {
     var parliament = side.parliamentEl.value;
     var chamber = side.chamberEl.value || "lower";
     var token = ++side.loadToken;
+    side.loading = true;
     resetSeatSelect(side, "Loading seats…");
     setStatus("Loading seats…");
     // Keep the loading/error status; do not let the other side overwrite it.
@@ -235,18 +241,26 @@
     return loadMembers(parliament)
       .then(function (doc) {
         if (token !== side.loadToken) return token;
+        side.loading = false;
         var seats = seatsForChamber(doc, chamber);
         fillSeatSelect(side, seats);
         if (!seats.length) {
           setStatus("No seats found for that chamber.", true);
           renderCompare({ preserveStatus: true });
+        } else if (anySideLoading()) {
+          // Other side still loading — keep the loading line.
+          setStatus("Loading seats…");
+          renderCompare({ preserveStatus: true });
         } else {
+          // Menus filled; clear leftover "Loading seats…" even if both selects are empty.
+          setStatus("");
           renderCompare();
         }
         return token;
       })
       .catch(function () {
         if (token !== side.loadToken) return token;
+        side.loading = false;
         resetSeatSelect(side, "Choose a seat");
         setStatus("Sorry, member data could not be loaded.", true);
         renderCompare({ preserveStatus: true });
@@ -340,6 +354,8 @@
     if (!aSeat && !bSeat) {
       resultsEl.hidden = true;
       resultsEl.replaceChildren();
+      // Successful fills call here without preserveStatus — drop leftover loading text.
+      if (!opts.preserveStatus) setStatus("");
       return;
     }
     resultsEl.replaceChildren();
@@ -388,7 +404,14 @@
 
   Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function (tokens) {
     // Only apply starter seats if neither side has been superseded by a newer load.
-    if (tokens[0] !== sides.a.loadToken || tokens[1] !== sides.b.loadToken) return;
+    if (tokens[0] !== sides.a.loadToken || tokens[1] !== sides.b.loadToken) {
+      // Starters aborted; clear a stuck loading line once no side is still in flight.
+      if (!anySideLoading() && statusEl.textContent === "Loading seats…") {
+        setStatus("");
+        renderCompare();
+      }
+      return;
+    }
 
     // Suggest a useful first pair once both lists are ready (owner can change).
     if (!sides.a.seatEl.value) {
@@ -407,4 +430,5 @@
     renderCompare();
   });
 })();
+
 
