@@ -155,7 +155,9 @@
       parliamentEl: parliamentEl,
       chamberEl: chamberEl,
       seatEl: seatEl,
-      loadToken: 0
+      loadToken: 0,
+      loading: false,
+      error: null
     };
   }
 
@@ -168,6 +170,36 @@
   function setStatus(msg, isError) {
     statusEl.textContent = msg || "";
     statusEl.classList.toggle("is-error", !!isError);
+  }
+
+  function anySideLoading() {
+    return !!(sides.a.loading || sides.b.loading);
+  }
+
+  function anySideError() {
+    return !!(sides.a.error || sides.b.error);
+  }
+
+  // Shared status line: loading > per-side errors > compare message.
+  // A successful fill on one side must never wipe the other side's error.
+  function syncStatusLine(compareMsg) {
+    if (anySideLoading()) {
+      setStatus("Loading seats…", false);
+      return;
+    }
+    var errors = [];
+    if (sides.a.error) errors.push(sides.a.error);
+    if (sides.b.error) errors.push(sides.b.error);
+    if (errors.length) {
+      var unique = errors.filter(function (msg, i) {
+        return errors.indexOf(msg) === i;
+      });
+      setStatus(unique.join(" · "), true);
+      return;
+    }
+    if (arguments.length > 0) {
+      setStatus(compareMsg || "", false);
+    }
   }
 
   function syncChamberOptions(side) {
@@ -192,14 +224,28 @@
     side.chamberEl.disabled = unicameral;
   }
 
+  function placeholderOption(text) {
+    var opt = el("option", null, text || "Choose a seat");
+    // Browsers default option value to the label text; keep the placeholder empty.
+    opt.value = "";
+    return opt;
+  }
+
+  function firstSeatValue(seatEl) {
+    for (var i = 0; i < seatEl.options.length; i++) {
+      if (seatEl.options[i].value) return seatEl.options[i].value;
+    }
+    return "";
+  }
+
   function resetSeatSelect(side, placeholder) {
-    side.seatEl.replaceChildren(el("option", null, placeholder || "Choose a seat"));
+    side.seatEl.replaceChildren(placeholderOption(placeholder || "Choose a seat"));
     side.seatEl.value = "";
     side.seatEl.disabled = true;
   }
 
   function fillSeatSelect(side, seats) {
-    side.seatEl.replaceChildren(el("option", null, "Choose a seat"));
+    side.seatEl.replaceChildren(placeholderOption("Choose a seat"));
     seats.forEach(function (name) {
       var opt = el("option", null, name);
       opt.value = name;
@@ -213,27 +259,37 @@
     var parliament = side.parliamentEl.value;
     var chamber = side.chamberEl.value || "lower";
     var token = ++side.loadToken;
+    side.loading = true;
+    side.error = null;
     resetSeatSelect(side, "Loading seats…");
-    setStatus("Loading seats…");
-    renderCompare();
+    syncStatusLine();
+    renderCompare({ skipStatus: true });
 
     return loadMembers(parliament)
       .then(function (doc) {
-        if (token !== side.loadToken) return;
+        if (token !== side.loadToken) return token;
+        side.loading = false;
         var seats = seatsForChamber(doc, chamber);
         fillSeatSelect(side, seats);
         if (!seats.length) {
-          setStatus("No seats found for that chamber.", true);
+          side.error = "No seats found for that chamber.";
+          syncStatusLine();
+          renderCompare({ skipStatus: true });
         } else {
-          setStatus("");
+          side.error = null;
+          // Re-sync: keeps the other side's error, or clears our own loading line.
+          renderCompare();
         }
-        renderCompare();
+        return token;
       })
       .catch(function () {
-        if (token !== side.loadToken) return;
+        if (token !== side.loadToken) return token;
+        side.loading = false;
+        side.error = "Sorry, member data could not be loaded.";
         resetSeatSelect(side, "Choose a seat");
-        setStatus("Sorry, member data could not be loaded.", true);
-        renderCompare();
+        syncStatusLine();
+        renderCompare({ skipStatus: true });
+        return token;
       });
   }
 
@@ -316,25 +372,35 @@
     return panel;
   }
 
-  function renderCompare() {
+  function renderCompare(opts) {
+    opts = opts || {};
     var aSeat = sides.a.seatEl.value;
     var bSeat = sides.b.seatEl.value;
     if (!aSeat && !bSeat) {
       resultsEl.hidden = true;
       resultsEl.replaceChildren();
+    } else {
+      resultsEl.replaceChildren();
+      var row = el("div", "compare-seats-panels");
+      row.appendChild(renderPanel(sides.a, "Seat A"));
+      row.appendChild(renderPanel(sides.b, "Seat B"));
+      resultsEl.appendChild(row);
+      resultsEl.hidden = false;
+    }
+
+    if (opts.skipStatus) return;
+
+    if (anySideLoading() || anySideError()) {
+      syncStatusLine();
       return;
     }
-    resultsEl.replaceChildren();
-    var row = el("div", "compare-seats-panels");
-    row.appendChild(renderPanel(sides.a, "Seat A"));
-    row.appendChild(renderPanel(sides.b, "Seat B"));
-    resultsEl.appendChild(row);
-    resultsEl.hidden = false;
 
-    if (aSeat && bSeat) {
-      setStatus("Comparing " + aSeat + " and " + bSeat + ".");
+    if (!aSeat && !bSeat) {
+      syncStatusLine("");
+    } else if (aSeat && bSeat) {
+      syncStatusLine("Comparing " + aSeat + " and " + bSeat + ".");
     } else {
-      setStatus("Choose a seat on the other side to finish the comparison.");
+      syncStatusLine("Choose a seat on the other side to finish the comparison.");
     }
   }
 
@@ -366,20 +432,31 @@
   sides.b.parliamentEl.value = "federal";
   syncChamberOptions(sides.b);
 
-  Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function () {
-    // Suggest a useful first pair once both lists are ready (owner can change).
-    if (!sides.a.seatEl.value && sides.a.seatEl.options.length > 1) {
-      sides.a.seatEl.value = sides.a.seatEl.options[1].value;
+  Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function (tokens) {
+    // Only apply starter seats if neither side has been superseded by a newer load.
+    if (tokens[0] !== sides.a.loadToken || tokens[1] !== sides.b.loadToken) {
+      // Starters aborted; drop stuck loading once idle (keeps any per-side errors).
+      if (!anySideLoading()) renderCompare();
+      return;
     }
-    if (!sides.b.seatEl.value && sides.b.seatEl.options.length > 1) {
+
+    // Suggest a useful first pair once both lists are ready (owner can change).
+    if (!sides.a.seatEl.value) {
+      var aFirst = firstSeatValue(sides.a.seatEl);
+      if (aFirst) sides.a.seatEl.value = aFirst;
+    }
+    if (!sides.b.seatEl.value) {
       // Prefer a recognisable federal division if present.
       var prefer = "Melbourne";
-      var opts = Array.prototype.slice.call(sides.b.seatEl.options);
-      var match = opts.find(function (o) {
+      var seatOpts = Array.prototype.slice.call(sides.b.seatEl.options);
+      var match = seatOpts.find(function (o) {
         return o.value && fold(o.value) === fold(prefer);
       });
-      sides.b.seatEl.value = match ? match.value : sides.b.seatEl.options[1].value;
+      sides.b.seatEl.value = match ? match.value : firstSeatValue(sides.b.seatEl);
     }
     renderCompare();
   });
 })();
+
+
+
