@@ -192,14 +192,28 @@
     side.chamberEl.disabled = unicameral;
   }
 
+  function placeholderOption(text) {
+    var opt = el("option", null, text || "Choose a seat");
+    // Browsers default option value to the label text; keep the placeholder empty.
+    opt.value = "";
+    return opt;
+  }
+
+  function firstSeatValue(seatEl) {
+    for (var i = 0; i < seatEl.options.length; i++) {
+      if (seatEl.options[i].value) return seatEl.options[i].value;
+    }
+    return "";
+  }
+
   function resetSeatSelect(side, placeholder) {
-    side.seatEl.replaceChildren(el("option", null, placeholder || "Choose a seat"));
+    side.seatEl.replaceChildren(placeholderOption(placeholder || "Choose a seat"));
     side.seatEl.value = "";
     side.seatEl.disabled = true;
   }
 
   function fillSeatSelect(side, seats) {
-    side.seatEl.replaceChildren(el("option", null, "Choose a seat"));
+    side.seatEl.replaceChildren(placeholderOption("Choose a seat"));
     seats.forEach(function (name) {
       var opt = el("option", null, name);
       opt.value = name;
@@ -215,25 +229,28 @@
     var token = ++side.loadToken;
     resetSeatSelect(side, "Loading seats…");
     setStatus("Loading seats…");
-    renderCompare();
+    // Keep the loading/error status; do not let the other side overwrite it.
+    renderCompare({ preserveStatus: true });
 
     return loadMembers(parliament)
       .then(function (doc) {
-        if (token !== side.loadToken) return;
+        if (token !== side.loadToken) return token;
         var seats = seatsForChamber(doc, chamber);
         fillSeatSelect(side, seats);
         if (!seats.length) {
           setStatus("No seats found for that chamber.", true);
+          renderCompare({ preserveStatus: true });
         } else {
-          setStatus("");
+          renderCompare();
         }
-        renderCompare();
+        return token;
       })
       .catch(function () {
-        if (token !== side.loadToken) return;
+        if (token !== side.loadToken) return token;
         resetSeatSelect(side, "Choose a seat");
         setStatus("Sorry, member data could not be loaded.", true);
-        renderCompare();
+        renderCompare({ preserveStatus: true });
+        return token;
       });
   }
 
@@ -316,7 +333,8 @@
     return panel;
   }
 
-  function renderCompare() {
+  function renderCompare(opts) {
+    opts = opts || {};
     var aSeat = sides.a.seatEl.value;
     var bSeat = sides.b.seatEl.value;
     if (!aSeat && !bSeat) {
@@ -330,6 +348,8 @@
     row.appendChild(renderPanel(sides.b, "Seat B"));
     resultsEl.appendChild(row);
     resultsEl.hidden = false;
+
+    if (opts.preserveStatus) return;
 
     if (aSeat && bSeat) {
       setStatus("Comparing " + aSeat + " and " + bSeat + ".");
@@ -366,20 +386,25 @@
   sides.b.parliamentEl.value = "federal";
   syncChamberOptions(sides.b);
 
-  Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function () {
+  Promise.all([refreshSeatList(sides.a), refreshSeatList(sides.b)]).then(function (tokens) {
+    // Only apply starter seats if neither side has been superseded by a newer load.
+    if (tokens[0] !== sides.a.loadToken || tokens[1] !== sides.b.loadToken) return;
+
     // Suggest a useful first pair once both lists are ready (owner can change).
-    if (!sides.a.seatEl.value && sides.a.seatEl.options.length > 1) {
-      sides.a.seatEl.value = sides.a.seatEl.options[1].value;
+    if (!sides.a.seatEl.value) {
+      var aFirst = firstSeatValue(sides.a.seatEl);
+      if (aFirst) sides.a.seatEl.value = aFirst;
     }
-    if (!sides.b.seatEl.value && sides.b.seatEl.options.length > 1) {
+    if (!sides.b.seatEl.value) {
       // Prefer a recognisable federal division if present.
       var prefer = "Melbourne";
-      var opts = Array.prototype.slice.call(sides.b.seatEl.options);
-      var match = opts.find(function (o) {
+      var seatOpts = Array.prototype.slice.call(sides.b.seatEl.options);
+      var match = seatOpts.find(function (o) {
         return o.value && fold(o.value) === fold(prefer);
       });
-      sides.b.seatEl.value = match ? match.value : sides.b.seatEl.options[1].value;
+      sides.b.seatEl.value = match ? match.value : firstSeatValue(sides.b.seatEl);
     }
     renderCompare();
   });
 })();
+
