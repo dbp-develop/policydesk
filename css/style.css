@@ -483,10 +483,19 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--surface);
   color: var(--outline-text);
   cursor: pointer;
+  border-radius: 0;
 }
 .toggle + .toggle { margin-left: -2px; }
 .toggle:first-child { border-radius: var(--radius) 0 0 var(--radius); }
-.toggle:last-child { border-radius: 0 var(--radius) var(--radius) 0; }
+/* Two-toggle layout (non-Vic): Map is the right end. */
+.view-toggle:not(.has-results) #view-map {
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+/* Three-toggle layout (Vic): Results is the right end. */
+.view-toggle.has-results #view-results {
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.toggle[hidden] { display: none; }
 .toggle[aria-pressed="true"] {
   position: relative;
   z-index: 1;
@@ -499,6 +508,81 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--navy);
   border-color: var(--navy);
   color: var(--paper);
+}
+
+/* Vic post-election results board: sitting vs vacant from directory data only. */
+.vic-results {
+  margin: 0 0 32px;
+}
+.vic-results-body > h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+.vic-results-lede,
+.vic-results-asof,
+.vic-results-links,
+.vic-results-summary,
+.vic-results-chamber-note {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+.vic-results-asof,
+.vic-results-summary { color: var(--ink); }
+.vic-results-links a { color: var(--ink); }
+.vic-results-chamber {
+  margin: 24px 0 0;
+}
+.vic-results-chamber h3 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+.vic-results-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.vic-results-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.vic-results-row.is-vacant { border-bottom-style: dashed; }
+.vic-results-seat {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: var(--ink);
+}
+.vic-results-detail {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.vic-results-name { color: var(--ink); font-weight: 600; }
+.vic-results-party {
+  color: var(--ink);
+  font-weight: 600;
+}
+.vic-results-vacant-label {
+  color: var(--ink);
+  font-weight: 600;
+  font-style: italic;
+}
+.vic-results-detail a {
+  color: var(--ink);
+  font-weight: 400;
 }
 
 /* Cards. Flat: the shadow is only the sticky bar and the news popup.
@@ -948,5 +1032,15 @@ a:hover { text-decoration-thickness: 2px; }
     grid-template-columns: 1fr 1fr;
     gap: 16px;
   }
+  .vic-results-row {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .vic-results-seat {
+    flex: 0 0 14rem;
+  }
+  .vic-results-detail { flex: 1 1 auto; text-align: right; }
   .map { max-height: 70vh; }
 }
