@@ -12,6 +12,8 @@
   --page: #FAF8F3;
   --navy: #14213D;
   --saffron: #F4A300;
+  /* “AU” in the wordmark. Same hue as saffron, dark enough for text on the paper (4.9:1). */
+  --brand-au: #946300;
   --surface: #FFFFFF;
   --ink: #14213D;
   --muted: #4A5468;
@@ -46,6 +48,7 @@
   :root {
     color-scheme: dark;
     --page: #0B1220;
+    --brand-au: #F4A300;
     --surface: #172033;
     --ink: #FAF8F3;
     --muted: #C5CBD6;
@@ -174,7 +177,7 @@ a:hover { text-decoration-thickness: 2px; }
   text-decoration: none;
 }
 .brand-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
-.brand-au { color: var(--saffron); }
+.brand-au { color: var(--brand-au); }
 .site-nav {
   display: flex;
   flex-wrap: wrap;
