@@ -13,7 +13,7 @@
       label: "Victoria",
       title: "Members of the Parliament of Victoria",
       lede: "Find your state MP. Search by name, party, chamber, electorate or region.",
-      electionNote: "The Victorian state election is on 28 November 2026. This list shows members before the election and will be updated once results are official.",
+      electionNote: "Victorian state election: 28 November 2026. The Results view shows sitting members versus vacant seats from the Parliament of Victoria current list — not a live tally or vote count.",
       membersUrl: "data/members.json",
       sourceDefault: "Parliament of Victoria",
       sourceHref: "https://www.parliament.vic.gov.au/members/",
@@ -26,6 +26,7 @@
       zoomExtent: "Whole state",
       zoomMetro: "Melbourne",
       showMetro: true,
+      resultsMode: true,
       mapLower: "Showing the 88 Legislative Assembly districts.",
       mapUpper: "Showing the 8 Legislative Council regions. Each region elects 5 members.",
       mapOtherHint: " Choose Legislative Council under Chamber to see regions.",
@@ -265,8 +266,12 @@
     pageLede: document.getElementById("page-lede"),
     results: document.getElementById("results"),
     skip: document.querySelector(".skip-link"),
+    skipVicResults: document.getElementById("skip-vic-results"),
     viewList: document.getElementById("view-list"),
     viewMap: document.getElementById("view-map"),
+    viewResults: document.getElementById("view-results"),
+    vicResults: document.getElementById("vic-results"),
+    vicResultsBody: document.getElementById("vic-results-body"),
     mapView: document.getElementById("map-view"),
     map: document.getElementById("map"),
     mapStatus: document.getElementById("map-status"),
@@ -319,11 +324,14 @@
   var parliamentKey = "vic";
   var cfg = PARLIAMENTS.vic;
   var rows = [];
+  var dataMeta = { last_updated: null, source: null, source_url: null };
   var newsIndex = null;   // data/news/index.json, loaded in the background
   var lastListKey = null;
+  var lastResultsKey = null;
   var photos = {};        // data/photos.json: id -> {local_path, creator, licence, licence_url, commons_url}
   var socials = {};       // data/socials.json: owner-approved links only
   var extrasVersion = 0;  // bumps when photos/socials load, so cards re-render
+  var VEC_HOME = "https://www.vec.vic.gov.au/";
 
   function chamberLabel(key) { return cfg.chamber[key]; }
 
@@ -534,6 +542,208 @@
     if (!inside) newsDialog.close();
   });
 
+  function partyLabel(r) {
+    if (!r || r.vacant) return null;
+    return r.partyShort || r.party || null;
+  }
+
+  function syncResultsChrome() {
+    var on = !!cfg.resultsMode;
+    if (els.viewResults) els.viewResults.hidden = !on;
+    var toggle = els.viewList && els.viewList.parentNode;
+    if (toggle && toggle.classList) toggle.classList.toggle("has-results", on);
+    if (els.skipVicResults) els.skipVicResults.hidden = !on;
+    if (!on && view === "results") setView("list", false);
+  }
+
+  function appendText(parent, text) {
+    parent.appendChild(document.createTextNode(text));
+  }
+
+  function appendLink(parent, text, href) {
+    if (!httpsUrl(href)) {
+      appendText(parent, text);
+      return;
+    }
+    var a = el("a", null, text);
+    a.href = href;
+    parent.appendChild(a);
+  }
+
+  function renderResultsBoard() {
+    if (!els.vicResultsBody || !cfg.resultsMode) return;
+    var key = [
+      parliamentKey,
+      rows.length,
+      dataMeta.last_updated || "",
+      dataMeta.source || ""
+    ].join("|");
+    if (key === lastResultsKey && els.vicResultsBody.childElementCount) return;
+    lastResultsKey = key;
+
+    var lower = rows.filter(function (r) { return r.chamber === "lower"; });
+    var upper = rows.filter(function (r) { return r.chamber === "upper"; });
+    var lowerSitting = lower.filter(function (r) { return !r.vacant; });
+    var lowerVacant = lower.filter(function (r) { return r.vacant; });
+    var upperSitting = upper.filter(function (r) { return !r.vacant; });
+    var upperVacant = upper.filter(function (r) { return r.vacant; });
+
+    var body = document.createDocumentFragment();
+
+    var heading = el("h2", null, "Victoria results board");
+    heading.id = "vic-results-title";
+    body.appendChild(heading);
+
+    body.appendChild(el(
+      "p",
+      "vic-results-lede",
+      "Sitting members and vacant seats from our directory after the 28 November 2026 election. This is not a live tally, swing board, or media call — only seats Parliament of Victoria currently lists."
+    ));
+
+    var asOf = el("p", "vic-results-asof");
+    appendText(asOf, "Data as of ");
+    appendText(asOf, dataMeta.last_updated ? formatDate(dataMeta.last_updated) : "unknown");
+    appendText(asOf, ". Source: ");
+    appendLink(asOf, dataMeta.source || cfg.sourceDefault, dataMeta.source_url || cfg.sourceHref);
+    appendText(asOf, ".");
+    body.appendChild(asOf);
+
+    var links = el("p", "vic-results-links");
+    appendText(links, "Official lists: ");
+    appendLink(links, "Parliament of Victoria current members", cfg.sourceHref);
+    appendText(links, " · ");
+    appendLink(links, "Victorian Electoral Commission", VEC_HOME);
+    appendText(links, " (link only — we do not scrape VEC tallies).");
+    body.appendChild(links);
+
+    var summary = el("p", "vic-results-summary");
+    appendText(
+      summary,
+      "Legislative Assembly: " + lowerSitting.length + " sitting, " + lowerVacant.length +
+        " vacant. Legislative Council: " + upperSitting.length + " sitting, " +
+        upperVacant.length + " vacant " + (upperVacant.length === 1 ? "place" : "places") + "."
+    );
+    body.appendChild(summary);
+
+    /* ---- Assembly: one row per district ---- */
+    var asmSection = el("section", "vic-results-chamber");
+    asmSection.setAttribute("aria-labelledby", "vic-results-assembly");
+    asmSection.appendChild(el("h3", null, "Legislative Assembly"));
+    asmSection.lastChild.id = "vic-results-assembly";
+    asmSection.appendChild(el(
+      "p",
+      "vic-results-chamber-note",
+      "88 districts. Vacant means the seat is not yet on Parliament’s current members list — we do not invent a winner."
+    ));
+
+    var asmSeats = {};
+    lower.forEach(function (r) {
+      if (!r.seat) return;
+      if (!asmSeats[r.seat]) asmSeats[r.seat] = [];
+      asmSeats[r.seat].push(r);
+    });
+    var asmNames = Object.keys(asmSeats).sort(collator.compare);
+    var asmList = el("ul", "vic-results-rows");
+    asmNames.forEach(function (seatName) {
+      var entries = asmSeats[seatName];
+      var sitting = entries.filter(function (r) { return !r.vacant; });
+      var vacant = entries.filter(function (r) { return r.vacant; });
+      var li = el("li", vacant.length && !sitting.length ? "vic-results-row is-vacant" : "vic-results-row");
+      li.appendChild(el("span", "vic-results-seat", seatName));
+      var detail = el("span", "vic-results-detail");
+      if (sitting.length) {
+        sitting.forEach(function (r, i) {
+          if (i) appendText(detail, "; ");
+          var name = el("span", "vic-results-name", r.name);
+          detail.appendChild(name);
+          var label = partyLabel(r);
+          if (label) {
+            appendText(detail, " · ");
+            detail.appendChild(el("span", "vic-results-party", label));
+          }
+          if (httpsUrl(r.url)) {
+            appendText(detail, " · ");
+            var a = el("a", null, "Profile");
+            a.href = r.url;
+            a.appendChild(el("span", "visually-hidden", " for " + r.name + cfg.profileSr));
+            detail.appendChild(a);
+          }
+        });
+      }
+      if (vacant.length) {
+        if (sitting.length) appendText(detail, "; ");
+        detail.appendChild(el(
+          "span",
+          "vic-results-vacant-label",
+          vacant.length === 1 ? "Vacant" : (vacant.length + " vacant places")
+        ));
+      }
+      if (!sitting.length && !vacant.length) {
+        detail.appendChild(el("span", "vic-results-vacant-label", "Vacant"));
+      }
+      li.appendChild(detail);
+      asmList.appendChild(li);
+    });
+    asmSection.appendChild(asmList);
+    body.appendChild(asmSection);
+
+    /* ---- Council: group by region ---- */
+    var lcSection = el("section", "vic-results-chamber");
+    lcSection.setAttribute("aria-labelledby", "vic-results-council");
+    lcSection.appendChild(el("h3", null, "Legislative Council"));
+    lcSection.lastChild.id = "vic-results-council";
+    lcSection.appendChild(el(
+      "p",
+      "vic-results-chamber-note",
+      "Eight regions, five members each (40 places). Party shown as a short text label only — no party colours."
+    ));
+
+    var regions = {};
+    upper.forEach(function (r) {
+      if (!r.seat) return;
+      if (!regions[r.seat]) regions[r.seat] = { sitting: [], vacant: 0 };
+      if (r.vacant) regions[r.seat].vacant += 1;
+      else regions[r.seat].sitting.push(r);
+    });
+    var regionNames = Object.keys(regions).sort(collator.compare);
+    var lcList = el("ul", "vic-results-rows");
+    regionNames.forEach(function (regionName) {
+      var pack = regions[regionName];
+      pack.sitting.sort(function (a, b) { return collator.compare(a.name, b.name); });
+      var li = el("li", pack.vacant && !pack.sitting.length ? "vic-results-row is-vacant" : "vic-results-row");
+      li.appendChild(el("span", "vic-results-seat", regionName));
+      var detail = el("span", "vic-results-detail");
+      if (pack.sitting.length) {
+        pack.sitting.forEach(function (r, i) {
+          if (i) appendText(detail, "; ");
+          detail.appendChild(el("span", "vic-results-name", r.name));
+          var label = partyLabel(r);
+          if (label) {
+            appendText(detail, " · ");
+            detail.appendChild(el("span", "vic-results-party", label));
+          }
+        });
+      }
+      if (pack.vacant) {
+        if (pack.sitting.length) appendText(detail, "; ");
+        detail.appendChild(el(
+          "span",
+          "vic-results-vacant-label",
+          pack.vacant === 1 ? "1 vacant place" : (pack.vacant + " vacant places")
+        ));
+      }
+      if (!pack.sitting.length && !pack.vacant) {
+        detail.appendChild(el("span", "vic-results-vacant-label", "Vacant"));
+      }
+      li.appendChild(detail);
+      lcList.appendChild(li);
+    });
+    lcSection.appendChild(lcList);
+    body.appendChild(lcSection);
+
+    els.vicResultsBody.replaceChildren(body);
+  }
+
   function render() {
     syncSeatGroups();
     var q = norm(els.q.value.trim());
@@ -552,7 +762,7 @@
     // Only rebuild the cards when the result actually changed. A "change" event fires when
     // the search box loses focus; rebuilding then would swallow the tap on a card button.
     var listKey = [rows.length, extrasVersion, q, chamber, party, seat, newsIndex ? newsIndex.generated_at : ""].join("|");
-    if (listKey !== lastListKey) {
+    if (view === "list" && listKey !== lastListKey) {
       lastListKey = listKey;
       var frag = document.createDocumentFragment();
       shown.forEach(function (r) { frag.appendChild(card(r)); });
@@ -562,6 +772,19 @@
       }
     }
     if (view === "map") renderMap(shown);
+    if (view === "results") renderResultsBoard();
+
+    if (view === "results" && cfg.resultsMode) {
+      var ls = rows.filter(function (r) { return r.chamber === "lower" && !r.vacant; }).length;
+      var lv = rows.filter(function (r) { return r.chamber === "lower" && r.vacant; }).length;
+      var us = rows.filter(function (r) { return r.chamber === "upper" && !r.vacant; }).length;
+      var uv = rows.filter(function (r) { return r.chamber === "upper" && r.vacant; }).length;
+      els.count.textContent =
+        "Results board: Assembly " + ls + " sitting / " + lv + " vacant; Council " +
+        us + " sitting / " + uv + " vacant. Filters apply to List and Map.";
+      return;
+    }
+
     var vacant = shown.filter(function (r) { return r.vacant; }).length;
     var text = "Showing " + (shown.length - vacant) + " of " +
       rows.filter(function (r) { return !r.vacant; }).length + " members";
@@ -574,6 +797,7 @@
     if (els.pageTitle) els.pageTitle.textContent = cfg.title;
     if (els.pageLede) els.pageLede.textContent = cfg.lede;
     if (els.electionNote) els.electionNote.textContent = cfg.electionNote;
+    syncResultsChrome();
     if (els.chamberLowerOpt) els.chamberLowerOpt.textContent = chamberLabel("lower");
     if (els.chamberUpperOpt) {
       els.chamberUpperOpt.textContent = chamberLabel("upper");
@@ -653,6 +877,7 @@
         id: m.id,
         name: m.name,
         party: m.party,
+        partyShort: m.party_short || null,
         chamber: m.chamber,
         seat: seatOf(m),
         url: m.official_url,
@@ -665,6 +890,7 @@
       return {
         name: "Vacant seat",
         party: null,
+        partyShort: null,
         chamber: chamber,
         seat: chamber === "lower" ? v.electorate : v.region,
         url: null,
@@ -674,24 +900,33 @@
 
     rows = members.concat(vacancies);
     lastListKey = null;
+    lastResultsKey = null;
+    dataMeta.last_updated = data.last_updated || null;
+    dataMeta.source = data.source || cfg.sourceDefault;
+    dataMeta.source_url = httpsUrl(data.source_url) ? data.source_url : cfg.sourceHref;
 
     els.dataLine.classList.remove("is-loading", "is-error");
     els.dataLine.textContent = "";
     els.dataLine.appendChild(document.createTextNode(
       "Data as of " + formatDate(data.last_updated) + ", source: "));
     var src = el("a", null, data.source || cfg.sourceDefault);
-    var sourceHref = httpsUrl(data.source_url) ? data.source_url : cfg.sourceHref;
+    var sourceHref = dataMeta.source_url;
     if (httpsUrl(sourceHref)) src.href = sourceHref;
     els.dataLine.appendChild(src);
     els.dataLine.appendChild(document.createTextNode("."));
 
     buildFilters();
+    syncResultsChrome();
     // Enter the map only when first landing on #map. Do not call setView("map") again
     // on a parliament switch — that would reset the current zoom and seat focus.
-    if (view === "map") {
+    if (view === "results" && !cfg.resultsMode) {
+      setView("list", false);
+    } else if (view === "map") {
       render();
     } else if (location.hash === "#map") {
       setView("map", false);
+    } else if (location.hash === "#vic-results" && cfg.resultsMode) {
+      setView("results", true);
     } else {
       render();
     }
@@ -885,9 +1120,26 @@
     loadParliament(key);
   }
 
+  function focusMainPanel(el) {
+    if (!el) return;
+    if (typeof el.scrollIntoView === "function") {
+      try { el.scrollIntoView({ block: "start" }); }
+      catch (e) { el.scrollIntoView(true); }
+    }
+    if (typeof el.focus === "function") el.focus();
+  }
+
   function syncSkipLink() {
     if (!els.skip) return;
-    els.skip.href = view === "map" ? "#map-view" : "#results";
+    // Map needs a special in-view target (#map-view). Otherwise keep the first skip on
+    // Find my seat so its label and href stay matched; Results uses #skip-vic-results.
+    if (view === "map") {
+      els.skip.href = "#map-view";
+      els.skip.textContent = "Skip to map";
+    } else {
+      els.skip.href = "#find-seat";
+      els.skip.textContent = "Skip to find my seat";
+    }
   }
 
   function setMapDetailMessage(text) {
@@ -940,17 +1192,34 @@
   }
 
   function setView(v, focus) {
+    if (v === "results" && !cfg.resultsMode) v = "list";
     var openParliament = v === "map" && (view !== "map" || mapMode !== "detail");
     view = v;
     els.viewList.setAttribute("aria-pressed", String(v === "list"));
     els.viewMap.setAttribute("aria-pressed", String(v === "map"));
+    if (els.viewResults) els.viewResults.setAttribute("aria-pressed", String(v === "results"));
     els.results.hidden = v !== "list";
     els.mapView.hidden = v !== "map";
+    if (els.vicResults) els.vicResults.hidden = v !== "results";
     syncSkipLink();
-    try { history.replaceState(null, "", v === "map" ? "#map" : location.pathname + location.search); } catch (e) { /* ignore */ }
+    try {
+      var hash = "";
+      if (v === "map") hash = "#map";
+      else if (v === "results") hash = "#vic-results";
+      history.replaceState(null, "", hash || (location.pathname + location.search));
+    } catch (e) { /* ignore */ }
     if (openParliament) enterParliamentMap();
     render();
-    if (focus) (v === "map" ? els.mapView : els.results).focus();
+    if (focus) {
+      var focusEl = v === "map" ? els.mapView : (v === "results" ? els.vicResults : els.results);
+      focusMainPanel(focusEl);
+    }
+  }
+
+  function openVicResultsBoard(focusBoard) {
+    if (!cfg.resultsMode) return;
+    if (view !== "results") setView("results", !!focusBoard);
+    else if (focusBoard) focusMainPanel(els.vicResults);
   }
 
   function setViewBox(b) {
@@ -1383,13 +1652,32 @@
   });
   els.viewList.addEventListener("click", function () { setView("list", false); });
   els.viewMap.addEventListener("click", function () { setView("map", false); });
+  if (els.viewResults) {
+    els.viewResults.addEventListener("click", function () {
+      setView("results", false);
+      focusMainPanel(els.vicResults);
+    });
+  }
+  if (els.skipVicResults) {
+    els.skipVicResults.addEventListener("click", function (e) {
+      if (!cfg.resultsMode) return;
+      e.preventDefault();
+      openVicResultsBoard(true);
+      try { history.replaceState(null, "", "#vic-results"); } catch (err) { /* ignore */ }
+    });
+  }
   if (els.skip) {
     els.skip.addEventListener("click", function (e) {
-      var target = view === "map" ? els.mapView : els.results;
-      if (!target) return;
       // Leave the #map hash alone. Following #map-view would be read as leaving the map.
+      if (view === "map") {
+        e.preventDefault();
+        focusMainPanel(els.mapView);
+        return;
+      }
+      var findSeat = document.getElementById("find-seat");
+      if (!findSeat) return;
       e.preventDefault();
-      target.focus();
+      focusMainPanel(findSeat);
     });
   }
 
@@ -1423,11 +1711,20 @@
     // The skip link’s map target. It is not a request to show the list.
     if (location.hash === "#map-view") {
       if (view !== "map") setView("map", true);
-      else if (els.mapView) els.mapView.focus();
+      else focusMainPanel(els.mapView);
       try { history.replaceState(null, "", "#map"); } catch (e) { /* ignore */ }
       return;
     }
-    var want = location.hash === "#map" ? "map" : "list";
+    if (location.hash === "#vic-results") {
+      if (!cfg.resultsMode) {
+        if (view !== "list") setView("list", false);
+        return;
+      }
+      openVicResultsBoard(true);
+      return;
+    }
+    var want = "list";
+    if (location.hash === "#map") want = "map";
     if (want !== view) setView(want, false);
   });
 

@@ -34,7 +34,7 @@ report if a source does not allow reuse.
 
 | # | Stage | Status | Notes |
 |---|-------|--------|-------|
-| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | 🔄 | Member refresh from Parliament of Victoria current list (fetched 4 Dec 2026): 68 Assembly + 33 Council sitting; 20 Assembly + 7 Council seats vacant until Parliament lists them (no invented winners). Validators green. Results-mode UI still pending |
+| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | 🔄 | Gate A refresh on main (Parliament list): sitting vs vacant kept honest. Gate B: Vic Results view (sitting vs vacant board from `members.json` / vacancies; party text labels; Data as of; Parliament + VEC links). Gate C review still pending |
 | 15 | Compliance and launch | ⛔ | Last phase. About page, sitemap, robots.txt, privacy, final review. See blockers |
 
 ## Product value backlog (owner 26 Nov 2026)
@@ -48,7 +48,7 @@ questions, brainstorm-later items): Project store
 |---|-------|--------|-------|
 | 16 | Find my seat | 🔄 | Postcode/suburb → **Federal MP + State MP** (current). Lookup: Political Gadgets CSV (CC BY 4.0; AEC + Geoscape). No seat-win history in v1 |
 | 17 | Compare seats | 🔄 | Side-by-side seats/members (cross-parliament). Neutral text parties. PR pending merge |
-| 18 | About + elections primer | ⏳ | Short About + plain-English how-elections-work with official links (AEC/VEC/parliament). Not Wikipedia copy. Thin About may precede full Stage 15 |
+| 18 | About + elections primer | ✅ | `about.html` thin About + plain-English primer with official AEC / VEC / PEO / Parliament links (own words). Footer link from `index.html`. Merged #36. Full Stage 15 compliance pack still separate |
 | 19 | Historic seat map (one parliament) | 🔄 | Vic LA 2022 pilot (`historic.html`): hatch patterns + party abbreviations (not party colours). Results © VEC CC BY 4.0; boundaries DataVic CC BY 4.0. PR pending merge |
 
 **Brainstorm later (do not schedule):** budget/inflation/GDP digest (ABS etc.); major
