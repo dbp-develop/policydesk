@@ -266,6 +266,7 @@
     pageLede: document.getElementById("page-lede"),
     results: document.getElementById("results"),
     skip: document.querySelector(".skip-link"),
+    skipVicResults: document.getElementById("skip-vic-results"),
     viewList: document.getElementById("view-list"),
     viewMap: document.getElementById("view-map"),
     viewResults: document.getElementById("view-results"),
@@ -551,9 +552,7 @@
     if (els.viewResults) els.viewResults.hidden = !on;
     var toggle = els.viewList && els.viewList.parentNode;
     if (toggle && toggle.classList) toggle.classList.toggle("has-results", on);
-    document.querySelectorAll('a.skip-link[href="#vic-results"]').forEach(function (a) {
-      a.hidden = !on;
-    });
+    if (els.skipVicResults) els.skipVicResults.hidden = !on;
     if (!on && view === "results") setView("list", false);
   }
 
@@ -927,7 +926,7 @@
     } else if (location.hash === "#map") {
       setView("map", false);
     } else if (location.hash === "#vic-results" && cfg.resultsMode) {
-      setView("results", false);
+      setView("results", true);
     } else {
       render();
     }
@@ -1121,11 +1120,26 @@
     loadParliament(key);
   }
 
+  function focusMainPanel(el) {
+    if (!el) return;
+    if (typeof el.scrollIntoView === "function") {
+      try { el.scrollIntoView({ block: "start" }); }
+      catch (e) { el.scrollIntoView(true); }
+    }
+    if (typeof el.focus === "function") el.focus();
+  }
+
   function syncSkipLink() {
     if (!els.skip) return;
-    if (view === "map") els.skip.href = "#map-view";
-    else if (view === "results") els.skip.href = "#vic-results";
-    else els.skip.href = "#results";
+    // Map needs a special in-view target (#map-view). Otherwise keep the first skip on
+    // Find my seat so its label and href stay matched; Results uses #skip-vic-results.
+    if (view === "map") {
+      els.skip.href = "#map-view";
+      els.skip.textContent = "Skip to map";
+    } else {
+      els.skip.href = "#find-seat";
+      els.skip.textContent = "Skip to find my seat";
+    }
   }
 
   function setMapDetailMessage(text) {
@@ -1198,8 +1212,14 @@
     render();
     if (focus) {
       var focusEl = v === "map" ? els.mapView : (v === "results" ? els.vicResults : els.results);
-      if (focusEl) focusEl.focus();
+      focusMainPanel(focusEl);
     }
+  }
+
+  function openVicResultsBoard(focusBoard) {
+    if (!cfg.resultsMode) return;
+    if (view !== "results") setView("results", !!focusBoard);
+    else if (focusBoard) focusMainPanel(els.vicResults);
   }
 
   function setViewBox(b) {
@@ -1633,15 +1653,31 @@
   els.viewList.addEventListener("click", function () { setView("list", false); });
   els.viewMap.addEventListener("click", function () { setView("map", false); });
   if (els.viewResults) {
-    els.viewResults.addEventListener("click", function () { setView("results", false); });
+    els.viewResults.addEventListener("click", function () {
+      setView("results", false);
+      focusMainPanel(els.vicResults);
+    });
+  }
+  if (els.skipVicResults) {
+    els.skipVicResults.addEventListener("click", function (e) {
+      if (!cfg.resultsMode) return;
+      e.preventDefault();
+      openVicResultsBoard(true);
+      try { history.replaceState(null, "", "#vic-results"); } catch (err) { /* ignore */ }
+    });
   }
   if (els.skip) {
     els.skip.addEventListener("click", function (e) {
-      var target = view === "map" ? els.mapView : (view === "results" ? els.vicResults : els.results);
-      if (!target) return;
       // Leave the #map hash alone. Following #map-view would be read as leaving the map.
+      if (view === "map") {
+        e.preventDefault();
+        focusMainPanel(els.mapView);
+        return;
+      }
+      var findSeat = document.getElementById("find-seat");
+      if (!findSeat) return;
       e.preventDefault();
-      target.focus();
+      focusMainPanel(findSeat);
     });
   }
 
@@ -1675,13 +1711,20 @@
     // The skip link’s map target. It is not a request to show the list.
     if (location.hash === "#map-view") {
       if (view !== "map") setView("map", true);
-      else if (els.mapView) els.mapView.focus();
+      else focusMainPanel(els.mapView);
       try { history.replaceState(null, "", "#map"); } catch (e) { /* ignore */ }
+      return;
+    }
+    if (location.hash === "#vic-results") {
+      if (!cfg.resultsMode) {
+        if (view !== "list") setView("list", false);
+        return;
+      }
+      openVicResultsBoard(true);
       return;
     }
     var want = "list";
     if (location.hash === "#map") want = "map";
-    else if (location.hash === "#vic-results") want = "results";
     if (want !== view) setView(want, false);
   });
 

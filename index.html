@@ -14,7 +14,7 @@
 <body>
   <a class="skip-link" href="#find-seat">Skip to find my seat</a>
   <a class="skip-link" href="#compare-seats">Skip to compare seats</a>
-  <a class="skip-link" href="#vic-results">Skip to Victoria results board</a>
+  <a class="skip-link" id="skip-vic-results" href="#vic-results">Skip to Victoria results board</a>
   <a class="skip-link" href="#results">Skip to member list</a>
 
   <header class="site-header">
@@ -26,7 +26,7 @@
   </header>
 
   <main class="wrap">
-    <section id="find-seat" class="find-seat" aria-labelledby="find-seat-title">
+    <section id="find-seat" class="find-seat" aria-labelledby="find-seat-title" tabindex="-1">
       <h2 id="find-seat-title">Find my seat</h2>
       <p class="find-seat-lede">Enter an Australian postcode to see the current federal MP and state or territory MP for that area. If the postcode covers more than one seat, choose a suburb.</p>
       <form id="find-seat-form" class="find-seat-form" role="search" aria-label="Find my seat by postcode">
