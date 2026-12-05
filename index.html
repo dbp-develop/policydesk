@@ -14,7 +14,8 @@
 <body>
   <a class="skip-link" href="#find-seat">Skip to find my seat</a>
   <a class="skip-link" href="#compare-seats">Skip to compare seats</a>
-  <a class="skip-link" href="#results">Skip to results</a>
+  <a class="skip-link" href="#vic-results">Skip to Victoria results board</a>
+  <a class="skip-link" href="#results">Skip to member list</a>
 
   <header class="site-header">
     <div class="wrap">
@@ -125,7 +126,7 @@
 
     <section class="notice" aria-label="About this data">
       <p id="data-line" class="is-loading">Loading data…</p>
-      <p id="election-note">The Victorian state election is on 28 November 2026. This list shows members before the election and will be updated once results are official.</p>
+      <p id="election-note">Victorian state election: 28 November 2026. For Victoria, the Results view shows sitting members versus vacant seats from the Parliament of Victoria current list — not a live tally.</p>
     </section>
 
     <form id="filters" class="filters" role="search" aria-label="Filter members">
@@ -179,11 +180,16 @@
       <div class="view-toggle" role="group" aria-label="View">
         <button type="button" id="view-list" class="toggle" aria-pressed="true">List</button>
         <button type="button" id="view-map" class="toggle" aria-pressed="false">Map</button>
+        <button type="button" id="view-results" class="toggle" aria-pressed="false" hidden>Results</button>
       </div>
     </div>
 
-    <section id="results" aria-label="Results" tabindex="-1">
+    <section id="results" aria-label="Member list" tabindex="-1">
       <ul id="list" class="cards"></ul>
+    </section>
+
+    <section id="vic-results" class="vic-results" aria-labelledby="vic-results-title" tabindex="-1" hidden>
+      <div id="vic-results-body" class="vic-results-body"></div>
     </section>
 
     <section id="map-view" class="map-view" aria-label="Map" tabindex="-1" hidden>
