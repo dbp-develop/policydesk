@@ -610,6 +610,75 @@ a:hover { text-decoration-thickness: 2px; }
 .site-footer p { margin: 0 0 8px; }
 .site-footer p:last-child { margin-bottom: 0; }
 
+/* About + elections primer (Stage 18) */
+.brand-link {
+  color: inherit;
+  text-decoration: none;
+}
+.brand-link:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.about-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+}
+.about-nav a {
+  color: var(--paper);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.about-nav a[aria-current="page"] {
+  color: var(--saffron);
+  font-weight: 600;
+  text-decoration: none;
+}
+.about-main {
+  padding: 24px 16px 40px;
+}
+.about-section {
+  margin: 0 0 24px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.about-section h2 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+}
+.about-section h3 {
+  margin: 20px 0 8px;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+.about-section p {
+  margin: 0 0 12px;
+  max-width: 42rem;
+}
+.about-section p:last-child { margin-bottom: 0; }
+.about-cite,
+.about-note {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.375rem;
+}
+.about-links {
+  margin: 0 0 12px;
+  padding-left: 1.25rem;
+  max-width: 42rem;
+}
+.about-links li { margin: 0 0 8px; }
+@media (min-width: 768px) {
+  .about-main { padding-left: 24px; padding-right: 24px; }
+}
+
 /* Map */
 .map-view { margin-bottom: 32px; }
 .map-layer {
