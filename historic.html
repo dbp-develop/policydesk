@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historic Vic map (2022) · The Policy Desk AU</title>
+  <meta name="description" content="Pilot historic seat map: Victoria Legislative Assembly districts after the 2022 state election. Hatch patterns and party abbreviations — not party colours. Source: Victorian Electoral Commission.">
+  <meta name="theme-color" content="#14213D">
+  <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-historic">
+  <a class="skip-link" href="#historic-map">Skip to historic map</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand"><a href="index.html">The Policy Desk <span class="brand-au">AU</span></a></p>
+      <h1>Historic seat map (pilot)</h1>
+      <p class="lede">Victoria Legislative Assembly after the 2022 state election. Patterns and short party labels only — not party colour fills.</p>
+      <p class="historic-nav"><a href="index.html">← Back to current members</a></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="historic-map" class="historic" aria-labelledby="historic-title">
+      <h2 id="historic-title">Victoria · Legislative Assembly · 2022</h2>
+      <p class="historic-lede">Election day 26 November 2022. Narracan was filled at a supplementary election on 28 January 2023. Boundaries are the same 2022 Assembly districts used on the live map.</p>
+
+      <div class="historic-toolbar">
+        <label for="historic-party-filter">Show party</label>
+        <select id="historic-party-filter">
+          <option value="">All parties</option>
+        </select>
+        <button type="button" class="btn" id="historic-reset-zoom">Whole state</button>
+      </div>
+
+      <ul id="historic-legend" class="historic-legend" aria-label="Party pattern legend"></ul>
+
+      <div class="map-frame historic-map-frame">
+        <svg id="historic-svg" class="map historic-svg" role="img" aria-labelledby="historic-svg-title" viewBox="0 0 10000 7200">
+          <title id="historic-svg-title">Victoria Legislative Assembly districts, 2022 election winners</title>
+        </svg>
+        <p id="historic-map-status" class="map-status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="map-hint">Tap a district for the elected member. Drag to move; pinch or Ctrl+scroll to zoom. Hatch patterns mark parties — not party colours.</p>
+
+      <div id="historic-detail" class="map-detail historic-detail" hidden></div>
+
+      <details class="historic-list-wrap">
+        <summary>Text list of all 88 districts</summary>
+        <ul id="historic-seat-list" class="seat-buttons historic-seat-list"></ul>
+      </details>
+
+      <p id="historic-credit" class="map-credit"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Created by The Policy Desk AU (@PolicyDeskAU)</strong></p>
+      <p>Historic results: <a href="https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results">Victorian Electoral Commission</a>,
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Attribute: © Victorian Electoral Commission.
+        Boundaries: Victorian Electoral Commission via DataVic, CC BY 4.0, simplified by us.</p>
+      <p>Code: <a href="https://github.com/dbp-develop/policydesk/blob/main/LICENSE">AGPL-3.0</a>.
+        Our data and text: <a href="https://github.com/dbp-develop/policydesk/blob/main/LICENSE-DATA.md">CC BY-SA 4.0</a>.</p>
+      <p><a href="index.html">Current members directory</a> ·
+        <a href="https://github.com/dbp-develop/policydesk">Source code on GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="js/historic-map.js" defer></script>
+</body>
+</html>

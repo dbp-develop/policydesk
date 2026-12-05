@@ -32,6 +32,8 @@
   --map-faded-stroke: #8A8577;
   --map-hover: #FBDFA6;
   --map-selected-stroke: #14213D;
+  /* Hatch/dot ink for historic map — contrast on --map-default; not a party colour. */
+  --map-pattern-ink: #14213D;
   /* ViewBoxes are about 10000 wide, so this dash reads on screen at full extent. */
   --map-dash: 120 80;
 }
@@ -56,6 +58,7 @@
     --map-faded-stroke: #8E98AB;
     --map-hover: #5A4314;
     --map-selected-stroke: #FAF8F3;
+    --map-pattern-ink: #FAF8F3;
   }
 }
 
@@ -1111,4 +1114,117 @@ a:hover { text-decoration-thickness: 2px; }
   }
   .vic-results-detail { flex: 1 1 auto; text-align: right; }
   .map { max-height: 70vh; }
+}
+
+/* —— Stage 19: historic seat map pilot (patterns + labels, not party colours) —— */
+.page-historic .brand a {
+  color: inherit;
+  text-decoration: none;
+}
+.historic-nav { margin: 8px 0 0; font-size: 0.9375rem; }
+.historic { margin: 24px 0 40px; }
+.historic-lede { color: var(--muted); max-width: 40rem; }
+.historic-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+}
+.historic-toolbar label { font-weight: 600; }
+.historic-legend {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 0.875rem;
+}
+.historic-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.historic-swatch {
+  display: inline-block;
+  width: 28px;
+  height: 18px;
+  border: 1px solid var(--map-stroke);
+  background-color: var(--map-default);
+  background-size: 10px 10px;
+  flex-shrink: 0;
+}
+/* Legend swatches mirror SVG hatch/dot patterns — ink via --map-pattern-ink (not party colours). */
+.historic-swatch-alp {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 3px,
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
+  );
+}
+.historic-swatch-lib {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 3px,
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
+  );
+}
+.historic-swatch-nat {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 3px,
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
+  );
+}
+.historic-swatch-grn {
+  background-image: radial-gradient(var(--map-pattern-ink) 1.4px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+.historic-pattern-bg { fill: var(--map-default); }
+.historic-pattern-stroke {
+  fill: none;
+  stroke: var(--map-pattern-ink);
+  stroke-width: 18;
+  stroke-linecap: square;
+}
+.historic-pattern-dot { fill: var(--map-pattern-ink); }
+/* Pattern fills are set in js/historic-map.js (inline style url(#pat-…)).
+   Fragment-only url() in this external stylesheet would resolve against css/
+   and miss the SVG <pattern> defs in historic.html. */
+.page-historic .historic-seat { fill: var(--map-default); }
+.page-historic .historic-seat.is-dim {
+  /* Beat inline pattern fill while a party filter dims non-matches. */
+  fill: var(--map-faded) !important;
+  stroke: var(--map-faded-stroke);
+  stroke-dasharray: var(--map-dash);
+}
+.page-historic .historic-seat.is-selected {
+  fill: var(--saffron) !important;
+  stroke: var(--map-selected-stroke);
+  stroke-width: 2;
+  stroke-dasharray: none;
+}
+.page-historic .historic-seat:hover { filter: brightness(0.97); }
+.page-historic .historic-seat.is-selected:hover { filter: none; }
+.historic-detail .historic-meta,
+.historic-detail .historic-note { color: var(--muted); font-size: 0.9375rem; }
+.historic-list-wrap { margin-top: 20px; }
+.historic-seat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.historic-svg { max-height: 60vh; }
+@media (min-width: 768px) {
+  .historic-svg { max-height: 70vh; }
 }

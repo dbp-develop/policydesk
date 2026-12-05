@@ -49,7 +49,7 @@ questions, brainstorm-later items): Project store
 | 16 | Find my seat | 🔄 | Postcode/suburb → **Federal MP + State MP** (current). Lookup: Political Gadgets CSV (CC BY 4.0; AEC + Geoscape). No seat-win history in v1 |
 | 17 | Compare seats | 🔄 | Side-by-side seats/members (cross-parliament). Neutral text parties. PR pending merge |
 | 18 | About + elections primer | ✅ | `about.html` thin About + plain-English primer with official AEC / VEC / PEO / Parliament links (own words). Footer link from `index.html`. Merged #36. Full Stage 15 compliance pack still separate |
-| 19 | Historic seat map (one parliament) | ⏳ | Pilot one parliament. Patterns/labels/symbols — not party colours. Owner picks parliament |
+| 19 | Historic seat map (one parliament) | 🔄 | Vic LA 2022 pilot (`historic.html`): hatch patterns + party abbreviations (not party colours). Results © VEC CC BY 4.0; boundaries DataVic CC BY 4.0. PR pending merge |
 
 **Brainstorm later (do not schedule):** budget/inflation/GDP digest (ABS etc.); major
 events timeline. **Far future / high care:** promise-kept tracker.
