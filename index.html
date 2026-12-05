@@ -19,14 +19,29 @@
 
   <header class="site-header">
     <div class="wrap">
-      <p class="brand">The Policy Desk <span class="brand-au">AU</span></p>
+      <div class="masthead">
+        <p class="brand">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="none" stroke="currentColor" stroke-width="1.3" d="M12 2.8 13.15 10.2 20.6 12 13.15 13.8 12 21.2 10.85 13.8 3.4 12 10.85 10.2 Z"/>
+            <circle cx="12" cy="12" r="1.55" fill="#F4A300"/>
+          </svg>
+          <span class="brand-words">The Policy Desk <span class="brand-au">AU</span></span>
+        </p>
+        <nav class="site-nav" aria-label="Site">
+          <a href="index.html" aria-current="page">Directory home</a>
+          <a href="about.html">About</a>
+          <a href="historic.html">Historic Vic map (2022 election)</a>
+        </nav>
+      </div>
       <h1 id="page-title">Members of the Parliament of Victoria</h1>
       <p class="lede" id="page-lede">Find your state MP. Search by name, party, chamber, electorate or region.</p>
     </div>
   </header>
 
   <main class="wrap">
+    <div class="atlas-stage">
     <section id="find-seat" class="find-seat" aria-labelledby="find-seat-title" tabindex="-1">
+      <div class="find-seat-card">
       <h2 id="find-seat-title">Find my seat</h2>
       <p class="find-seat-lede">Enter an Australian postcode to see the current federal MP and state or territory MP for that area. If the postcode covers more than one seat, choose a suburb.</p>
       <form id="find-seat-form" class="find-seat-form" role="search" aria-label="Find my seat by postcode">
@@ -46,6 +61,7 @@
       </form>
       <div id="find-seat-status" class="find-seat-status" role="status" aria-live="polite"></div>
       <div id="find-seat-results" class="find-seat-results" hidden></div>
+      </div>
       <p class="find-seat-note">Seat matches are approximate. A postcode or suburb can span more than one electorate. This is not an official enrolment check.
         Confirm with the <a href="https://electorate.aec.gov.au/">Australian Electoral Commission</a>
         or your state or territory electoral commission before voting.
@@ -53,6 +69,27 @@
         (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>),
         from AEC federal boundaries and Geoscape state electoral boundaries.</p>
     </section>
+
+    <div class="atlas-map" aria-hidden="true">
+      <svg id="atlas-outline" class="atlas-outline" viewBox="0 0 10000 5367" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+
+    <div class="parliament-picker">
+      <p id="parliament-picker-label" class="picker-label">Parliament</p>
+      <div class="parliament-chips" role="group" aria-labelledby="parliament-picker-label">
+        <button type="button" class="parliament-chip" data-parliament="vic" aria-pressed="true">Victoria</button>
+        <button type="button" class="parliament-chip" data-parliament="federal" aria-pressed="false">Federal (House + Senate)</button>
+        <button type="button" class="parliament-chip" data-parliament="nsw" aria-pressed="false">New South Wales</button>
+        <button type="button" class="parliament-chip" data-parliament="qld" aria-pressed="false">Queensland</button>
+        <button type="button" class="parliament-chip" data-parliament="wa" aria-pressed="false">Western Australia</button>
+        <button type="button" class="parliament-chip" data-parliament="sa" aria-pressed="false">South Australia</button>
+        <button type="button" class="parliament-chip" data-parliament="tas" aria-pressed="false">Tasmania</button>
+        <button type="button" class="parliament-chip" data-parliament="act" aria-pressed="false">Australian Capital Territory</button>
+        <button type="button" class="parliament-chip" data-parliament="nt" aria-pressed="false">Northern Territory</button>
+      </div>
+    </div>
+    </div>
+    <p id="atlas-credit" class="atlas-credit"></p>
 
     <section id="compare-seats" class="compare-seats" aria-labelledby="compare-seats-title">
       <h2 id="compare-seats-title">Compare seats</h2>
@@ -135,9 +172,9 @@
         <input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. Bendigo or Smith">
       </div>
       <div class="filter-row">
-        <div class="field">
+        <div class="field field-parliament" aria-hidden="true">
           <label for="parliament">Parliament</label>
-          <select id="parliament" name="parliament">
+          <select id="parliament" name="parliament" class="parliament-select" tabindex="-1">
             <option value="vic">Victoria</option>
             <option value="federal">Federal (House + Senate)</option>
             <option value="nsw">New South Wales</option>

@@ -820,6 +820,14 @@
     if (els.seatLabel) els.seatLabel.textContent = cfg.seatFilterLabel;
     if (els.seatAllOpt) els.seatAllOpt.textContent = cfg.seatAllLabel;
     if (els.mapDesc) els.mapDesc.textContent = cfg.mapDesc;
+    syncParliamentChips();
+  }
+
+  function syncParliamentChips() {
+    var key = els.parliament ? els.parliament.value : parliamentKey;
+    document.querySelectorAll(".parliament-chip").forEach(function (chip) {
+      chip.setAttribute("aria-pressed", chip.dataset.parliament === key ? "true" : "false");
+    });
   }
 
   var pendingFocus = null; // { seat: string, chamber: "lower"|"upper"|"" }
@@ -1035,6 +1043,46 @@
       });
     }
     return overviewPromise;
+  }
+
+  function drawAtlasBackdrop() {
+    var svg = document.getElementById("atlas-outline");
+    if (!svg) return;
+    loadOverview().then(function () {
+      if (!overviewDoc || svg.dataset.ready) return;
+      var box = overviewDoc.viewBox;
+      if (box && box.length === 4) svg.setAttribute("viewBox", box.join(" "));
+      var g = document.createElementNS(SVG_NS, "g");
+      var features = overviewDoc.features.slice().sort(function (a, b) {
+        if (a.name === "Victoria") return 1;
+        if (b.name === "Victoria") return -1;
+        return 0;
+      });
+      features.forEach(function (f) {
+        var p = document.createElementNS(SVG_NS, "path");
+        p.setAttribute("d", f.d);
+        p.setAttribute("class", f.name === "Victoria" ? "atlas-state is-vic" : "atlas-state");
+        g.appendChild(p);
+      });
+      svg.appendChild(g);
+      svg.dataset.ready = "1";
+      var credit = document.getElementById("atlas-credit");
+      if (!credit) return;
+      var d = overviewDoc;
+      function link(text, href) {
+        if (!httpsUrl(href)) return document.createTextNode(text);
+        var a = document.createElement("a");
+        a.textContent = text;
+        a.href = href;
+        return a;
+      }
+      credit.replaceChildren(
+        document.createTextNode(d.credit || ("Electoral boundaries: " + (d.source || "") + ". ")),
+        document.createTextNode(" "),
+        link(d.licence || "Licence", d.licence_url),
+        document.createTextNode(". " + (d.boundary_version || ""))
+      );
+    });
   }
 
   function loadBoundaries(generation) {
@@ -1650,6 +1698,13 @@
   els.mapView.querySelectorAll("[data-zoom]").forEach(function (b) {
     b.addEventListener("click", function () { zoomTo(b.dataset.zoom); });
   });
+  document.querySelectorAll(".parliament-chip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      if (!els.parliament || els.parliament.value === chip.dataset.parliament) return;
+      els.parliament.value = chip.dataset.parliament;
+      els.parliament.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+  });
   els.viewList.addEventListener("click", function () { setView("list", false); });
   els.viewMap.addEventListener("click", function () { setView("map", false); });
   if (els.viewResults) {
@@ -1762,5 +1817,6 @@
   if (params.get("parliament") && PARLIAMENTS[params.get("parliament")]) {
     start = params.get("parliament");
   }
+  drawAtlasBackdrop();
   loadParliament(start);
 })();
