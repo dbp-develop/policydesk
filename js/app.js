@@ -825,9 +825,13 @@
 
   function syncParliamentChips() {
     var key = els.parliament ? els.parliament.value : parliamentKey;
+    var current = document.getElementById("parliament-menu-current");
     document.querySelectorAll(".parliament-chip").forEach(function (chip) {
-      chip.setAttribute("aria-pressed", chip.dataset.parliament === key ? "true" : "false");
+      var on = chip.dataset.parliament === key;
+      chip.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on && current) current.textContent = chip.textContent;
     });
+    syncAtlasHighlight();
   }
 
   var pendingFocus = null; // { seat: string, chamber: "lower"|"upper"|"" }
@@ -1026,62 +1030,312 @@
       txt(". " + (d.boundary_version || "")));
   }
 
-  function loadOverview() {
+  function fetchOverviewDoc() {
+    if (overviewDoc) return Promise.resolve(overviewDoc);
     if (!overviewPromise) {
       overviewPromise = fetch(OVERVIEW_URL, { cache: "no-cache" }).then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);
         return r.json();
       }).then(function (doc) {
         overviewDoc = doc;
-        els.mapStatus.textContent = "";
+        paintAtlas(doc);
         return doc;
-      }).catch(function () {
+      }).catch(function (err) {
+        // Drop the promise so the live map can retry. Do not touch its status.
         overviewPromise = null;
-        overviewDoc = null;
-        els.mapStatus.textContent = "Sorry, the map could not be loaded. The list view still works.";
-        if (els.mapHint) els.mapHint.hidden = true;
+        throw err;
       });
     }
     return overviewPromise;
   }
 
-  function drawAtlasBackdrop() {
+  function loadOverview() {
+    return fetchOverviewDoc().then(function (doc) {
+      // A hero fetch, or a result that lands after a state map is open, must
+      // not clear or replace #map-status.
+      if (view === "map" && mapMode === "overview" && els.mapStatus) {
+        els.mapStatus.textContent = "";
+      }
+      return doc;
+    }).catch(function () {
+      if (view === "map" && mapMode === "overview") {
+        if (els.mapStatus) {
+          els.mapStatus.textContent = "Sorry, the map could not be loaded. The list view still works.";
+        }
+        if (els.mapHint) els.mapHint.hidden = true;
+      }
+    });
+  }
+
+  var atlasFull = null;
+  var atlasView = null;
+  var atlasPointers = {};
+  var atlasGesture = null;
+  var atlasSuppressClick = false;
+  var atlasLastTouch = 0;
+  var atlasBound = false;
+
+  function closeParliamentMenu() {
+    var menu = document.getElementById("parliament-menu");
+    if (menu) menu.open = false;
+  }
+
+  function syncAtlasHighlight() {
     var svg = document.getElementById("atlas-outline");
     if (!svg) return;
-    loadOverview().then(function () {
-      if (!overviewDoc || svg.dataset.ready) return;
-      var box = overviewDoc.viewBox;
-      if (box && box.length === 4) svg.setAttribute("viewBox", box.join(" "));
-      var g = document.createElementNS(SVG_NS, "g");
-      var features = overviewDoc.features.slice().sort(function (a, b) {
-        if (a.name === "Victoria") return 1;
-        if (b.name === "Victoria") return -1;
-        return 0;
-      });
-      features.forEach(function (f) {
-        var p = document.createElementNS(SVG_NS, "path");
-        p.setAttribute("d", f.d);
-        p.setAttribute("class", f.name === "Victoria" ? "atlas-state is-vic" : "atlas-state");
-        g.appendChild(p);
-      });
-      svg.appendChild(g);
-      svg.dataset.ready = "1";
-      var credit = document.getElementById("atlas-credit");
-      if (!credit) return;
-      var d = overviewDoc;
-      function link(text, href) {
-        if (!httpsUrl(href)) return document.createTextNode(text);
-        var a = document.createElement("a");
-        a.textContent = text;
-        a.href = href;
-        return a;
+    var key = els.parliament ? els.parliament.value : parliamentKey;
+    var paths = svg.querySelectorAll("path.atlas-state");
+    for (var i = 0; i < paths.length; i++) {
+      var p = paths[i];
+      var on = key !== "federal" && p.dataset.parliament === key;
+      p.classList.toggle("is-current", on);
+      if (on) {
+        p.setAttribute("aria-current", "true");
+        if (p.parentNode) p.parentNode.appendChild(p);
+      } else {
+        p.removeAttribute("aria-current");
       }
-      credit.replaceChildren(
-        document.createTextNode(d.credit || ("Electoral boundaries: " + (d.source || "") + ". ")),
-        document.createTextNode(" "),
-        link(d.licence || "Licence", d.licence_url),
-        document.createTextNode(". " + (d.boundary_version || ""))
-      );
+    }
+  }
+
+  function setAtlasStatus(text) {
+    var status = document.getElementById("atlas-status");
+    if (status) status.textContent = text || "";
+  }
+
+  function setAtlasView(b) {
+    var svg = document.getElementById("atlas-outline");
+    if (!svg || !atlasFull) return;
+    var full = atlasFull;
+    var ratio = full[3] / Math.max(full[2], 1);
+    var minW = full[2] * 0.12;
+    var w = Math.max(b[2], minW);
+    var h = Math.max(b[3], minW * ratio);
+    if (h / w > ratio) w = h / ratio;
+    else h = w * ratio;
+    if (w > full[2] || h > full[3]) {
+      var fit = Math.min(full[2] / w, full[3] / h);
+      w *= fit;
+      h *= fit;
+    }
+    var cx = b[0] + b[2] / 2;
+    var cy = b[1] + b[3] / 2;
+    if (w >= full[2] - 0.5) cx = full[0] + full[2] / 2;
+    else cx = Math.min(Math.max(cx, full[0] + w / 2), full[0] + full[2] - w / 2);
+    if (h >= full[3] - 0.5) cy = full[1] + full[3] / 2;
+    else cy = Math.min(Math.max(cy, full[1] + h / 2), full[1] + full[3] - h / 2);
+    atlasView = [cx - w / 2, cy - h / 2, w, h];
+    svg.classList.toggle("is-zoomed", w < full[2] * 0.98 || h < full[3] * 0.98);
+    svg.setAttribute("viewBox", atlasView.map(function (n) { return Math.round(n); }).join(" "));
+  }
+
+  function paintAtlas(doc) {
+    var svg = document.getElementById("atlas-outline");
+    if (!svg || !doc || !doc.features) return;
+    setAtlasStatus("");
+    if (svg.dataset.ready === "1") {
+      syncAtlasHighlight();
+      return;
+    }
+    var box = doc.viewBox;
+    if (!box || box.length !== 4) return;
+    atlasFull = box.slice();
+    svg.setAttribute("viewBox", box.join(" "));
+    var g = document.createElementNS(SVG_NS, "g");
+    var cur = els.parliament ? els.parliament.value : parliamentKey;
+    var features = doc.features.slice().sort(function (a, b) {
+      var ak = STATE_TO_PARLIAMENT[a.name];
+      var bk = STATE_TO_PARLIAMENT[b.name];
+      if (ak && ak === cur) return 1;
+      if (bk && bk === cur) return -1;
+      return 0;
+    });
+    features.forEach(function (f) {
+      var p = document.createElementNS(SVG_NS, "path");
+      var liveKey = STATE_TO_PARLIAMENT[f.name];
+      p.setAttribute("d", f.d);
+      p.setAttribute("class", "atlas-state" + (liveKey ? " is-live" : ""));
+      var title = document.createElementNS(SVG_NS, "title");
+      title.textContent = liveKey
+        ? f.name + " — open state parliament map"
+        : f.name + " — not listed on this site yet";
+      p.appendChild(title);
+      if (liveKey) {
+        p.dataset.parliament = liveKey;
+        p.setAttribute("role", "button");
+        p.setAttribute("tabindex", "0");
+        p.setAttribute("aria-label", title.textContent);
+      }
+      g.appendChild(p);
+    });
+    svg.appendChild(g);
+    setAtlasView(box);
+    svg.dataset.ready = "1";
+    syncAtlasHighlight();
+    var credit = document.getElementById("atlas-credit");
+    if (!credit) return;
+    function link(text, href) {
+      if (!httpsUrl(href)) return document.createTextNode(text);
+      var a = document.createElement("a");
+      a.textContent = text;
+      a.href = href;
+      return a;
+    }
+    credit.replaceChildren(
+      document.createTextNode(doc.credit || ("Electoral boundaries: " + (doc.source || "") + ". ")),
+      document.createTextNode(" "),
+      link(doc.licence || "Licence", doc.licence_url),
+      document.createTextNode(". " + (doc.boundary_version || ""))
+    );
+  }
+
+  function drawAtlasBackdrop() {
+    bindAtlasInteractions();
+    fetchOverviewDoc().then(function (doc) {
+      paintAtlas(doc);
+    }).catch(function () {
+      var svg = document.getElementById("atlas-outline");
+      if (!svg || svg.dataset.ready !== "1") {
+        setAtlasStatus("Sorry, the map could not be loaded. The list view still works.");
+      }
+    });
+  }
+
+  function openAtlasParliament(key) {
+    if (!key || !PARLIAMENTS[key]) return;
+    closeParliamentMenu();
+    var showMap = view !== "map";
+    if (key !== parliamentKey || view === "map") focusParliamentFromMap(key);
+    if (showMap) setView("map", true);
+  }
+
+  function bindAtlasInteractions() {
+    if (atlasBound) return;
+    var svg = document.getElementById("atlas-outline");
+    if (!svg) return;
+    atlasBound = true;
+
+    function ready() { return !!(atlasView && atlasFull); }
+    function unitsPerPx() {
+      var r = svg.getBoundingClientRect();
+      return Math.max(atlasView[2] / Math.max(r.width, 1), atlasView[3] / Math.max(r.height, 1));
+    }
+    function zoomAround(clientX, clientY, factor) {
+      var r = svg.getBoundingClientRect();
+      var k = unitsPerPx();
+      var px = atlasView[0] + atlasView[2] / 2 + (clientX - (r.left + r.width / 2)) * k;
+      var py = atlasView[1] + atlasView[3] / 2 + (clientY - (r.top + r.height / 2)) * k;
+      var w = atlasView[2] * factor;
+      var h = atlasView[3] * factor;
+      var fx = (px - atlasView[0]) / atlasView[2];
+      var fy = (py - atlasView[1]) / atlasView[3];
+      setAtlasView([px - fx * w, py - fy * h, w, h]);
+    }
+    function zoomBy(factor) {
+      if (!ready()) return;
+      var cx = atlasView[0] + atlasView[2] / 2;
+      var cy = atlasView[1] + atlasView[3] / 2;
+      setAtlasView([cx - atlasView[2] * factor / 2, cy - atlasView[3] * factor / 2, atlasView[2] * factor, atlasView[3] * factor]);
+    }
+    function selectAt(x, y) {
+      var hit = document.elementFromPoint(x, y);
+      var p = hit && hit.closest && hit.closest("#atlas-outline path.atlas-state");
+      if (p && p.dataset.parliament) openAtlasParliament(p.dataset.parliament);
+    }
+    function pointerList() {
+      return Object.keys(atlasPointers).map(function (k) { return atlasPointers[k]; });
+    }
+    function startGesture() {
+      var ps = pointerList();
+      if (!ps.length || !atlasView) { atlasGesture = null; return; }
+      var cx = ps.reduce(function (a, p) { return a + p.x; }, 0) / ps.length;
+      var cy = ps.reduce(function (a, p) { return a + p.y; }, 0) / ps.length;
+      var dist = ps.length > 1 ? Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y) : 0;
+      atlasGesture = {
+        vb: atlasView.slice(), x: cx, y: cy, dist: dist, k: unitsPerPx(),
+        moved: atlasGesture ? atlasGesture.moved : false,
+        multi: (atlasGesture && atlasGesture.multi) || ps.length > 1
+      };
+    }
+
+    svg.addEventListener("pointerdown", function (e) {
+      if (!ready() || (e.pointerType === "mouse" && e.button !== 0)) return;
+      atlasPointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+      try { svg.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+      if (Object.keys(atlasPointers).length === 1) { atlasGesture = null; atlasSuppressClick = false; }
+      startGesture();
+    });
+    svg.addEventListener("pointermove", function (e) {
+      if (!atlasGesture || !atlasPointers[e.pointerId]) return;
+      atlasPointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+      var ps = pointerList();
+      var cx = ps.reduce(function (a, p) { return a + p.x; }, 0) / ps.length;
+      var cy = ps.reduce(function (a, p) { return a + p.y; }, 0) / ps.length;
+      if (!atlasGesture.moved && Math.hypot(cx - atlasGesture.x, cy - atlasGesture.y) < 6 && ps.length < 2) return;
+      atlasGesture.moved = true;
+      var scale = ps.length > 1 && atlasGesture.dist > 0
+        ? atlasGesture.dist / Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y) : 1;
+      var vb = atlasGesture.vb;
+      var r = svg.getBoundingClientRect();
+      var ax = vb[0] + vb[2] / 2 + (atlasGesture.x - (r.left + r.width / 2)) * atlasGesture.k;
+      var ay = vb[1] + vb[3] / 2 + (atlasGesture.y - (r.top + r.height / 2)) * atlasGesture.k;
+      var w = vb[2] * scale;
+      var h = vb[3] * scale;
+      var k = atlasGesture.k * scale;
+      var ncx = ax - (cx - (r.left + r.width / 2)) * k;
+      var ncy = ay - (cy - (r.top + r.height / 2)) * k;
+      setAtlasView([ncx - w / 2, ncy - h / 2, w, h]);
+    });
+    function endPointer(e) {
+      if (!atlasPointers[e.pointerId]) return;
+      delete atlasPointers[e.pointerId];
+      if (e.type === "pointerup" && e.pointerType === "mouse" && atlasGesture && atlasGesture.moved) {
+        atlasSuppressClick = true;
+      }
+      if (e.type === "pointerup" && e.pointerType !== "mouse" && atlasGesture && !atlasGesture.moved &&
+          !atlasGesture.multi && !Object.keys(atlasPointers).length) {
+        atlasLastTouch = Date.now();
+        selectAt(e.clientX, e.clientY);
+      }
+      if (Object.keys(atlasPointers).length) startGesture();
+      else atlasGesture = null;
+    }
+    svg.addEventListener("pointerup", endPointer);
+    svg.addEventListener("pointercancel", endPointer);
+    svg.addEventListener("wheel", function (e) {
+      if (!ready() || !e.ctrlKey) return;
+      e.preventDefault();
+      var dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+      var step = Math.max(-0.35, Math.min(0.35, dy * 0.005));
+      zoomAround(e.clientX, e.clientY, Math.exp(step));
+    }, { passive: false });
+    svg.addEventListener("click", function (e) {
+      if (atlasSuppressClick) { atlasSuppressClick = false; return; }
+      if (Date.now() - atlasLastTouch < 800) return;
+      selectAt(e.clientX, e.clientY);
+    });
+    svg.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      var p = e.target && e.target.closest && e.target.closest("path.atlas-state");
+      if (!p || !p.dataset.parliament) return;
+      e.preventDefault();
+      openAtlasParliament(p.dataset.parliament);
+    });
+
+    var zoomIn = document.getElementById("atlas-zoom-in");
+    var zoomOut = document.getElementById("atlas-zoom-out");
+    if (zoomIn) zoomIn.addEventListener("click", function () { zoomBy(0.5); });
+    if (zoomOut) zoomOut.addEventListener("click", function () { zoomBy(2); });
+
+    document.addEventListener("click", function (e) {
+      var menu = document.getElementById("parliament-menu");
+      if (!menu || !menu.open) return;
+      if (menu.contains(e.target)) return;
+      menu.open = false;
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      closeParliamentMenu();
     });
   }
 
@@ -1700,6 +1954,7 @@
   });
   document.querySelectorAll(".parliament-chip").forEach(function (chip) {
     chip.addEventListener("click", function () {
+      closeParliamentMenu();
       if (!els.parliament || els.parliament.value === chip.dataset.parliament) return;
       els.parliament.value = chip.dataset.parliament;
       els.parliament.dispatchEvent(new Event("change", { bubbles: true }));

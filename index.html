@@ -70,23 +70,35 @@
         from AEC federal boundaries and Geoscape state electoral boundaries.</p>
     </section>
 
-    <div class="atlas-map" aria-hidden="true">
-      <svg id="atlas-outline" class="atlas-outline" viewBox="0 0 10000 5367" preserveAspectRatio="xMidYMid meet"></svg>
-    </div>
-
-    <div class="parliament-picker">
-      <p id="parliament-picker-label" class="picker-label">Parliament</p>
-      <div class="parliament-chips" role="group" aria-labelledby="parliament-picker-label">
-        <button type="button" class="parliament-chip" data-parliament="vic" aria-pressed="true">Victoria</button>
-        <button type="button" class="parliament-chip" data-parliament="federal" aria-pressed="false">Federal (House + Senate)</button>
-        <button type="button" class="parliament-chip" data-parliament="nsw" aria-pressed="false">New South Wales</button>
-        <button type="button" class="parliament-chip" data-parliament="qld" aria-pressed="false">Queensland</button>
-        <button type="button" class="parliament-chip" data-parliament="wa" aria-pressed="false">Western Australia</button>
-        <button type="button" class="parliament-chip" data-parliament="sa" aria-pressed="false">South Australia</button>
-        <button type="button" class="parliament-chip" data-parliament="tas" aria-pressed="false">Tasmania</button>
-        <button type="button" class="parliament-chip" data-parliament="act" aria-pressed="false">Australian Capital Territory</button>
-        <button type="button" class="parliament-chip" data-parliament="nt" aria-pressed="false">Northern Territory</button>
+    <div class="atlas-map">
+      <div class="atlas-bar">
+        <details class="parliament-menu" id="parliament-menu">
+          <summary>
+            <span class="picker-label">Parliament</span>
+            <span id="parliament-menu-current">Victoria</span>
+          </summary>
+          <div class="parliament-chips" role="group" aria-label="Parliament">
+            <button type="button" class="parliament-chip" data-parliament="vic" aria-pressed="true">Victoria</button>
+            <button type="button" class="parliament-chip" data-parliament="federal" aria-pressed="false">Federal (House + Senate)</button>
+            <button type="button" class="parliament-chip" data-parliament="nsw" aria-pressed="false">New South Wales</button>
+            <button type="button" class="parliament-chip" data-parliament="qld" aria-pressed="false">Queensland</button>
+            <button type="button" class="parliament-chip" data-parliament="wa" aria-pressed="false">Western Australia</button>
+            <button type="button" class="parliament-chip" data-parliament="sa" aria-pressed="false">South Australia</button>
+            <button type="button" class="parliament-chip" data-parliament="tas" aria-pressed="false">Tasmania</button>
+            <button type="button" class="parliament-chip" data-parliament="act" aria-pressed="false">Australian Capital Territory</button>
+            <button type="button" class="parliament-chip" data-parliament="nt" aria-pressed="false">Northern Territory</button>
+          </div>
+        </details>
+        <div class="atlas-zoom" role="group" aria-label="Zoom the Australia map">
+          <button type="button" class="btn btn-small" id="atlas-zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" class="btn btn-small" id="atlas-zoom-out" aria-label="Zoom out">−</button>
+        </div>
       </div>
+      <div class="atlas-frame">
+        <svg id="atlas-outline" class="atlas-outline" role="group" aria-label="Australia. Tap a state or territory to open that parliament." viewBox="0 0 10000 5367" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <p id="atlas-status" class="atlas-status" role="status" aria-live="polite"></p>
+      <p id="atlas-hint" class="atlas-hint">On the Australia view, tap a live state or territory (Victoria, New South Wales, Queensland, Western Australia, South Australia, Tasmania, Australian Capital Territory or Northern Territory) or choose Federal from the list. Zoom with + and −, by pinching, or by holding Ctrl and scrolling. Once zoomed in, drag to move the map.</p>
     </div>
     </div>
     <p id="atlas-credit" class="atlas-credit"></p>
