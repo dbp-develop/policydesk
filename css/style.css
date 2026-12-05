@@ -32,6 +32,8 @@
   --map-faded-stroke: #8A8577;
   --map-hover: #FBDFA6;
   --map-selected-stroke: #14213D;
+  /* Hatch/dot ink for historic map — contrast on --map-default; not a party colour. */
+  --map-pattern-ink: #14213D;
   /* ViewBoxes are about 10000 wide, so this dash reads on screen at full extent. */
   --map-dash: 120 80;
 }
@@ -56,6 +58,7 @@
     --map-faded-stroke: #8E98AB;
     --map-hover: #5A4314;
     --map-selected-stroke: #FAF8F3;
+    --map-pattern-ink: #FAF8F3;
   }
 }
 
@@ -990,14 +993,14 @@ a:hover { text-decoration-thickness: 2px; }
   background-size: 10px 10px;
   flex-shrink: 0;
 }
-/* Legend swatches mirror SVG hatch/dot patterns in navy — not party colours. */
+/* Legend swatches mirror SVG hatch/dot patterns — ink via --map-pattern-ink (not party colours). */
 .historic-swatch-alp {
   background-image: repeating-linear-gradient(
     0deg,
     transparent,
     transparent 3px,
-    var(--navy) 3px,
-    var(--navy) 5px
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
   );
 }
 .historic-swatch-lib {
@@ -1005,8 +1008,8 @@ a:hover { text-decoration-thickness: 2px; }
     45deg,
     transparent,
     transparent 3px,
-    var(--navy) 3px,
-    var(--navy) 5px
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
   );
 }
 .historic-swatch-nat {
@@ -1014,34 +1017,34 @@ a:hover { text-decoration-thickness: 2px; }
     -45deg,
     transparent,
     transparent 3px,
-    var(--navy) 3px,
-    var(--navy) 5px
+    var(--map-pattern-ink) 3px,
+    var(--map-pattern-ink) 5px
   );
 }
 .historic-swatch-grn {
-  background-image: radial-gradient(var(--navy) 1.4px, transparent 1.5px);
+  background-image: radial-gradient(var(--map-pattern-ink) 1.4px, transparent 1.5px);
   background-size: 8px 8px;
 }
 .historic-pattern-bg { fill: var(--map-default); }
 .historic-pattern-stroke {
   fill: none;
-  stroke: var(--navy);
+  stroke: var(--map-pattern-ink);
   stroke-width: 18;
   stroke-linecap: square;
 }
-.historic-pattern-dot { fill: var(--navy); }
+.historic-pattern-dot { fill: var(--map-pattern-ink); }
+/* Pattern fills are set in js/historic-map.js (inline style url(#pat-…)).
+   Fragment-only url() in this external stylesheet would resolve against css/
+   and miss the SVG <pattern> defs in historic.html. */
 .page-historic .historic-seat { fill: var(--map-default); }
-.page-historic .historic-seat.party-alp { fill: url(#pat-alp); }
-.page-historic .historic-seat.party-lib { fill: url(#pat-lib); }
-.page-historic .historic-seat.party-nat { fill: url(#pat-nat); }
-.page-historic .historic-seat.party-grn { fill: url(#pat-grn); }
 .page-historic .historic-seat.is-dim {
-  fill: var(--map-faded);
+  /* Beat inline pattern fill while a party filter dims non-matches. */
+  fill: var(--map-faded) !important;
   stroke: var(--map-faded-stroke);
   stroke-dasharray: var(--map-dash);
 }
 .page-historic .historic-seat.is-selected {
-  fill: var(--saffron);
+  fill: var(--saffron) !important;
   stroke: var(--map-selected-stroke);
   stroke-width: 2;
   stroke-dasharray: none;

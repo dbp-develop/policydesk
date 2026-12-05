@@ -136,6 +136,10 @@
       p.setAttribute("class", "seat historic-seat" + partyClass);
       p.dataset.name = f.name;
       p.dataset.party = seat ? seat.party_abbr : "";
+      // Inline style so url(#pat-…) resolves against this document, not css/style.css.
+      if (seat && PATTERN_IDS[seat.party_abbr]) {
+        p.style.fill = "url(#" + PATTERN_IDS[seat.party_abbr] + ")";
+      }
       var t = document.createElementNS(SVG_NS, "title");
       t.textContent = seat
         ? f.name + " — " + seat.party_abbr + " — " + seat.elected_name_as_published
