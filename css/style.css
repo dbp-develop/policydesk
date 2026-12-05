@@ -675,9 +675,6 @@ a:hover { text-decoration-thickness: 2px; }
   max-width: 42rem;
 }
 .about-links li { margin: 0 0 8px; }
-@media (min-width: 768px) {
-  .about-main { padding-left: 24px; padding-right: 24px; }
-}
 
 /* Map */
 .map-view { margin-bottom: 32px; }
@@ -986,6 +983,8 @@ a:hover { text-decoration-thickness: 2px; }
 /* iPad, and every wider window. One layout, centered in the column. */
 @media (min-width: 768px) {
   .wrap { padding: 0 24px; }
+  /* After .wrap so About keeps vertical padding on desktop. */
+  .wrap.about-main { padding: 24px 24px 40px; }
   .site-header h1 { font-size: 2rem; line-height: 2.5rem; }
   .view-bar { margin: 0 -24px 16px; padding: 8px 24px; }
   .filter-row {
