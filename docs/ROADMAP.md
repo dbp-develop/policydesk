@@ -48,7 +48,7 @@ questions, brainstorm-later items): Project store
 |---|-------|--------|-------|
 | 16 | Find my seat | 🔄 | Postcode/suburb → **Federal MP + State MP** (current). Lookup: Political Gadgets CSV (CC BY 4.0; AEC + Geoscape). No seat-win history in v1 |
 | 17 | Compare seats | 🔄 | Side-by-side seats/members (cross-parliament). Neutral text parties. PR pending merge |
-| 18 | About + elections primer | ⏳ | Short About + plain-English how-elections-work with official links (AEC/VEC/parliament). Not Wikipedia copy. Thin About may precede full Stage 15 |
+| 18 | About + elections primer | 🔄 | `about.html` thin About + plain-English primer with official AEC / VEC / PEO / Parliament links (own words). Footer link from `index.html`. PR pending merge. Full Stage 15 compliance pack still separate |
 | 19 | Historic seat map (one parliament) | ⏳ | Pilot one parliament. Patterns/labels/symbols — not party colours. Owner picks parliament |
 
 **Brainstorm later (do not schedule):** budget/inflation/GDP digest (ABS etc.); major
