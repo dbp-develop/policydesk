@@ -94,10 +94,10 @@ data/members.json (Vic), data/federal/, data/nsw/, data/qld/, data/wa/, data/sa/
   data/tas/, data/act/, data/nt/, data/*_official.json
 data/boundaries/vic_*.json, federal_*.json, nsw_*.json, qld_districts.json,
   wa_*.json, sa_*.json, tas_*.json, act_districts.json, nt_districts.json
-data/seat_lookup/, data/news/, data/photos.json, data/socials_review.json, data/socials.json
+data/seat_lookup/, data/news/, data/historic/, data/photos.json, data/socials_review.json, data/socials.json
 docs/data-sources.md, docs/ROADMAP.md, docs/review/stage{5,6,7,8,9,10,11,12,13}-*.md
 ```
-index.html, css/style.css, js/app.js, js/find-seat.js, js/compare-seats.js — list + map + Find my seat + Compare seats
+index.html, historic.html, css/style.css, js/app.js, js/find-seat.js, js/compare-seats.js, js/historic-map.js
 
 ## Commands
 ```bash
@@ -106,6 +106,8 @@ python3 scripts/validate_boundaries.py
 python3 scripts/validate_news.py
 python3 scripts/validate_photos_socials.py
 python3 scripts/validate_seat_lookup.py
+python3 scripts/validate_historic.py
 python3 scripts/build_seat_lookup.py
+python3 scripts/build_historic_vic_2022.py
 ```
 Local preview: `python3 -m http.server 8000` in the repo root.

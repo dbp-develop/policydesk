@@ -1222,3 +1222,52 @@ Official enrolment check (linked from the UI; not scraped): https://electorate.a
 ## Out of scope (this stage)
 
 Seat-win history, council/LGA lookup UI, live geocoding, Cloudflare Workers.
+
+---
+
+# Data sources — Historic seat map pilot (Stage 19)
+
+**Date checked:** 2026-12-05  
+**Checker User-Agent:** `PolicyDeskAU/1.0 (https://policydesk.au)`  
+**Pilot:** Victoria Legislative Assembly, 2022 state election (owner default).
+
+## Results (elected member per district)
+
+| Field | Value |
+|-------|--------|
+| Source | Victorian Electoral Commission |
+| General results index | https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district |
+| Election overview | https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results |
+| Narracan supplementary | https://www.vec.vic.gov.au/results/state-election-results/state-by-elections-timeline/narracan-district-supplementary-election-results |
+| Licence page | https://www.vec.vic.gov.au/legal |
+
+**Licence (quote from https://www.vec.vic.gov.au/legal):**
+
+> All material provided on this website is provided under a Creative Commons Attribution 4.0 international license, with the exception of: any images, photographs, videos or branding, including the VEC logo, and content supplied by third parties.
+
+**Attribution (as required on that page):** © Victorian Electoral Commission
+
+**Facts stored:** district name, elected member name as published by VEC, party string as published, short party abbreviation for the legend (ALP / LIB / NAT / GRN), election event (general or supplementary), election date, `source` + `source_url` per seat. No vote tallies, swings, or biographies.
+
+**Narracan:** not decided on 26 November 2022 (candidate death). Winner from the 28 January 2023 supplementary election page (FARNHAM, Wayne · Liberal).
+
+**Seat tallies after Narracan:** ALP 56, LIB 19, NAT 9, GRN 4 (88). Checked against the built file by `scripts/validate_historic.py`.
+
+**robots.txt:** `https://www.vec.vic.gov.au/robots.txt` disallows `/assets/` and similar internal paths; the results pages used above are not disallowed.
+
+## Boundaries
+
+Reuses `data/boundaries/vic_districts.json` (Vicmap Admin – State Assembly Polygon 2022, Victorian Electoral Commission via DataVic, **CC BY 4.0**). Dataset description: these boundaries applied at the Victorian State Election in 2022. See “Data sources — Electoral boundaries (Stage 3)” above. No new boundary download for this pilot.
+
+## Map presentation
+
+Hatch patterns and text party abbreviations only — **no party colour fills**. Party logos are not used.
+
+## Build outputs
+
+| File | Role |
+|------|------|
+| `data/historic/vic_la_2022.json` | 88 districts + sources + seat counts |
+| `scripts/build_historic_vic_2022.py` | Fetch VEC HTML or `--from-dir`; rebuild JSON |
+| `scripts/validate_historic.py` | Names match boundaries; sources present; expected counts |
+| `historic.html` / `js/historic-map.js` | Dedicated pilot page (keeps index free of this UI) |
