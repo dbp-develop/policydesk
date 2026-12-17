@@ -1665,6 +1665,25 @@
       "last_updated": "2026-12-17"
     },
     {
+      "id": "nick-mcgowan",
+      "name": "Nick McGowan",
+      "chamber": "upper",
+      "parliament": "vic",
+      "state": "VIC",
+      "electorate": null,
+      "region": "North-Eastern Metropolitan",
+      "party": "Liberal Party",
+      "party_short": "LIB",
+      "independent": false,
+      "official_url": "https://www.parliament.vic.gov.au/members/nicholas-mcgowan/",
+      "x_handle": null,
+      "photo_url": null,
+      "photo_credit": null,
+      "photo_licence": null,
+      "source": "Parliament of Victoria",
+      "last_updated": "2026-12-17"
+    },
+    {
       "id": "nicole-werner",
       "name": "Nicole Werner",
       "chamber": "lower",
@@ -2424,5 +2443,8 @@
       "source": "Parliament of Victoria",
       "last_updated": "2026-12-17"
     }
+  ],
+  "notes": [
+    "Legislative Council sitting count 41 differs from nominal 40 (8 regions × 5). Published as listed on Parliament of Victoria current members; no invented exclusions. Region counts not 5: Southern Metropolitan=6."
   ]
 }

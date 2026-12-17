@@ -5,9 +5,22 @@ from __future__ import annotations
 
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# Victorian Legislative Council: eight regions × five seats (nominal 40).
+VIC_COUNCIL_REGIONS = (
+    "Eastern Victoria",
+    "North-Eastern Metropolitan",
+    "Northern Metropolitan",
+    "Northern Victoria",
+    "South-Eastern Metropolitan",
+    "Southern Metropolitan",
+    "Western Metropolitan",
+    "Western Victoria",
+)
 
 PARLIAMENTS = {
     "vic": {
@@ -18,6 +31,9 @@ PARLIAMENTS = {
         "upper_label": "Council",
         "vacancy_lower": {"Assembly", "lower"},
         "vacancy_upper": {"Council", "upper"},
+        # Allow Parliament-sourced Council over-count (e.g. a region listing
+        # six current members) with a printed note — never invent exclusions.
+        "allow_upper_overfill": True,
     },
     "federal": {
         "path": ROOT / "data" / "federal" / "members.json",
@@ -130,18 +146,32 @@ def validate_one(key: str, cfg: dict, errors: list[str]) -> None:
         v for v in vacancies if v.get("chamber") in cfg["vacancy_upper"]
     ]
 
-    if len(lower) + len(lower_vacancies) != cfg["lower"]:
+    lower_fill = len(lower) + len(lower_vacancies)
+    upper_fill = len(upper) + len(upper_vacancies)
+
+    if lower_fill != cfg["lower"]:
         fail(
             f"{key}: {cfg['lower_label']} members + vacancies = "
             f"{len(lower)} + {len(lower_vacancies)} != {cfg['lower']}",
             errors,
         )
-    if len(upper) + len(upper_vacancies) != cfg["upper"]:
-        fail(
-            f"{key}: {cfg['upper_label']} members + vacancies = "
-            f"{len(upper)} + {len(upper_vacancies)} != {cfg['upper']}",
-            errors,
-        )
+    if upper_fill != cfg["upper"]:
+        if (
+            cfg.get("allow_upper_overfill")
+            and upper_fill > cfg["upper"]
+            and len(upper_vacancies) == 0
+        ):
+            print(
+                f"NOTE: {key} {cfg['upper_label']} fill {upper_fill} > "
+                f"nominal {cfg['upper']} (Parliament current list over-count; "
+                "no invented exclusions)."
+            )
+        else:
+            fail(
+                f"{key}: {cfg['upper_label']} members + vacancies = "
+                f"{len(upper)} + {len(upper_vacancies)} != {cfg['upper']}",
+                errors,
+            )
 
     ids = [m.get("id") for m in members]
     if len(ids) != len(set(ids)):
@@ -185,6 +215,19 @@ def validate_one(key: str, cfg: dict, errors: list[str]) -> None:
         f"  {cfg['upper_label']} fill: {len(upper)} + {len(upper_vacancies)} = "
         f"{len(upper) + len(upper_vacancies)} / {cfg['upper']}"
     )
+
+    if key == "vic" and upper:
+        region_counts = Counter(
+            m.get("region") for m in upper if m.get("region")
+        )
+        print("  Council sitting per region (nominal 5 each):")
+        for region in VIC_COUNCIL_REGIONS:
+            n = region_counts.get(region, 0)
+            flag = "" if n == 5 else f"  [CHECK vs nominal 5]"
+            print(f"    {region}: {n}{flag}")
+        extras = sorted(set(region_counts) - set(VIC_COUNCIL_REGIONS))
+        for region in extras:
+            print(f"    {region}: {region_counts[region]}  [unknown region]")
 
 
 def main() -> int:

@@ -1,7 +1,7 @@
 {
   "source": "Parliament of Victoria",
   "source_url": "https://www.parliament.vic.gov.au/members/",
-  "fetched_at": "2026-12-17T23:03:04+00:00",
+  "fetched_at": "2026-12-17T23:13:43+00:00",
   "api_url": "https://www.parliament.vic.gov.au/api/search/members",
   "expected_counts": {
     "Assembly": 88,
@@ -481,14 +481,6 @@
       "region": null
     },
     {
-      "name": "Nick McGowan",
-      "chamber": "Assembly",
-      "party": "Liberal Party",
-      "url": "https://www.parliament.vic.gov.au/members/nicholas-mcgowan/",
-      "electorate": "North-Eastern Metropolitan",
-      "region": null
-    },
-    {
       "name": "Nicole Werner",
       "chamber": "Assembly",
       "party": "Liberal Party",
@@ -943,6 +935,14 @@
       "url": "https://www.parliament.vic.gov.au/members/neil-davison/",
       "electorate": null,
       "region": "Eastern Victoria"
+    },
+    {
+      "name": "Nick McGowan",
+      "chamber": "Council",
+      "party": "Liberal Party",
+      "url": "https://www.parliament.vic.gov.au/members/nicholas-mcgowan/",
+      "electorate": null,
+      "region": "North-Eastern Metropolitan"
     },
     {
       "name": "Phillip Pease",

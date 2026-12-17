@@ -37,6 +37,20 @@ HOUSE = {
 EXPECTED = {"Assembly": 88, "Council": 40}
 REQUEST_DELAY_SEC = 1.5
 
+# Known Legislative Council region names. When "Member for" is one of these,
+# treat the row as Council even if the house filter/code says Assembly
+# (Parliament has miscoded at least one post-election minister this way).
+VIC_COUNCIL_REGIONS = {
+    "Eastern Victoria",
+    "North-Eastern Metropolitan",
+    "Northern Metropolitan",
+    "Northern Victoria",
+    "South-Eastern Metropolitan",
+    "Southern Metropolitan",
+    "Western Metropolitan",
+    "Western Victoria",
+}
+
 
 def http_get_json(url: str) -> dict:
     """GET JSON with polite User-Agent, timeout, and up to 3 retries."""
@@ -104,6 +118,16 @@ def parse_hit(hit: dict) -> dict:
             chamber = None
 
     seat = first_detail(mem, "Member for")
+    # Prefer the seat type over a conflicting house code: a Council region
+    # name cannot be an Assembly district.
+    if seat in VIC_COUNCIL_REGIONS and chamber != "Council":
+        print(
+            f"  NOTE: {(hit.get('title') or '?')!r} Member for {seat!r} "
+            f"but house_code={house_code!r}; recording as Council",
+            file=sys.stderr,
+        )
+        chamber = "Council"
+
     party = normalize_party(first_detail(mem, "Party"))
     rel = hit.get("url") or ""
     profile_url = urllib.parse.urljoin(BASE, rel) if rel else None

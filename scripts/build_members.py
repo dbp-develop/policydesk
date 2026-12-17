@@ -7,6 +7,7 @@ import json
 import re
 import sys
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
 import guards
@@ -191,6 +192,25 @@ def main() -> int:
             )
         return 1
 
+    lower = sum(1 for m in members if m["chamber"] == "lower")
+    upper = sum(1 for m in members if m["chamber"] == "upper")
+
+    notes: list[str] = []
+    if upper != 40:
+        region_counts = Counter(
+            m.get("region") for m in members if m.get("chamber") == "upper" and m.get("region")
+        )
+        uneven = ", ".join(
+            f"{r}={n}" for r, n in sorted(region_counts.items()) if n != 5
+        )
+        notes.append(
+            "Legislative Council sitting count "
+            f"{upper} differs from nominal 40 (8 regions × 5). "
+            "Published as listed on Parliament of Victoria current members; "
+            "no invented exclusions."
+            + (f" Region counts not 5: {uneven}." if uneven else "")
+        )
+
     payload = {
         "source": "Parliament of Victoria",
         "source_url": "https://www.parliament.vic.gov.au/members/",
@@ -199,10 +219,11 @@ def main() -> int:
         "vacancies": vacancies,
         "members": members,
     }
+    if notes:
+        payload["notes"] = notes
+
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    lower = sum(1 for m in members if m["chamber"] == "lower")
-    upper = sum(1 for m in members if m["chamber"] == "upper")
     print("=== build_members ===")
     print(f"Wrote {OUT.relative_to(ROOT)}")
     print(f"Read vacancies from {VACANCIES_PATH.relative_to(ROOT)}")
@@ -213,6 +234,8 @@ def main() -> int:
     for v in vacancies:
         seat = v.get("electorate") or v.get("region") or "?"
         print(f"  {v.get('chamber')} / {seat}: {v.get('reason')}")
+    for note in notes:
+        print(f"NOTE: {note}")
     print(f"last_updated: {last_updated}")
     return 0
 
