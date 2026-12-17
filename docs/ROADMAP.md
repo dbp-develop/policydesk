@@ -34,7 +34,7 @@ report if a source does not allow reuse.
 
 | # | Stage | Status | Notes |
 |---|-------|--------|-------|
-| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | 🔄 | Gate A refresh on main (Parliament list): sitting vs vacant kept honest. Gate B: Vic Results view (sitting vs vacant board from `members.json` / vacancies; party text labels; Data as of; Parliament + VEC links). Gate C review still pending |
+| 14 | Post-election refresh + results mode (after 28 Nov 2026 results) | 🔄 | Gate A re-fetch 17 Dec 2026 (Parliament list): Assembly 87 sitting + Ringwood vacant; Council 40 sitting. Gate B Results UI already on main. Gate C review after this refresh |
 | 15 | Compliance and launch | ⛔ | Last phase. About page, sitemap, robots.txt, privacy, final review. See blockers |
 
 ## Product value backlog (owner 26 Nov 2026)
