@@ -30,6 +30,19 @@ PARTY_SHORT = {
     "One Nation Victoria": "ONP",
 }
 
+# Legislative Council region names. An Assembly row whose "Member for" is one
+# of these cannot be published as a district member without inventing a seat.
+VIC_COUNCIL_REGIONS = {
+    "Eastern Victoria",
+    "North-Eastern Metropolitan",
+    "Northern Metropolitan",
+    "Northern Victoria",
+    "South-Eastern Metropolitan",
+    "Southern Metropolitan",
+    "Western Metropolitan",
+    "Western Victoria",
+}
+
 
 def slugify(name: str) -> str:
     text = unicodedata.normalize("NFKD", name)
@@ -59,6 +72,38 @@ def party_short(party: str) -> str:
         return PARTY_SHORT[party]
     print(f"WARNING: unmapped party {party!r} → OTH", file=sys.stderr)
     return "OTH"
+
+
+def skip_reason(raw: dict) -> str | None:
+    """Why this official row must not enter members.json (or None to keep).
+
+    Never invent party/electorate/region. Incomplete rows and Assembly rows
+    that name a Council region as their seat stay out of the directory until
+    Parliament publishes usable membership facts.
+    """
+    name = (raw.get("name") or "").strip() or None
+    if not name:
+        return "missing name"
+    if not raw.get("party"):
+        return "missing party"
+    if not raw.get("url"):
+        return "missing official url"
+    chamber_raw = raw.get("chamber")
+    if chamber_raw == "Assembly":
+        seat = raw.get("electorate")
+        if not seat:
+            return "Assembly missing electorate"
+        if seat in VIC_COUNCIL_REGIONS:
+            return (
+                f"Assembly row names Council region {seat!r} as Member for; "
+                "not inventing a district"
+            )
+        return None
+    if chamber_raw == "Council":
+        if not raw.get("region"):
+            return "Council missing region"
+        return None
+    return f"unknown chamber {chamber_raw!r}"
 
 
 def transform(raw: dict, used_ids: set[str], last_updated: str) -> dict:
@@ -122,9 +167,18 @@ def main() -> int:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     used_ids: set[str] = set()
-    members = [
-        transform(m, used_ids, last_updated) for m in official.get("members") or []
-    ]
+    members: list[dict] = []
+    skipped = 0
+    for raw in official.get("members") or []:
+        reason = skip_reason(raw)
+        if reason:
+            skipped += 1
+            print(
+                f"SKIP (not inventing): {raw.get('name')!r} — {reason}",
+                file=sys.stderr,
+            )
+            continue
+        members.append(transform(raw, used_ids, last_updated))
     members.sort(key=lambda m: ((m.get("name") or "").lower(), m.get("chamber") or ""))
 
     problem = guards.member_build_error("vic", members, vacancies)
@@ -153,6 +207,8 @@ def main() -> int:
     print(f"Wrote {OUT.relative_to(ROOT)}")
     print(f"Read vacancies from {VACANCIES_PATH.relative_to(ROOT)}")
     print(f"members: {len(members)} (lower={lower}, upper={upper})")
+    if skipped:
+        print(f"skipped official rows: {skipped}")
     print(f"vacancies: {len(vacancies)}")
     for v in vacancies:
         seat = v.get("electorate") or v.get("region") or "?"

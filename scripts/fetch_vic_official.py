@@ -127,22 +127,54 @@ def parse_hit(hit: dict) -> dict:
 
 
 def fetch_chamber(house_code: str) -> list[dict]:
+    """Fetch all current members for a house, paging until complete.
+
+    The search API's totalMatching can exceed a single page even with a large
+    pageSize; page through so we do not drop sitting members.
+    """
     chamber = HOUSE[house_code]
-    params = {
-        "page": 1,
-        "pageSize": 200,
-        "member-house": house_code,
-        "member-status": "current",
-        "sortType": 2,
-    }
-    url = f"{BASE}{API_PATH}?{urllib.parse.urlencode(params)}"
+    page_size = 50
+    page = 1
+    hits: list[dict] = []
+    total = None
     print(f"Fetching current {chamber} members...")
-    data = http_get_json(url)
-    result = data.get("result") or {}
-    total = result.get("totalMatching")
-    hits = result.get("hits") or []
-    print(f"  API totalMatching={total}, hits returned={len(hits)}")
-    return [parse_hit(h) for h in hits]
+    while True:
+        params = {
+            "page": page,
+            "pageSize": page_size,
+            "member-house": house_code,
+            "member-status": "current",
+            "sortType": 2,
+        }
+        url = f"{BASE}{API_PATH}?{urllib.parse.urlencode(params)}"
+        data = http_get_json(url)
+        result = data.get("result") or {}
+        total = result.get("totalMatching")
+        batch = result.get("hits") or []
+        print(f"  page {page}: {len(batch)} hits (totalMatching={total})")
+        if not batch:
+            break
+        hits.extend(batch)
+        if total is not None and len(hits) >= int(total):
+            break
+        # Stop if a short page means the API has no more rows (even when
+        # totalMatching is stale/high).
+        if len(batch) < page_size:
+            break
+        page += 1
+        time.sleep(REQUEST_DELAY_SEC)
+
+    # Dedupe by profile path; keep first occurrence.
+    seen: set[str] = set()
+    unique_hits: list[dict] = []
+    for hit in hits:
+        key = (hit.get("url") or hit.get("title") or "").strip()
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        unique_hits.append(hit)
+    print(f"  unique hits={len(unique_hits)} (raw={len(hits)}, totalMatching={total})")
+    return [parse_hit(h) for h in unique_hits]
 
 
 def missing_fields(member: dict) -> list[str]:
