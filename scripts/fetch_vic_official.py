@@ -37,6 +37,20 @@ HOUSE = {
 EXPECTED = {"Assembly": 88, "Council": 40}
 REQUEST_DELAY_SEC = 1.5
 
+# Known Legislative Council region names. When "Member for" is one of these,
+# treat the row as Council even if the house filter/code says Assembly
+# (Parliament has miscoded at least one post-election minister this way).
+VIC_COUNCIL_REGIONS = {
+    "Eastern Victoria",
+    "North-Eastern Metropolitan",
+    "Northern Metropolitan",
+    "Northern Victoria",
+    "South-Eastern Metropolitan",
+    "Southern Metropolitan",
+    "Western Metropolitan",
+    "Western Victoria",
+}
+
 
 def http_get_json(url: str) -> dict:
     """GET JSON with polite User-Agent, timeout, and up to 3 retries."""
@@ -104,6 +118,16 @@ def parse_hit(hit: dict) -> dict:
             chamber = None
 
     seat = first_detail(mem, "Member for")
+    # Prefer the seat type over a conflicting house code: a Council region
+    # name cannot be an Assembly district.
+    if seat in VIC_COUNCIL_REGIONS and chamber != "Council":
+        print(
+            f"  NOTE: {(hit.get('title') or '?')!r} Member for {seat!r} "
+            f"but house_code={house_code!r}; recording as Council",
+            file=sys.stderr,
+        )
+        chamber = "Council"
+
     party = normalize_party(first_detail(mem, "Party"))
     rel = hit.get("url") or ""
     profile_url = urllib.parse.urljoin(BASE, rel) if rel else None
@@ -127,22 +151,54 @@ def parse_hit(hit: dict) -> dict:
 
 
 def fetch_chamber(house_code: str) -> list[dict]:
+    """Fetch all current members for a house, paging until complete.
+
+    The search API's totalMatching can exceed a single page even with a large
+    pageSize; page through so we do not drop sitting members.
+    """
     chamber = HOUSE[house_code]
-    params = {
-        "page": 1,
-        "pageSize": 200,
-        "member-house": house_code,
-        "member-status": "current",
-        "sortType": 2,
-    }
-    url = f"{BASE}{API_PATH}?{urllib.parse.urlencode(params)}"
+    page_size = 50
+    page = 1
+    hits: list[dict] = []
+    total = None
     print(f"Fetching current {chamber} members...")
-    data = http_get_json(url)
-    result = data.get("result") or {}
-    total = result.get("totalMatching")
-    hits = result.get("hits") or []
-    print(f"  API totalMatching={total}, hits returned={len(hits)}")
-    return [parse_hit(h) for h in hits]
+    while True:
+        params = {
+            "page": page,
+            "pageSize": page_size,
+            "member-house": house_code,
+            "member-status": "current",
+            "sortType": 2,
+        }
+        url = f"{BASE}{API_PATH}?{urllib.parse.urlencode(params)}"
+        data = http_get_json(url)
+        result = data.get("result") or {}
+        total = result.get("totalMatching")
+        batch = result.get("hits") or []
+        print(f"  page {page}: {len(batch)} hits (totalMatching={total})")
+        if not batch:
+            break
+        hits.extend(batch)
+        if total is not None and len(hits) >= int(total):
+            break
+        # Stop if a short page means the API has no more rows (even when
+        # totalMatching is stale/high).
+        if len(batch) < page_size:
+            break
+        page += 1
+        time.sleep(REQUEST_DELAY_SEC)
+
+    # Dedupe by profile path; keep first occurrence.
+    seen: set[str] = set()
+    unique_hits: list[dict] = []
+    for hit in hits:
+        key = (hit.get("url") or hit.get("title") or "").strip()
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        unique_hits.append(hit)
+    print(f"  unique hits={len(unique_hits)} (raw={len(hits)}, totalMatching={total})")
+    return [parse_hit(h) for h in unique_hits]
 
 
 def missing_fields(member: dict) -> list[str]:
