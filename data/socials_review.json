@@ -1,3101 +1,2964 @@
 {
- "source": "Wikidata (CC0): P2002 X, P2013 Facebook, P2003 Instagram",
- "note": "Candidates only. Nothing here is shown on the site until the owner approves it.",
- "generated_at": "2026-11-25T03:30:27+00:00",
- "candidates": {
-  "aiv-puglielli": {
-   "name": "Aiv Puglielli",
-   "wikidata": "https://www.wikidata.org/wiki/Q115557735",
-   "candidates": {
-    "instagram": {
-     "handle": "aivgoesgreen",
-     "url": "https://www.instagram.com/aivgoesgreen/"
+  "source": "Wikidata (CC0): P2002 X, P2013 Facebook, P2003 Instagram",
+  "note": "Candidates only. Nothing here is shown on the site until the owner approves it.",
+  "generated_at": "2026-12-17T23:03:14+00:00",
+  "candidates": {
+    "aiv-puglielli": {
+      "name": "Aiv Puglielli",
+      "wikidata": "https://www.wikidata.org/wiki/Q115557735",
+      "candidates": {
+        "instagram": {
+          "handle": "aivgoesgreen",
+          "url": "https://www.instagram.com/aivgoesgreen/"
+        }
+      },
+      "approved": false
+    },
+    "anthony-marsh": {
+      "name": "Anthony Marsh",
+      "wikidata": "https://www.wikidata.org/wiki/Q139487746",
+      "candidates": {
+        "facebook": {
+          "handle": "AnthonyMarshNepean",
+          "url": "https://www.facebook.com/AnthonyMarshNepean"
+        }
+      },
+      "approved": false
+    },
+    "brad-rowswell": {
+      "name": "Brad Rowswell",
+      "wikidata": "https://www.wikidata.org/wiki/Q59306437",
+      "candidates": {
+        "x": {
+          "handle": "BradRowswell",
+          "url": "https://x.com/BradRowswell"
+        }
+      },
+      "approved": false
+    },
+    "chris-crewther": {
+      "name": "Chris Crewther",
+      "wikidata": "https://www.wikidata.org/wiki/Q25756186",
+      "candidates": {
+        "x": {
+          "handle": "ChrisCrewtherMP",
+          "url": "https://x.com/ChrisCrewtherMP"
+        }
+      },
+      "approved": false
+    },
+    "cindy-mcleish": {
+      "name": "Cindy McLeish",
+      "wikidata": "https://www.wikidata.org/wiki/Q5120560",
+      "candidates": {
+        "x": {
+          "handle": "CindyMcLeishMP",
+          "url": "https://x.com/CindyMcLeishMP"
+        }
+      },
+      "approved": false
+    },
+    "ellen-sandell": {
+      "name": "Ellen Sandell",
+      "wikidata": "https://www.wikidata.org/wiki/Q17017384",
+      "candidates": {
+        "x": {
+          "handle": "ellensandell",
+          "url": "https://x.com/ellensandell"
+        },
+        "instagram": {
+          "handle": "elleninmelbourne",
+          "url": "https://www.instagram.com/elleninmelbourne/"
+        }
+      },
+      "approved": false
+    },
+    "emma-kealy": {
+      "name": "Emma Kealy",
+      "wikidata": "https://www.wikidata.org/wiki/Q19664385",
+      "candidates": {
+        "x": {
+          "handle": "EmmaKealyMP",
+          "url": "https://x.com/EmmaKealyMP"
+        }
+      },
+      "approved": false
+    },
+    "gabrielle-de-vietri": {
+      "name": "Gabrielle de Vietri",
+      "wikidata": "https://www.wikidata.org/wiki/Q115467071",
+      "candidates": {
+        "x": {
+          "handle": "GabrielledeVie",
+          "url": "https://x.com/GabrielledeVie"
+        }
+      },
+      "approved": false
+    },
+    "james-newbury": {
+      "name": "James Newbury",
+      "wikidata": "https://www.wikidata.org/wiki/Q59180516",
+      "candidates": {
+        "x": {
+          "handle": "newbury3186",
+          "url": "https://x.com/newbury3186"
+        }
+      },
+      "approved": false
+    },
+    "john-berger": {
+      "name": "John Berger",
+      "wikidata": "https://www.wikidata.org/wiki/Q116814697",
+      "candidates": {
+        "facebook": {
+          "handle": "johnbergermp",
+          "url": "https://www.facebook.com/johnbergermp"
+        },
+        "instagram": {
+          "handle": "johnbergermp",
+          "url": "https://www.instagram.com/johnbergermp/"
+        }
+      },
+      "approved": false
+    },
+    "matthew-guy": {
+      "name": "Matthew Guy",
+      "wikidata": "https://www.wikidata.org/wiki/Q6790609",
+      "candidates": {
+        "x": {
+          "handle": "MatthewGuyMP",
+          "url": "https://x.com/MatthewGuyMP"
+        },
+        "facebook": {
+          "handle": "MatthewGuyMP",
+          "url": "https://www.facebook.com/MatthewGuyMP"
+        },
+        "instagram": {
+          "handle": "matthewguymp",
+          "url": "https://www.instagram.com/matthewguymp/"
+        }
+      },
+      "approved": false
+    },
+    "natalie-suleyman": {
+      "name": "Natalie Suleyman",
+      "wikidata": "https://www.wikidata.org/wiki/Q17022238",
+      "candidates": {
+        "x": {
+          "handle": "NatalieSuleyman",
+          "url": "https://x.com/NatalieSuleyman"
+        }
+      },
+      "approved": false
+    },
+    "nicole-werner": {
+      "name": "Nicole Werner",
+      "wikidata": "https://www.wikidata.org/wiki/Q121863825",
+      "candidates": {
+        "instagram": {
+          "handle": "nicolewerner_warrandyte",
+          "url": "https://www.instagram.com/nicolewerner_warrandyte/"
+        }
+      },
+      "approved": false
+    },
+    "rachel-westaway": {
+      "name": "Rachel Westaway",
+      "wikidata": "https://www.wikidata.org/wiki/Q132177892",
+      "candidates": {
+        "instagram": {
+          "handle": "rachelwestawayprahran",
+          "url": "https://www.instagram.com/rachelwestawayprahran/"
+        }
+      },
+      "approved": false
+    },
+    "ryan-batchelor": {
+      "name": "Ryan Batchelor",
+      "wikidata": "https://www.wikidata.org/wiki/Q116637635",
+      "candidates": {
+        "x": {
+          "handle": "ryanbatchelor",
+          "url": "https://x.com/ryanbatchelor"
+        },
+        "facebook": {
+          "handle": "ryanbatchelormp",
+          "url": "https://www.facebook.com/ryanbatchelormp"
+        },
+        "instagram": {
+          "handle": "ryanbatchelormp",
+          "url": "https://www.instagram.com/ryanbatchelormp/"
+        }
+      },
+      "approved": false
+    },
+    "sarah-connolly": {
+      "name": "Sarah Connolly",
+      "wikidata": "https://www.wikidata.org/wiki/Q59177932",
+      "candidates": {
+        "x": {
+          "handle": "sarahfortarneit",
+          "url": "https://x.com/sarahfortarneit"
+        },
+        "instagram": {
+          "handle": "sarah_for_tarneit",
+          "url": "https://www.instagram.com/sarah_for_tarneit/"
+        }
+      },
+      "approved": false
+    },
+    "sheena-watt": {
+      "name": "Sheena Watt",
+      "wikidata": "https://www.wikidata.org/wiki/Q100327610",
+      "candidates": {
+        "x": {
+          "handle": "sheenajwatt",
+          "url": "https://x.com/sheenajwatt"
+        }
+      },
+      "approved": false
+    },
+    "fed-alicia-payne": {
+      "name": "Alicia Payne",
+      "wikidata": "https://www.wikidata.org/wiki/Q64223413",
+      "candidates": {
+        "x": {
+          "handle": "AliciaPayneMP",
+          "url": "https://x.com/AliciaPayneMP"
+        },
+        "facebook": {
+          "handle": "AliciaPayneforCanberra",
+          "url": "https://www.facebook.com/AliciaPayneforCanberra"
+        },
+        "instagram": {
+          "handle": "aliciapayne_cbr",
+          "url": "https://www.instagram.com/aliciapayne_cbr/"
+        }
+      },
+      "approved": false
+    },
+    "fed-allegra-spender": {
+      "name": "Allegra Spender",
+      "wikidata": "https://www.wikidata.org/wiki/Q109652019",
+      "candidates": {
+        "x": {
+          "handle": "spenderallegra",
+          "url": "https://x.com/spenderallegra"
+        },
+        "facebook": {
+          "handle": "allegraforwentworth",
+          "url": "https://www.facebook.com/allegraforwentworth"
+        },
+        "instagram": {
+          "handle": "allegra.spender",
+          "url": "https://www.instagram.com/allegra.spender/"
+        }
+      },
+      "approved": false
+    },
+    "fed-amanda-rishworth": {
+      "name": "Amanda Rishworth",
+      "wikidata": "https://www.wikidata.org/wiki/Q4739745",
+      "candidates": {
+        "x": {
+          "handle": "AmandaRishworth",
+          "url": "https://x.com/AmandaRishworth"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-bragg": {
+      "name": "Andrew Bragg",
+      "wikidata": "https://www.wikidata.org/wiki/Q64152252",
+      "candidates": {
+        "x": {
+          "handle": "ajamesbragg",
+          "url": "https://x.com/ajamesbragg"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-charlton": {
+      "name": "Andrew Charlton",
+      "wikidata": "https://www.wikidata.org/wiki/Q112567447",
+      "candidates": {
+        "x": {
+          "handle": "Charlton_AB",
+          "url": "https://x.com/Charlton_AB"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-gee": {
+      "name": "Andrew Gee",
+      "wikidata": "https://www.wikidata.org/wiki/Q4757071",
+      "candidates": {
+        "x": {
+          "handle": "AndrewGeeMP",
+          "url": "https://x.com/AndrewGeeMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-giles": {
+      "name": "Andrew Giles",
+      "wikidata": "https://www.wikidata.org/wiki/Q16214422",
+      "candidates": {
+        "x": {
+          "handle": "andrewjgiles",
+          "url": "https://x.com/andrewjgiles"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-hastie": {
+      "name": "Andrew Hastie",
+      "wikidata": "https://www.wikidata.org/wiki/Q21066082",
+      "candidates": {
+        "facebook": {
+          "handle": "hastieandrew",
+          "url": "https://www.facebook.com/hastieandrew"
+        },
+        "instagram": {
+          "handle": "andrewhastiemp",
+          "url": "https://www.instagram.com/andrewhastiemp/"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-leigh": {
+      "name": "Andrew Leigh",
+      "wikidata": "https://www.wikidata.org/wiki/Q4757734",
+      "candidates": {
+        "x": {
+          "handle": "ALeighMP",
+          "url": "https://x.com/ALeighMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-andrew-wilkie": {
+      "name": "Andrew Wilkie",
+      "wikidata": "https://www.wikidata.org/wiki/Q4758919",
+      "candidates": {
+        "x": {
+          "handle": "WilkieMP",
+          "url": "https://x.com/WilkieMP"
+        },
+        "instagram": {
+          "handle": "andrew.wilkie.mp",
+          "url": "https://www.instagram.com/andrew.wilkie.mp/"
+        }
+      },
+      "approved": false
+    },
+    "fed-angus-taylor": {
+      "name": "Angus Taylor",
+      "wikidata": "https://www.wikidata.org/wiki/Q16196728",
+      "candidates": {
+        "x": {
+          "handle": "AngusTaylorMP",
+          "url": "https://x.com/AngusTaylorMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-anika-wells": {
+      "name": "Anika Wells",
+      "wikidata": "https://www.wikidata.org/wiki/Q64205577",
+      "candidates": {
+        "x": {
+          "handle": "AnikaWells",
+          "url": "https://x.com/AnikaWells"
+        }
+      },
+      "approved": false
+    },
+    "fed-anne-aly": {
+      "name": "Anne Aly",
+      "wikidata": "https://www.wikidata.org/wiki/Q20631311",
+      "candidates": {
+        "facebook": {
+          "handle": "anneazzaaly",
+          "url": "https://www.facebook.com/anneazzaaly"
+        },
+        "instagram": {
+          "handle": "anne.aly",
+          "url": "https://www.instagram.com/anne.aly/"
+        }
+      },
+      "approved": false
+    },
+    "fed-anne-ruston": {
+      "name": "Anne Ruston",
+      "wikidata": "https://www.wikidata.org/wiki/Q4768766",
+      "candidates": {
+        "x": {
+          "handle": "Anne_Ruston",
+          "url": "https://x.com/Anne_Ruston"
+        }
+      },
+      "approved": false
+    },
+    "fed-anne-stanley": {
+      "name": "Anne Stanley",
+      "wikidata": "https://www.wikidata.org/wiki/Q25768264",
+      "candidates": {
+        "x": {
+          "handle": "AnneWerriwa",
+          "url": "https://x.com/AnneWerriwa"
+        }
+      },
+      "approved": false
+    },
+    "fed-anne-urquhart": {
+      "name": "Anne Urquhart",
+      "wikidata": "https://www.wikidata.org/wiki/Q4768857",
+      "candidates": {
+        "x": {
+          "handle": "AUSenator",
+          "url": "https://x.com/AUSenator"
+        }
+      },
+      "approved": false
+    },
+    "fed-anne-webster": {
+      "name": "Anne Webster",
+      "wikidata": "https://www.wikidata.org/wiki/Q64216519",
+      "candidates": {
+        "x": {
+          "handle": "AnneWebster2013",
+          "url": "https://x.com/AnneWebster2013"
+        }
+      },
+      "approved": false
+    },
+    "fed-anthony-albanese": {
+      "name": "Anthony Albanese",
+      "wikidata": "https://www.wikidata.org/wiki/Q335697",
+      "candidates": {
+        "x": {
+          "handle": "AlboMP",
+          "url": "https://x.com/AlboMP"
+        },
+        "facebook": {
+          "handle": "AlboMP",
+          "url": "https://www.facebook.com/AlboMP"
+        },
+        "instagram": {
+          "handle": "albomp",
+          "url": "https://www.instagram.com/albomp/"
+        }
+      },
+      "approved": false
+    },
+    "fed-anthony-chisholm": {
+      "name": "Anthony Chisholm",
+      "wikidata": "https://www.wikidata.org/wiki/Q18719336",
+      "candidates": {
+        "x": {
+          "handle": "AnthonyChisholm",
+          "url": "https://x.com/AnthonyChisholm"
+        }
+      },
+      "approved": false
+    },
+    "fed-barbara-pocock": {
+      "name": "Barbara Pocock",
+      "wikidata": "https://www.wikidata.org/wiki/Q63405944",
+      "candidates": {
+        "x": {
+          "handle": "BarbaraPocock",
+          "url": "https://x.com/BarbaraPocock"
+        },
+        "instagram": {
+          "handle": "barbarapocock",
+          "url": "https://www.instagram.com/barbarapocock/"
+        }
+      },
+      "approved": false
+    },
+    "fed-barnaby-joyce": {
+      "name": "Barnaby Joyce",
+      "wikidata": "https://www.wikidata.org/wiki/Q4861362",
+      "candidates": {
+        "x": {
+          "handle": "Barnaby_Joyce",
+          "url": "https://x.com/Barnaby_Joyce"
+        },
+        "facebook": {
+          "handle": "BarnabyJoyceMP",
+          "url": "https://www.facebook.com/BarnabyJoyceMP"
+        },
+        "instagram": {
+          "handle": "barnaby.joyce",
+          "url": "https://www.instagram.com/barnaby.joyce/"
+        }
+      },
+      "approved": false
+    },
+    "fed-basem-abdo": {
+      "name": "Basem Abdo",
+      "wikidata": "https://www.wikidata.org/wiki/Q134311976",
+      "candidates": {
+        "facebook": {
+          "handle": "BasemAbdoMP",
+          "url": "https://www.facebook.com/BasemAbdoMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-bridget-mckenzie": {
+      "name": "Bridget McKenzie",
+      "wikidata": "https://www.wikidata.org/wiki/Q4966734",
+      "candidates": {
+        "x": {
+          "handle": "senbmckenzie",
+          "url": "https://x.com/senbmckenzie"
+        }
+      },
+      "approved": false
+    },
+    "fed-carol-brown": {
+      "name": "Carol Brown",
+      "wikidata": "https://www.wikidata.org/wiki/Q5044273",
+      "candidates": {
+        "x": {
+          "handle": "SenCarolBrown",
+          "url": "https://x.com/SenCarolBrown"
+        }
+      },
+      "approved": false
+    },
+    "fed-catherine-king": {
+      "name": "Catherine King",
+      "wikidata": "https://www.wikidata.org/wiki/Q5052776",
+      "candidates": {
+        "x": {
+          "handle": "CatherineKingMP",
+          "url": "https://x.com/CatherineKingMP"
+        },
+        "instagram": {
+          "handle": "catherine_kingmp",
+          "url": "https://www.instagram.com/catherine_kingmp/"
+        }
+      },
+      "approved": false
+    },
+    "fed-clare-o-neil": {
+      "name": "Clare O'Neil",
+      "wikidata": "https://www.wikidata.org/wiki/Q5126228",
+      "candidates": {
+        "x": {
+          "handle": "ClareONeilMP",
+          "url": "https://x.com/ClareONeilMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-daniel-mulino": {
+      "name": "Daniel Mulino",
+      "wikidata": "https://www.wikidata.org/wiki/Q19518195",
+      "candidates": {
+        "x": {
+          "handle": "DanielMulinoMP",
+          "url": "https://x.com/DanielMulinoMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-darren-chester": {
+      "name": "Darren Chester",
+      "wikidata": "https://www.wikidata.org/wiki/Q5224839",
+      "candidates": {
+        "x": {
+          "handle": "DarrenChesterMP",
+          "url": "https://x.com/DarrenChesterMP"
+        },
+        "facebook": {
+          "handle": "darrenchestermp",
+          "url": "https://www.facebook.com/darrenchestermp"
+        }
+      },
+      "approved": false
+    },
+    "fed-david-littleproud": {
+      "name": "David Littleproud",
+      "wikidata": "https://www.wikidata.org/wiki/Q25756209",
+      "candidates": {
+        "x": {
+          "handle": "D_LittleproudMP",
+          "url": "https://x.com/D_LittleproudMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-david-moncrieff": {
+      "name": "David Moncrieff",
+      "wikidata": "https://www.wikidata.org/wiki/Q134370438",
+      "candidates": {
+        "facebook": {
+          "handle": "davidmoncrieffmp",
+          "url": "https://www.facebook.com/davidmoncrieffmp"
+        },
+        "instagram": {
+          "handle": "moncrieffhughes",
+          "url": "https://www.instagram.com/moncrieffhughes/"
+        }
+      },
+      "approved": false
+    },
+    "fed-david-pocock": {
+      "name": "David Pocock",
+      "wikidata": "https://www.wikidata.org/wiki/Q2777809",
+      "candidates": {
+        "x": {
+          "handle": "pocockdavid",
+          "url": "https://x.com/pocockdavid"
+        },
+        "instagram": {
+          "handle": "pocockdavid",
+          "url": "https://www.instagram.com/pocockdavid/"
+        }
+      },
+      "approved": false
+    },
+    "fed-david-shoebridge": {
+      "name": "David Shoebridge",
+      "wikidata": "https://www.wikidata.org/wiki/Q5239754",
+      "candidates": {
+        "x": {
+          "handle": "ShoebridgeMLC",
+          "url": "https://x.com/ShoebridgeMLC"
+        },
+        "facebook": {
+          "handle": "DavidShoebridgeMLC",
+          "url": "https://www.facebook.com/DavidShoebridgeMLC"
+        },
+        "instagram": {
+          "handle": "shoebridgemlc",
+          "url": "https://www.instagram.com/shoebridgemlc/"
+        }
+      },
+      "approved": false
+    },
+    "fed-david-smith": {
+      "name": "David Smith",
+      "wikidata": "https://www.wikidata.org/wiki/Q53960880",
+      "candidates": {
+        "x": {
+          "handle": "SenDaveSmith",
+          "url": "https://x.com/SenDaveSmith"
+        }
+      },
+      "approved": false
+    },
+    "fed-dean-smith": {
+      "name": "Dean Smith",
+      "wikidata": "https://www.wikidata.org/wiki/Q5246470",
+      "candidates": {
+        "x": {
+          "handle": "DeanSmithWA",
+          "url": "https://x.com/DeanSmithWA"
+        }
+      },
+      "approved": false
+    },
+    "fed-deborah-o-neill": {
+      "name": "Deborah O'Neill",
+      "wikidata": "https://www.wikidata.org/wiki/Q5248341",
+      "candidates": {
+        "x": {
+          "handle": "Deborah_ONeill",
+          "url": "https://x.com/Deborah_ONeill"
+        }
+      },
+      "approved": false
+    },
+    "fed-dorinda-cox": {
+      "name": "Dorinda Cox",
+      "wikidata": "https://www.wikidata.org/wiki/Q108441696",
+      "candidates": {
+        "x": {
+          "handle": "dorinda_cox",
+          "url": "https://x.com/dorinda_cox"
+        },
+        "facebook": {
+          "handle": "dorindaforsenate",
+          "url": "https://www.facebook.com/dorindaforsenate"
+        },
+        "instagram": {
+          "handle": "dorindaforsenate",
+          "url": "https://www.instagram.com/dorindaforsenate/"
+        }
+      },
+      "approved": false
+    },
+    "fed-emma-mcbride": {
+      "name": "Emma McBride",
+      "wikidata": "https://www.wikidata.org/wiki/Q25844494",
+      "candidates": {
+        "x": {
+          "handle": "Emma4Dobell",
+          "url": "https://x.com/Emma4Dobell"
+        }
+      },
+      "approved": false
+    },
+    "fed-fatima-payman": {
+      "name": "Fatima Payman",
+      "wikidata": "https://www.wikidata.org/wiki/Q112152550",
+      "candidates": {
+        "x": {
+          "handle": "senatorpayman",
+          "url": "https://x.com/senatorpayman"
+        },
+        "facebook": {
+          "handle": "100077402947532",
+          "url": "https://www.facebook.com/100077402947532"
+        },
+        "instagram": {
+          "handle": "senatorfatimapayman",
+          "url": "https://www.instagram.com/senatorfatimapayman/"
+        }
+      },
+      "approved": false
+    },
+    "fed-fiona-phillips": {
+      "name": "Fiona Phillips",
+      "wikidata": "https://www.wikidata.org/wiki/Q64038637",
+      "candidates": {
+        "x": {
+          "handle": "fiboydphillips",
+          "url": "https://x.com/fiboydphillips"
+        }
+      },
+      "approved": false
+    },
+    "fed-glenn-sterle": {
+      "name": "Glenn Sterle",
+      "wikidata": "https://www.wikidata.org/wiki/Q5569124",
+      "candidates": {
+        "x": {
+          "handle": "GlennSterle",
+          "url": "https://x.com/GlennSterle"
+        }
+      },
+      "approved": false
+    },
+    "fed-gordon-reid": {
+      "name": "Gordon Reid",
+      "wikidata": "https://www.wikidata.org/wiki/Q112252168",
+      "candidates": {
+        "facebook": {
+          "handle": "DoctorGordonReid",
+          "url": "https://www.facebook.com/DoctorGordonReid"
+        },
+        "instagram": {
+          "handle": "reid4robertson",
+          "url": "https://www.instagram.com/reid4robertson/"
+        }
+      },
+      "approved": false
+    },
+    "fed-helen-haines": {
+      "name": "Helen Haines",
+      "wikidata": "https://www.wikidata.org/wiki/Q41662205",
+      "candidates": {
+        "x": {
+          "handle": "helenhainesindi",
+          "url": "https://x.com/helenhainesindi"
+        },
+        "facebook": {
+          "handle": "helenhainesindi",
+          "url": "https://www.facebook.com/helenhainesindi"
+        },
+        "instagram": {
+          "handle": "helenhainesindi",
+          "url": "https://www.instagram.com/helenhainesindi/"
+        }
+      },
+      "approved": false
+    },
+    "fed-helen-polley": {
+      "name": "Helen Polley",
+      "wikidata": "https://www.wikidata.org/wiki/Q16189453",
+      "candidates": {
+        "x": {
+          "handle": "polley_helen",
+          "url": "https://x.com/polley_helen"
+        }
+      },
+      "approved": false
+    },
+    "fed-jacinta-nampijinpa-price": {
+      "name": "Jacinta Nampijinpa Price",
+      "wikidata": "https://www.wikidata.org/wiki/Q106869875",
+      "candidates": {
+        "x": {
+          "handle": "Jnampijinpa",
+          "url": "https://x.com/Jnampijinpa"
+        }
+      },
+      "approved": false
+    },
+    "fed-james-mcgrath": {
+      "name": "James McGrath",
+      "wikidata": "https://www.wikidata.org/wiki/Q16732314",
+      "candidates": {
+        "x": {
+          "handle": "JamesMcGrathLNP",
+          "url": "https://x.com/JamesMcGrathLNP"
+        }
+      },
+      "approved": false
+    },
+    "fed-james-paterson": {
+      "name": "James Paterson",
+      "wikidata": "https://www.wikidata.org/wiki/Q23016290",
+      "candidates": {
+        "x": {
+          "handle": "SenPaterson",
+          "url": "https://x.com/SenPaterson"
+        }
+      },
+      "approved": false
+    },
+    "fed-jason-clare": {
+      "name": "Jason Clare",
+      "wikidata": "https://www.wikidata.org/wiki/Q6162219",
+      "candidates": {
+        "x": {
+          "handle": "JasonClareMP",
+          "url": "https://x.com/JasonClareMP"
+        },
+        "facebook": {
+          "handle": "JasonClareMP",
+          "url": "https://www.facebook.com/JasonClareMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-jason-wood": {
+      "name": "Jason Wood",
+      "wikidata": "https://www.wikidata.org/wiki/Q6163809",
+      "candidates": {
+        "x": {
+          "handle": "JasonWood_MP",
+          "url": "https://x.com/JasonWood_MP"
+        }
+      },
+      "approved": false
+    },
+    "fed-jerome-laxale": {
+      "name": "Jerome Laxale",
+      "wikidata": "https://www.wikidata.org/wiki/Q112116312",
+      "candidates": {
+        "instagram": {
+          "handle": "jeromelaxale",
+          "url": "https://www.instagram.com/jeromelaxale/"
+        }
+      },
+      "approved": false
+    },
+    "fed-jess-walsh": {
+      "name": "Jess Walsh",
+      "wikidata": "https://www.wikidata.org/wiki/Q64711059",
+      "candidates": {
+        "x": {
+          "handle": "JessWalshVic",
+          "url": "https://x.com/JessWalshVic"
+        }
+      },
+      "approved": false
+    },
+    "fed-jo-briskey": {
+      "name": "Jo Briskey",
+      "wikidata": "https://www.wikidata.org/wiki/Q134312684",
+      "candidates": {
+        "instagram": {
+          "handle": "jobriskey",
+          "url": "https://www.instagram.com/jobriskey/"
+        }
+      },
+      "approved": false
+    },
+    "fed-joanne-ryan": {
+      "name": "Joanne Ryan",
+      "wikidata": "https://www.wikidata.org/wiki/Q16194303",
+      "candidates": {
+        "x": {
+          "handle": "JoanneRyanLalor",
+          "url": "https://x.com/JoanneRyanLalor"
+        }
+      },
+      "approved": false
+    },
+    "fed-jordon-steele-john": {
+      "name": "Jordon Steele-John",
+      "wikidata": "https://www.wikidata.org/wiki/Q33139188",
+      "candidates": {
+        "x": {
+          "handle": "Jordonsteele",
+          "url": "https://x.com/Jordonsteele"
+        },
+        "facebook": {
+          "handle": "JordonSteeleJohn",
+          "url": "https://www.facebook.com/JordonSteeleJohn"
+        },
+        "instagram": {
+          "handle": "jordonsteelejohn",
+          "url": "https://www.instagram.com/jordonsteelejohn/"
+        }
+      },
+      "approved": false
+    },
+    "fed-julian-hill": {
+      "name": "Julian Hill",
+      "wikidata": "https://www.wikidata.org/wiki/Q27435059",
+      "candidates": {
+        "x": {
+          "handle": "JulianHillMP",
+          "url": "https://x.com/JulianHillMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-julian-leeser": {
+      "name": "Julian Leeser",
+      "wikidata": "https://www.wikidata.org/wiki/Q24191457",
+      "candidates": {
+        "x": {
+          "handle": "JulianLeeser",
+          "url": "https://x.com/JulianLeeser"
+        }
+      },
+      "approved": false
+    },
+    "fed-kate-chaney": {
+      "name": "Kate Chaney",
+      "wikidata": "https://www.wikidata.org/wiki/Q112103422",
+      "candidates": {
+        "x": {
+          "handle": "chaneyforcurtin",
+          "url": "https://x.com/chaneyforcurtin"
+        }
+      },
+      "approved": false
+    },
+    "fed-kevin-hogan": {
+      "name": "Kevin Hogan",
+      "wikidata": "https://www.wikidata.org/wiki/Q16195119",
+      "candidates": {
+        "x": {
+          "handle": "KevinHoganMP",
+          "url": "https://x.com/KevinHoganMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-kristy-mcbain": {
+      "name": "Kristy McBain",
+      "wikidata": "https://www.wikidata.org/wiki/Q96970848",
+      "candidates": {
+        "x": {
+          "handle": "KristyMcBain",
+          "url": "https://x.com/KristyMcBain"
+        },
+        "facebook": {
+          "handle": "kristymcbainMP",
+          "url": "https://www.facebook.com/kristymcbainMP"
+        },
+        "instagram": {
+          "handle": "kristymcbain",
+          "url": "https://www.instagram.com/kristymcbain/"
+        }
+      },
+      "approved": false
+    },
+    "fed-larissa-waters": {
+      "name": "Larissa Waters",
+      "wikidata": "https://www.wikidata.org/wiki/Q6489515",
+      "candidates": {
+        "x": {
+          "handle": "larissawaters",
+          "url": "https://x.com/larissawaters"
+        },
+        "facebook": {
+          "handle": "larissawaters",
+          "url": "https://www.facebook.com/larissawaters"
+        },
+        "instagram": {
+          "handle": "larissawaters",
+          "url": "https://www.instagram.com/larissawaters/"
+        }
+      },
+      "approved": false
+    },
+    "fed-lidia-thorpe": {
+      "name": "Lidia Thorpe",
+      "wikidata": "https://www.wikidata.org/wiki/Q43285578",
+      "candidates": {
+        "x": {
+          "handle": "lidia__thorpe",
+          "url": "https://x.com/lidia__thorpe"
+        }
+      },
+      "approved": false
+    },
+    "fed-lisa-chesters": {
+      "name": "Lisa Chesters",
+      "wikidata": "https://www.wikidata.org/wiki/Q16727986",
+      "candidates": {
+        "x": {
+          "handle": "LMChesters",
+          "url": "https://x.com/LMChesters"
+        }
+      },
+      "approved": false
+    },
+    "fed-louise-miller-frost": {
+      "name": "Louise Miller-Frost",
+      "wikidata": "https://www.wikidata.org/wiki/Q112112804",
+      "candidates": {
+        "instagram": {
+          "handle": "louisemillerfrostboothby",
+          "url": "https://www.instagram.com/louisemillerfrostboothby/"
+        }
+      },
+      "approved": false
+    },
+    "fed-luke-gosling": {
+      "name": "Luke Gosling",
+      "wikidata": "https://www.wikidata.org/wiki/Q25288450",
+      "candidates": {
+        "x": {
+          "handle": "lukejgosling",
+          "url": "https://x.com/lukejgosling"
+        }
+      },
+      "approved": false
+    },
+    "fed-madeleine-king": {
+      "name": "Madeleine King",
+      "wikidata": "https://www.wikidata.org/wiki/Q25756137",
+      "candidates": {
+        "x": {
+          "handle": "MadeleineMHKing",
+          "url": "https://x.com/MadeleineMHKing"
+        }
+      },
+      "approved": false
+    },
+    "fed-malarndirri-mccarthy": {
+      "name": "Malarndirri McCarthy",
+      "wikidata": "https://www.wikidata.org/wiki/Q6741359",
+      "candidates": {
+        "x": {
+          "handle": "Malarndirri19",
+          "url": "https://x.com/Malarndirri19"
+        }
+      },
+      "approved": false
+    },
+    "fed-malcolm-roberts": {
+      "name": "Malcolm Roberts",
+      "wikidata": "https://www.wikidata.org/wiki/Q26848575",
+      "candidates": {
+        "x": {
+          "handle": "SenatorMRoberts",
+          "url": "https://x.com/SenatorMRoberts"
+        },
+        "facebook": {
+          "handle": "malcolmrobertsonenation",
+          "url": "https://www.facebook.com/malcolmrobertsonenation"
+        }
+      },
+      "approved": false
+    },
+    "fed-maria-kovacic": {
+      "name": "Maria Kovacic",
+      "wikidata": "https://www.wikidata.org/wiki/Q118750056",
+      "candidates": {
+        "x": {
+          "handle": "KovacicMaria",
+          "url": "https://x.com/KovacicMaria"
+        }
+      },
+      "approved": false
+    },
+    "fed-marielle-smith": {
+      "name": "Marielle Smith",
+      "wikidata": "https://www.wikidata.org/wiki/Q63531157",
+      "candidates": {
+        "x": {
+          "handle": "MsMarielleSmith",
+          "url": "https://x.com/MsMarielleSmith"
+        },
+        "facebook": {
+          "handle": "mariellesmith4sa",
+          "url": "https://www.facebook.com/mariellesmith4sa"
+        },
+        "instagram": {
+          "handle": "senatormariellesmith",
+          "url": "https://www.instagram.com/senatormariellesmith/"
+        }
+      },
+      "approved": false
+    },
+    "fed-mark-butler": {
+      "name": "Mark Butler",
+      "wikidata": "https://www.wikidata.org/wiki/Q6766947",
+      "candidates": {
+        "x": {
+          "handle": "Mark_Butler_MP",
+          "url": "https://x.com/Mark_Butler_MP"
+        }
+      },
+      "approved": false
+    },
+    "fed-mark-dreyfus": {
+      "name": "Mark Dreyfus",
+      "wikidata": "https://www.wikidata.org/wiki/Q6767411",
+      "candidates": {
+        "x": {
+          "handle": "markdreyfusQCMP",
+          "url": "https://x.com/markdreyfusQCMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-mehreen-faruqi": {
+      "name": "Mehreen Faruqi",
+      "wikidata": "https://www.wikidata.org/wiki/Q16728926",
+      "candidates": {
+        "x": {
+          "handle": "MehreenFaruqi",
+          "url": "https://x.com/MehreenFaruqi"
+        },
+        "facebook": {
+          "handle": "mehreenfaruqi",
+          "url": "https://www.facebook.com/mehreenfaruqi"
+        },
+        "instagram": {
+          "handle": "mehreenfaruqi",
+          "url": "https://www.instagram.com/mehreenfaruqi/"
+        }
+      },
+      "approved": false
+    },
+    "fed-melissa-mcintosh": {
+      "name": "Melissa McIntosh",
+      "wikidata": "https://www.wikidata.org/wiki/Q64038211",
+      "candidates": {
+        "x": {
+          "handle": "MGrahMcIntosh",
+          "url": "https://x.com/MGrahMcIntosh"
+        }
+      },
+      "approved": false
+    },
+    "fed-melissa-price": {
+      "name": "Melissa Price",
+      "wikidata": "https://www.wikidata.org/wiki/Q16195275",
+      "candidates": {
+        "x": {
+          "handle": "Melissa4Durack",
+          "url": "https://x.com/Melissa4Durack"
+        }
+      },
+      "approved": false
+    },
+    "fed-meryl-swanson": {
+      "name": "Meryl Swanson",
+      "wikidata": "https://www.wikidata.org/wiki/Q25350223",
+      "candidates": {
+        "x": {
+          "handle": "MerylSwanson",
+          "url": "https://x.com/MerylSwanson"
+        }
+      },
+      "approved": false
+    },
+    "fed-michael-mccormack": {
+      "name": "Michael McCormack",
+      "wikidata": "https://www.wikidata.org/wiki/Q6832641",
+      "candidates": {
+        "x": {
+          "handle": "M_McCormackMP",
+          "url": "https://x.com/M_McCormackMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-michaelia-cash": {
+      "name": "Michaelia Cash",
+      "wikidata": "https://www.wikidata.org/wiki/Q572783",
+      "candidates": {
+        "x": {
+          "handle": "SenatorCash",
+          "url": "https://x.com/SenatorCash"
+        }
+      },
+      "approved": false
+    },
+    "fed-michelle-ananda-rajah": {
+      "name": "Michelle Ananda-Rajah",
+      "wikidata": "https://www.wikidata.org/wiki/Q90398588",
+      "candidates": {
+        "x": {
+          "handle": "rajah_mich",
+          "url": "https://x.com/rajah_mich"
+        },
+        "instagram": {
+          "handle": "michelleforhiggins",
+          "url": "https://www.instagram.com/michelleforhiggins/"
+        }
+      },
+      "approved": false
+    },
+    "fed-michelle-landry": {
+      "name": "Michelle Landry",
+      "wikidata": "https://www.wikidata.org/wiki/Q16194644",
+      "candidates": {
+        "instagram": {
+          "handle": "themichellelandry",
+          "url": "https://www.instagram.com/themichellelandry/"
+        }
+      },
+      "approved": false
+    },
+    "fed-michelle-rowland": {
+      "name": "Michelle Rowland",
+      "wikidata": "https://www.wikidata.org/wiki/Q6837228",
+      "candidates": {
+        "x": {
+          "handle": "MRowlandMP",
+          "url": "https://x.com/MRowlandMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-murray-watt": {
+      "name": "Murray Watt",
+      "wikidata": "https://www.wikidata.org/wiki/Q6939517",
+      "candidates": {
+        "x": {
+          "handle": "MurrayWatt",
+          "url": "https://x.com/MurrayWatt"
+        }
+      },
+      "approved": false
+    },
+    "fed-nicolette-boele": {
+      "name": "Nicolette Boele",
+      "wikidata": "https://www.wikidata.org/wiki/Q133500279",
+      "candidates": {
+        "x": {
+          "handle": "nicolette_boele",
+          "url": "https://x.com/nicolette_boele"
+        },
+        "facebook": {
+          "handle": "NicBoele",
+          "url": "https://www.facebook.com/NicBoele"
+        },
+        "instagram": {
+          "handle": "nicolette_boele",
+          "url": "https://www.instagram.com/nicolette_boele/"
+        }
+      },
+      "approved": false
+    },
+    "fed-pauline-hanson": {
+      "name": "Pauline Hanson",
+      "wikidata": "https://www.wikidata.org/wiki/Q466220",
+      "candidates": {
+        "x": {
+          "handle": "PaulineHansonOz",
+          "url": "https://x.com/PaulineHansonOz"
+        },
+        "facebook": {
+          "handle": "PaulineHansonAu",
+          "url": "https://www.facebook.com/PaulineHansonAu"
+        },
+        "instagram": {
+          "handle": "senatorpaulinehanson",
+          "url": "https://www.instagram.com/senatorpaulinehanson/"
+        }
+      },
+      "approved": false
+    },
+    "fed-peter-khalil": {
+      "name": "Peter Khalil",
+      "wikidata": "https://www.wikidata.org/wiki/Q25756187",
+      "candidates": {
+        "x": {
+          "handle": "PeterKhalilMP",
+          "url": "https://x.com/PeterKhalilMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-phillip-thompson": {
+      "name": "Phillip Thompson",
+      "wikidata": "https://www.wikidata.org/wiki/Q64009045",
+      "candidates": {
+        "x": {
+          "handle": "P_Thompson88",
+          "url": "https://x.com/P_Thompson88"
+        }
+      },
+      "approved": false
+    },
+    "fed-ralph-babet": {
+      "name": "Ralph Babet",
+      "wikidata": "https://www.wikidata.org/wiki/Q112642694",
+      "candidates": {
+        "instagram": {
+          "handle": "senatorbabet",
+          "url": "https://www.instagram.com/senatorbabet/"
+        }
+      },
+      "approved": false
+    },
+    "fed-rebecca-white": {
+      "name": "Rebecca White",
+      "wikidata": "https://www.wikidata.org/wiki/Q7301966",
+      "candidates": {
+        "x": {
+          "handle": "bec_white",
+          "url": "https://x.com/bec_white"
+        },
+        "facebook": {
+          "handle": "Rebecca.White.MP",
+          "url": "https://www.facebook.com/Rebecca.White.MP"
+        },
+        "instagram": {
+          "handle": "rebecca_white_lyons",
+          "url": "https://www.instagram.com/rebecca_white_lyons/"
+        }
+      },
+      "approved": false
+    },
+    "fed-rebekha-sharkie": {
+      "name": "Rebekha Sharkie",
+      "wikidata": "https://www.wikidata.org/wiki/Q25324881",
+      "candidates": {
+        "x": {
+          "handle": "MakeMayoMatter",
+          "url": "https://x.com/MakeMayoMatter"
+        }
+      },
+      "approved": false
+    },
+    "fed-richard-colbeck": {
+      "name": "Richard Colbeck",
+      "wikidata": "https://www.wikidata.org/wiki/Q7324825",
+      "candidates": {
+        "x": {
+          "handle": "richardmcolbeck",
+          "url": "https://x.com/richardmcolbeck"
+        }
+      },
+      "approved": false
+    },
+    "fed-richard-marles": {
+      "name": "Richard Marles",
+      "wikidata": "https://www.wikidata.org/wiki/Q7327642",
+      "candidates": {
+        "x": {
+          "handle": "RichardMarlesMP",
+          "url": "https://x.com/RichardMarlesMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-sally-sitou": {
+      "name": "Sally Sitou",
+      "wikidata": "https://www.wikidata.org/wiki/Q112108474",
+      "candidates": {
+        "x": {
+          "handle": "SallySitou",
+          "url": "https://x.com/SallySitou"
+        }
+      },
+      "approved": false
+    },
+    "fed-sarah-hanson-young": {
+      "name": "Sarah Hanson-Young",
+      "wikidata": "https://www.wikidata.org/wiki/Q2224379",
+      "candidates": {
+        "x": {
+          "handle": "sarahinthesen8",
+          "url": "https://x.com/sarahinthesen8"
+        },
+        "facebook": {
+          "handle": "Senator.Sarah.Hanson.Young",
+          "url": "https://www.facebook.com/Senator.Sarah.Hanson.Young"
+        },
+        "instagram": {
+          "handle": "sarah_hansonyoung",
+          "url": "https://www.instagram.com/sarah_hansonyoung/"
+        }
+      },
+      "approved": false
+    },
+    "fed-sarah-henderson": {
+      "name": "Sarah Henderson",
+      "wikidata": "https://www.wikidata.org/wiki/Q7422387",
+      "candidates": {
+        "x": {
+          "handle": "SHendersonMP",
+          "url": "https://x.com/SHendersonMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-scott-buchholz": {
+      "name": "Scott Buchholz",
+      "wikidata": "https://www.wikidata.org/wiki/Q7436060",
+      "candidates": {
+        "x": {
+          "handle": "ScottBuchholzMP",
+          "url": "https://x.com/ScottBuchholzMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-sharon-claydon": {
+      "name": "Sharon Claydon",
+      "wikidata": "https://www.wikidata.org/wiki/Q16195468",
+      "candidates": {
+        "x": {
+          "handle": "SharonClaydon",
+          "url": "https://x.com/SharonClaydon"
+        }
+      },
+      "approved": false
+    },
+    "fed-shayne-neumann": {
+      "name": "Shayne Neumann",
+      "wikidata": "https://www.wikidata.org/wiki/Q7491712",
+      "candidates": {
+        "x": {
+          "handle": "ShayneNeumannMP",
+          "url": "https://x.com/ShayneNeumannMP"
+        }
+      },
+      "approved": false
+    },
+    "fed-susan-templeman": {
+      "name": "Susan Templeman",
+      "wikidata": "https://www.wikidata.org/wiki/Q25753992",
+      "candidates": {
+        "x": {
+          "handle": "stemplemanmp",
+          "url": "https://x.com/stemplemanmp"
+        }
+      },
+      "approved": false
+    },
+    "fed-tanya-plibersek": {
+      "name": "Tanya Plibersek",
+      "wikidata": "https://www.wikidata.org/wiki/Q7684036",
+      "candidates": {
+        "x": {
+          "handle": "tanya_plibersek",
+          "url": "https://x.com/tanya_plibersek"
+        }
+      },
+      "approved": false
+    },
+    "fed-tom-venning": {
+      "name": "Tom Venning",
+      "wikidata": "https://www.wikidata.org/wiki/Q134310411",
+      "candidates": {
+        "facebook": {
+          "handle": "TomVenningMP",
+          "url": "https://www.facebook.com/TomVenningMP"
+        },
+        "instagram": {
+          "handle": "tomvenninggrey",
+          "url": "https://www.instagram.com/tomvenninggrey/"
+        }
+      },
+      "approved": false
+    },
+    "fed-tyron-whitten": {
+      "name": "Tyron Whitten",
+      "wikidata": "https://www.wikidata.org/wiki/Q134612355",
+      "candidates": {
+        "instagram": {
+          "handle": "senator_whitten",
+          "url": "https://www.instagram.com/senator_whitten/"
+        }
+      },
+      "approved": false
+    },
+    "fed-vanessa-bleyer": {
+      "name": "Vanessa Bleyer",
+      "wikidata": "https://www.wikidata.org/wiki/Q140467157",
+      "candidates": {
+        "instagram": {
+          "handle": "vanessa4greens",
+          "url": "https://www.instagram.com/vanessa4greens/"
+        }
+      },
+      "approved": false
+    },
+    "fed-varun-ghosh": {
+      "name": "Varun Ghosh",
+      "wikidata": "https://www.wikidata.org/wiki/Q124172491",
+      "candidates": {
+        "instagram": {
+          "handle": "senatorvarunghosh",
+          "url": "https://www.instagram.com/senatorvarunghosh/"
+        }
+      },
+      "approved": false
+    },
+    "fed-zali-steggall": {
+      "name": "Zali Steggall",
+      "wikidata": "https://www.wikidata.org/wiki/Q145103",
+      "candidates": {
+        "x": {
+          "handle": "zalisteggall",
+          "url": "https://x.com/zalisteggall"
+        }
+      },
+      "approved": false
+    },
+    "nsw-abigail-boyd": {
+      "name": "Abigail Boyd",
+      "wikidata": "https://www.wikidata.org/wiki/Q62961056",
+      "candidates": {
+        "instagram": {
+          "handle": "abigailboydmlc",
+          "url": "https://www.instagram.com/abigailboydmlc/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-amanda-cohn": {
+      "name": "Amanda Cohn",
+      "wikidata": "https://www.wikidata.org/wiki/Q117689146",
+      "candidates": {
+        "instagram": {
+          "handle": "amandacohn.greens",
+          "url": "https://www.instagram.com/amandacohn.greens/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-cate-faehrmann": {
+      "name": "Cate Faehrmann",
+      "wikidata": "https://www.wikidata.org/wiki/Q5051778",
+      "candidates": {
+        "x": {
+          "handle": "greencate",
+          "url": "https://x.com/greencate"
+        },
+        "facebook": {
+          "handle": "greencate",
+          "url": "https://www.facebook.com/greencate"
+        },
+        "instagram": {
+          "handle": "greencate",
+          "url": "https://www.instagram.com/greencate/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-eleni-petinos": {
+      "name": "Eleni Petinos",
+      "wikidata": "https://www.wikidata.org/wiki/Q19786996",
+      "candidates": {
+        "facebook": {
+          "handle": "elenipetinos4miranda",
+          "url": "https://www.facebook.com/elenipetinos4miranda"
+        }
+      },
+      "approved": false
+    },
+    "nsw-emma-hurst": {
+      "name": "Emma Hurst",
+      "wikidata": "https://www.wikidata.org/wiki/Q63153112",
+      "candidates": {
+        "x": {
+          "handle": "MlcHurst",
+          "url": "https://x.com/MlcHurst"
+        }
+      },
+      "approved": false
+    },
+    "nsw-greg-piper": {
+      "name": "Greg Piper",
+      "wikidata": "https://www.wikidata.org/wiki/Q5606139",
+      "candidates": {
+        "x": {
+          "handle": "GregPiperMP",
+          "url": "https://x.com/GregPiperMP"
+        }
+      },
+      "approved": false
+    },
+    "nsw-jacqui-munro": {
+      "name": "Jacqui Munro",
+      "wikidata": "https://www.wikidata.org/wiki/Q115058503",
+      "candidates": {
+        "x": {
+          "handle": "jacquifunro",
+          "url": "https://x.com/jacquifunro"
+        },
+        "instagram": {
+          "handle": "jacquimunroforsydney",
+          "url": "https://www.instagram.com/jacquimunroforsydney/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-james-griffin": {
+      "name": "James Griffin",
+      "wikidata": "https://www.wikidata.org/wiki/Q29386045",
+      "candidates": {
+        "x": {
+          "handle": "James_HGriffin",
+          "url": "https://x.com/James_HGriffin"
+        }
+      },
+      "approved": false
+    },
+    "nsw-jason-li": {
+      "name": "Jason Li",
+      "wikidata": "https://www.wikidata.org/wiki/Q110439070",
+      "candidates": {
+        "x": {
+          "handle": "Jason4strath",
+          "url": "https://x.com/Jason4strath"
+        }
+      },
+      "approved": false
+    },
+    "nsw-jeremy-buckingham": {
+      "name": "Jeremy Buckingham",
+      "wikidata": "https://www.wikidata.org/wiki/Q13412180",
+      "candidates": {
+        "x": {
+          "handle": "greensjeremy",
+          "url": "https://x.com/greensjeremy"
+        }
+      },
+      "approved": false
+    },
+    "nsw-jihad-dib": {
+      "name": "Jihad Dib",
+      "wikidata": "https://www.wikidata.org/wiki/Q19872872",
+      "candidates": {
+        "x": {
+          "handle": "jihaddibmp",
+          "url": "https://x.com/jihaddibmp"
+        }
+      },
+      "approved": false
+    },
+    "nsw-jodie-harrison": {
+      "name": "Jodie Harrison",
+      "wikidata": "https://www.wikidata.org/wiki/Q18379290",
+      "candidates": {
+        "x": {
+          "handle": "MayorJodieH",
+          "url": "https://x.com/MayorJodieH"
+        },
+        "facebook": {
+          "handle": "JodieHarrisonMP",
+          "url": "https://www.facebook.com/JodieHarrisonMP"
+        }
+      },
+      "approved": false
+    },
+    "nsw-john-graham": {
+      "name": "John Graham",
+      "wikidata": "https://www.wikidata.org/wiki/Q27450715",
+      "candidates": {
+        "x": {
+          "handle": "JohnGrahamALP",
+          "url": "https://x.com/JohnGrahamALP"
+        }
+      },
+      "approved": false
+    },
+    "nsw-katelin-mcinerney": {
+      "name": "Katelin McInerney",
+      "wikidata": "https://www.wikidata.org/wiki/Q136249311",
+      "candidates": {
+        "facebook": {
+          "handle": "KatelinMcInerneyKiama",
+          "url": "https://www.facebook.com/KatelinMcInerneyKiama"
+        },
+        "instagram": {
+          "handle": "katelin4kiama",
+          "url": "https://www.instagram.com/katelin4kiama/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-kobi-shetty": {
+      "name": "Kobi Shetty",
+      "wikidata": "https://www.wikidata.org/wiki/Q117316523",
+      "candidates": {
+        "x": {
+          "handle": "KobiShettyGreen",
+          "url": "https://x.com/KobiShettyGreen"
+        }
+      },
+      "approved": false
+    },
+    "nsw-kylie-wilkinson": {
+      "name": "Kylie Wilkinson",
+      "wikidata": "https://www.wikidata.org/wiki/Q117294450",
+      "candidates": {
+        "facebook": {
+          "handle": "KylieEastHills",
+          "url": "https://www.facebook.com/KylieEastHills"
+        }
+      },
+      "approved": false
+    },
+    "nsw-liesl-tesch": {
+      "name": "Liesl Tesch",
+      "wikidata": "https://www.wikidata.org/wiki/Q6544335",
+      "candidates": {
+        "x": {
+          "handle": "LieslTesch",
+          "url": "https://x.com/LieslTesch"
+        },
+        "instagram": {
+          "handle": "liesltesch",
+          "url": "https://www.instagram.com/liesltesch/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-mark-latham": {
+      "name": "Mark Latham",
+      "wikidata": "https://www.wikidata.org/wiki/Q982227",
+      "candidates": {
+        "x": {
+          "handle": "RealMarkLatham",
+          "url": "https://x.com/RealMarkLatham"
+        }
+      },
+      "approved": false
+    },
+    "nsw-mark-speakman": {
+      "name": "Mark Speakman",
+      "wikidata": "https://www.wikidata.org/wiki/Q6769797",
+      "candidates": {
+        "x": {
+          "handle": "MarkSpeakman",
+          "url": "https://x.com/MarkSpeakman"
+        }
+      },
+      "approved": false
+    },
+    "nsw-monica-tudehope": {
+      "name": "Monica Tudehope",
+      "wikidata": "https://www.wikidata.org/wiki/Q130378517",
+      "candidates": {
+        "instagram": {
+          "handle": "monicatudehopemp",
+          "url": "https://www.instagram.com/monicatudehopemp/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-natasha-maclaren-jones": {
+      "name": "Natasha Maclaren-Jones",
+      "wikidata": "https://www.wikidata.org/wiki/Q6968474",
+      "candidates": {
+        "x": {
+          "handle": "nmaclarenjones",
+          "url": "https://x.com/nmaclarenjones"
+        }
+      },
+      "approved": false
+    },
+    "nsw-paul-scully": {
+      "name": "Paul Scully",
+      "wikidata": "https://www.wikidata.org/wiki/Q27897941",
+      "candidates": {
+        "x": {
+          "handle": "paulscullymp",
+          "url": "https://x.com/paulscullymp"
+        }
+      },
+      "approved": false
+    },
+    "nsw-paul-toole": {
+      "name": "Paul Toole",
+      "wikidata": "https://www.wikidata.org/wiki/Q7154043",
+      "candidates": {
+        "x": {
+          "handle": "PaulTooleMP",
+          "url": "https://x.com/PaulTooleMP"
+        }
+      },
+      "approved": false
+    },
+    "nsw-sophie-cotsis": {
+      "name": "Sophie Cotsis",
+      "wikidata": "https://www.wikidata.org/wiki/Q7562979",
+      "candidates": {
+        "x": {
+          "handle": "SophieCotsis",
+          "url": "https://x.com/SophieCotsis"
+        }
+      },
+      "approved": false
+    },
+    "nsw-steph-cooke": {
+      "name": "Steph Cooke",
+      "wikidata": "https://www.wikidata.org/wiki/Q41994666",
+      "candidates": {
+        "x": {
+          "handle": "StephCookeNats",
+          "url": "https://x.com/StephCookeNats"
+        },
+        "facebook": {
+          "handle": "stephcookenats",
+          "url": "https://www.facebook.com/stephcookenats"
+        }
+      },
+      "approved": false
+    },
+    "nsw-steve-whan": {
+      "name": "Steve Whan",
+      "wikidata": "https://www.wikidata.org/wiki/Q7614277",
+      "candidates": {
+        "x": {
+          "handle": "SteveWhan",
+          "url": "https://x.com/SteveWhan"
+        }
+      },
+      "approved": false
+    },
+    "nsw-sue-higginson": {
+      "name": "Sue Higginson",
+      "wikidata": "https://www.wikidata.org/wiki/Q111972517",
+      "candidates": {
+        "x": {
+          "handle": "SueHigginson_",
+          "url": "https://x.com/SueHigginson_"
+        },
+        "instagram": {
+          "handle": "suehgreens",
+          "url": "https://www.instagram.com/suehgreens/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-tania-mihailuk": {
+      "name": "Tania Mihailuk",
+      "wikidata": "https://www.wikidata.org/wiki/Q7683250",
+      "candidates": {
+        "x": {
+          "handle": "TaniaMihailukMP",
+          "url": "https://x.com/TaniaMihailukMP"
+        },
+        "instagram": {
+          "handle": "taniamihailukmp",
+          "url": "https://www.instagram.com/taniamihailukmp/"
+        }
+      },
+      "approved": false
+    },
+    "nsw-tara-moriarty": {
+      "name": "Tara Moriarty",
+      "wikidata": "https://www.wikidata.org/wiki/Q62960643",
+      "candidates": {
+        "x": {
+          "handle": "TaraMoriarty",
+          "url": "https://x.com/TaraMoriarty"
+        }
+      },
+      "approved": false
+    },
+    "nsw-tim-crakanthorp": {
+      "name": "Tim Crakanthorp",
+      "wikidata": "https://www.wikidata.org/wiki/Q18394398",
+      "candidates": {
+        "x": {
+          "handle": "crakanthorp",
+          "url": "https://x.com/crakanthorp"
+        }
+      },
+      "approved": false
+    },
+    "nsw-wes-fang": {
+      "name": "Wes Fang",
+      "wikidata": "https://www.wikidata.org/wiki/Q39743779",
+      "candidates": {
+        "x": {
+          "handle": "WesFangNats",
+          "url": "https://x.com/WesFangNats"
+        }
+      },
+      "approved": false
+    },
+    "qld-amanda-camm": {
+      "name": "Amanda Camm",
+      "wikidata": "https://www.wikidata.org/wiki/Q101068208",
+      "candidates": {
+        "x": {
+          "handle": "AmandaCammMP",
+          "url": "https://x.com/AmandaCammMP"
+        }
+      },
+      "approved": false
+    },
+    "qld-amanda-stoker": {
+      "name": "Amanda Stoker",
+      "wikidata": "https://www.wikidata.org/wiki/Q50808634",
+      "candidates": {
+        "x": {
+          "handle": "stoker_aj",
+          "url": "https://x.com/stoker_aj"
+        }
+      },
+      "approved": false
+    },
+    "qld-david-crisafulli": {
+      "name": "David Crisafulli",
+      "wikidata": "https://www.wikidata.org/wiki/Q5232664",
+      "candidates": {
+        "x": {
+          "handle": "DavidCrisafulli",
+          "url": "https://x.com/DavidCrisafulli"
+        },
+        "facebook": {
+          "handle": "DavidCrisafulliMP",
+          "url": "https://www.facebook.com/DavidCrisafulliMP"
+        },
+        "instagram": {
+          "handle": "david_crisafulli",
+          "url": "https://www.instagram.com/david_crisafulli/"
+        }
+      },
+      "approved": false
+    },
+    "qld-fiona-simpson": {
+      "name": "Fiona Simpson",
+      "wikidata": "https://www.wikidata.org/wiki/Q5451108",
+      "candidates": {
+        "x": {
+          "handle": "FionaSimpsonMP",
+          "url": "https://x.com/FionaSimpsonMP"
+        }
+      },
+      "approved": false
+    },
+    "qld-james-martin": {
+      "name": "James Martin",
+      "wikidata": "https://www.wikidata.org/wiki/Q107639233",
+      "candidates": {
+        "facebook": {
+          "handle": "JamesMartin4Stretton",
+          "url": "https://www.facebook.com/JamesMartin4Stretton"
+        }
+      },
+      "approved": false
+    },
+    "qld-jarrod-bleijie": {
+      "name": "Jarrod Bleijie",
+      "wikidata": "https://www.wikidata.org/wiki/Q6161053",
+      "candidates": {
+        "x": {
+          "handle": "JarrodBleijieMP",
+          "url": "https://x.com/JarrodBleijieMP"
+        }
+      },
+      "approved": false
+    },
+    "qld-leeanne-enoch": {
+      "name": "Leeanne Enoch",
+      "wikidata": "https://www.wikidata.org/wiki/Q18977960",
+      "candidates": {
+        "x": {
+          "handle": "LeeanneEnoch",
+          "url": "https://x.com/LeeanneEnoch"
+        }
+      },
+      "approved": false
+    },
+    "qld-meaghan-scanlon": {
+      "name": "Meaghan Scanlon",
+      "wikidata": "https://www.wikidata.org/wiki/Q44219403",
+      "candidates": {
+        "x": {
+          "handle": "meaghan_scanlon",
+          "url": "https://x.com/meaghan_scanlon"
+        }
+      },
+      "approved": false
+    },
+    "qld-michael-berkman": {
+      "name": "Michael Berkman",
+      "wikidata": "https://www.wikidata.org/wiki/Q44775990",
+      "candidates": {
+        "instagram": {
+          "handle": "michaelberkmanmp",
+          "url": "https://www.instagram.com/michaelberkmanmp/"
+        }
+      },
+      "approved": false
+    },
+    "qld-rob-molhoek": {
+      "name": "Rob Molhoek",
+      "wikidata": "https://www.wikidata.org/wiki/Q7340386",
+      "candidates": {
+        "x": {
+          "handle": "Molhoek",
+          "url": "https://x.com/Molhoek"
+        }
+      },
+      "approved": false
+    },
+    "wa-adam-hort": {
+      "name": "Adam Hort",
+      "wikidata": "https://www.wikidata.org/wiki/Q92923036",
+      "candidates": {
+        "instagram": {
+          "handle": "adam_hort_",
+          "url": "https://www.instagram.com/adam_hort_/"
+        }
+      },
+      "approved": false
+    },
+    "wa-ayor-makur-chuot": {
+      "name": "Ayor Makur Chuot",
+      "wikidata": "https://www.wikidata.org/wiki/Q106318802",
+      "candidates": {
+        "x": {
+          "handle": "ayormakurchuot",
+          "url": "https://x.com/ayormakurchuot"
+        }
+      },
+      "approved": false
+    },
+    "wa-basil-zempilas": {
+      "name": "Basil Zempilas",
+      "wikidata": "https://www.wikidata.org/wiki/Q4867286",
+      "candidates": {
+        "x": {
+          "handle": "BasilZempilas",
+          "url": "https://x.com/BasilZempilas"
+        }
+      },
+      "approved": false
+    },
+    "wa-brad-pettitt": {
+      "name": "Brad Pettitt",
+      "wikidata": "https://www.wikidata.org/wiki/Q28961882",
+      "candidates": {
+        "x": {
+          "handle": "bradpettitt",
+          "url": "https://x.com/bradpettitt"
+        }
+      },
+      "approved": false
+    },
+    "wa-brian-walker": {
+      "name": "Brian Walker",
+      "wikidata": "https://www.wikidata.org/wiki/Q106622497",
+      "candidates": {
+        "x": {
+          "handle": "BrianWalkerMLC",
+          "url": "https://x.com/BrianWalkerMLC"
+        },
+        "facebook": {
+          "handle": "BrianWalkerMLC",
+          "url": "https://www.facebook.com/BrianWalkerMLC"
+        }
+      },
+      "approved": false
+    },
+    "wa-colleen-egan": {
+      "name": "Colleen Egan",
+      "wikidata": "https://www.wikidata.org/wiki/Q5146249",
+      "candidates": {
+        "instagram": {
+          "handle": "colleenegan4thornlie",
+          "url": "https://www.instagram.com/colleenegan4thornlie/"
+        }
+      },
+      "approved": false
+    },
+    "wa-daniel-pastorelli": {
+      "name": "Daniel Pastorelli",
+      "wikidata": "https://www.wikidata.org/wiki/Q133042544",
+      "candidates": {
+        "instagram": {
+          "handle": "danielpastorelli",
+          "url": "https://www.instagram.com/danielpastorelli/"
+        }
+      },
+      "approved": false
+    },
+    "wa-divina-d-anna": {
+      "name": "Divina D'Anna",
+      "wikidata": "https://www.wikidata.org/wiki/Q105949457",
+      "candidates": {
+        "x": {
+          "handle": "divinadanna76",
+          "url": "https://x.com/divinadanna76"
+        }
+      },
+      "approved": false
+    },
+    "wa-hannah-beazley": {
+      "name": "Hannah Beazley",
+      "wikidata": "https://www.wikidata.org/wiki/Q105949236",
+      "candidates": {
+        "facebook": {
+          "handle": "HannahForVicPark",
+          "url": "https://www.facebook.com/HannahForVicPark"
+        },
+        "instagram": {
+          "handle": "hannahforvicpark",
+          "url": "https://www.instagram.com/hannahforvicpark/"
+        }
+      },
+      "approved": false
+    },
+    "wa-john-carey": {
+      "name": "John Carey",
+      "wikidata": "https://www.wikidata.org/wiki/Q30122047",
+      "candidates": {
+        "x": {
+          "handle": "JohnCareyPerth",
+          "url": "https://x.com/JohnCareyPerth"
+        },
+        "facebook": {
+          "handle": "johncareyperth",
+          "url": "https://www.facebook.com/johncareyperth"
+        }
+      },
+      "approved": false
+    },
+    "wa-klara-andric": {
+      "name": "Klara Andric",
+      "wikidata": "https://www.wikidata.org/wiki/Q106459651",
+      "candidates": {
+        "x": {
+          "handle": "KlaraAndric",
+          "url": "https://x.com/KlaraAndric"
+        }
+      },
+      "approved": false
+    },
+    "wa-klasey-hirst": {
+      "name": "Klasey Hirst",
+      "wikidata": "https://www.wikidata.org/wiki/Q134190513",
+      "candidates": {
+        "facebook": {
+          "handle": "HonKlaseyHirstMLC",
+          "url": "https://www.facebook.com/HonKlaseyHirstMLC"
+        },
+        "instagram": {
+          "handle": "klaseyhirstmlc",
+          "url": "https://www.instagram.com/klaseyhirstmlc/"
+        }
+      },
+      "approved": false
+    },
+    "wa-luke-herdegen": {
+      "name": "Luke Herdegen",
+      "wikidata": "https://www.wikidata.org/wiki/Q141220383",
+      "candidates": {
+        "instagram": {
+          "handle": "lukeherdegen.on",
+          "url": "https://www.instagram.com/lukeherdegen.on/"
+        }
+      },
+      "approved": false
+    },
+    "wa-meredith-hammat": {
+      "name": "Meredith Hammat",
+      "wikidata": "https://www.wikidata.org/wiki/Q105948323",
+      "candidates": {
+        "x": {
+          "handle": "meredithhammat",
+          "url": "https://x.com/meredithhammat"
+        }
+      },
+      "approved": false
+    },
+    "wa-parwinder-kaur": {
+      "name": "Parwinder Kaur",
+      "wikidata": "https://www.wikidata.org/wiki/Q58244516",
+      "candidates": {
+        "x": {
+          "handle": "Dr_Parwinder",
+          "url": "https://x.com/Dr_Parwinder"
+        }
+      },
+      "approved": false
+    },
+    "wa-roger-cook": {
+      "name": "Roger Cook",
+      "wikidata": "https://www.wikidata.org/wiki/Q7358015",
+      "candidates": {
+        "x": {
+          "handle": "RogerCookMLA",
+          "url": "https://x.com/RogerCookMLA"
+        },
+        "facebook": {
+          "handle": "RogerCookMLA",
+          "url": "https://www.facebook.com/RogerCookMLA"
+        }
+      },
+      "approved": false
+    },
+    "wa-sook-yee-lai": {
+      "name": "Sook Yee Lai",
+      "wikidata": "https://www.wikidata.org/wiki/Q133217384",
+      "candidates": {
+        "instagram": {
+          "handle": "sookyeelaimla",
+          "url": "https://www.instagram.com/sookyeelaimla/"
+        }
+      },
+      "approved": false
+    },
+    "wa-sophie-mcneill": {
+      "name": "Sophie McNeill",
+      "wikidata": "https://www.wikidata.org/wiki/Q80051758",
+      "candidates": {
+        "instagram": {
+          "handle": "sophie_mcneill1",
+          "url": "https://www.instagram.com/sophie_mcneill1/"
+        }
+      },
+      "approved": false
+    },
+    "sa-aria-bolkus": {
+      "name": "Aria Bolkus",
+      "wikidata": "https://www.wikidata.org/wiki/Q138751248",
+      "candidates": {
+        "instagram": {
+          "handle": "ariabolkuscolton",
+          "url": "https://www.instagram.com/ariabolkuscolton/"
+        }
+      },
+      "approved": false
+    },
+    "sa-blair-boyer": {
+      "name": "Blair Boyer",
+      "wikidata": "https://www.wikidata.org/wiki/Q50728309",
+      "candidates": {
+        "facebook": {
+          "handle": "BlairBoyerMP",
+          "url": "https://www.facebook.com/BlairBoyerMP"
+        },
+        "instagram": {
+          "handle": "blairboyer",
+          "url": "https://www.instagram.com/blairboyer/"
+        }
+      },
+      "approved": false
+    },
+    "sa-cory-bernardi": {
+      "name": "Cory Bernardi",
+      "wikidata": "https://www.wikidata.org/wiki/Q4354299",
+      "candidates": {
+        "x": {
+          "handle": "corybernardi",
+          "url": "https://x.com/corybernardi"
+        }
+      },
+      "approved": false
+    },
+    "sa-cressida-o-hanlon": {
+      "name": "Cressida O'Hanlon",
+      "wikidata": "https://www.wikidata.org/wiki/Q63509439",
+      "candidates": {
+        "facebook": {
+          "handle": "CressidaOHanlon",
+          "url": "https://www.facebook.com/CressidaOHanlon"
+        },
+        "instagram": {
+          "handle": "cressidaohanlon",
+          "url": "https://www.instagram.com/cressidaohanlon/"
+        }
+      },
+      "approved": false
+    },
+    "sa-david-wilkins": {
+      "name": "David Wilkins",
+      "wikidata": "https://www.wikidata.org/wiki/Q58483094",
+      "candidates": {
+        "facebook": {
+          "handle": "davidforsemaphore",
+          "url": "https://www.facebook.com/davidforsemaphore"
+        }
+      },
+      "approved": false
+    },
+    "sa-dennis-hood": {
+      "name": "Dennis Hood",
+      "wikidata": "https://www.wikidata.org/wiki/Q5258529",
+      "candidates": {
+        "x": {
+          "handle": "dennishood",
+          "url": "https://x.com/dennishood"
+        }
+      },
+      "approved": false
+    },
+    "sa-emily-bourke": {
+      "name": "Emily Bourke",
+      "wikidata": "https://www.wikidata.org/wiki/Q50726965",
+      "candidates": {
+        "instagram": {
+          "handle": "emilybourkemlc",
+          "url": "https://www.instagram.com/emilybourkemlc/"
+        }
+      },
+      "approved": false
+    },
+    "sa-geoff-brock": {
+      "name": "Geoff Brock",
+      "wikidata": "https://www.wikidata.org/wiki/Q5534059",
+      "candidates": {
+        "x": {
+          "handle": "GeoffBrock2",
+          "url": "https://x.com/GeoffBrock2"
+        },
+        "facebook": {
+          "handle": "Geoff-Brock-MP-446908352009044",
+          "url": "https://www.facebook.com/Geoff-Brock-MP-446908352009044"
+        }
+      },
+      "approved": false
+    },
+    "sa-jayne-stinson": {
+      "name": "Jayne Stinson",
+      "wikidata": "https://www.wikidata.org/wiki/Q50728716",
+      "candidates": {
+        "x": {
+          "handle": "jaynestinson",
+          "url": "https://x.com/jaynestinson"
+        }
+      },
+      "approved": false
+    },
+    "sa-joe-szakacs": {
+      "name": "Joe Szakacs",
+      "wikidata": "https://www.wikidata.org/wiki/Q60609980",
+      "candidates": {
+        "x": {
+          "handle": "joe_szakacs",
+          "url": "https://x.com/joe_szakacs"
+        }
+      },
+      "approved": false
+    },
+    "sa-justin-hanson": {
+      "name": "Justin Hanson",
+      "wikidata": "https://www.wikidata.org/wiki/Q28839980",
+      "candidates": {
+        "instagram": {
+          "handle": "justinhanson.sa",
+          "url": "https://www.instagram.com/justinhanson.sa/"
+        }
+      },
+      "approved": false
+    },
+    "sa-laura-henderson": {
+      "name": "Laura Henderson",
+      "wikidata": "https://www.wikidata.org/wiki/Q54669952",
+      "candidates": {
+        "facebook": {
+          "handle": "LauraCurranKingston",
+          "url": "https://www.facebook.com/LauraCurranKingston"
+        }
+      },
+      "approved": false
+    },
+    "sa-nat-cook": {
+      "name": "Nat Cook",
+      "wikidata": "https://www.wikidata.org/wiki/Q18685498",
+      "candidates": {
+        "x": {
+          "handle": "NatCookMP",
+          "url": "https://x.com/NatCookMP"
+        },
+        "facebook": {
+          "handle": "NatCookMP",
+          "url": "https://www.facebook.com/NatCookMP"
+        }
+      },
+      "approved": false
+    },
+    "sa-nick-champion": {
+      "name": "Nick Champion",
+      "wikidata": "https://www.wikidata.org/wiki/Q7026894",
+      "candidates": {
+        "x": {
+          "handle": "NickChampionMP",
+          "url": "https://x.com/NickChampionMP"
+        }
+      },
+      "approved": false
+    },
+    "sa-nicola-centofanti": {
+      "name": "Nicola Centofanti",
+      "wikidata": "https://www.wikidata.org/wiki/Q90334712",
+      "candidates": {
+        "x": {
+          "handle": "N_Centofanti",
+          "url": "https://x.com/N_Centofanti"
+        }
+      },
+      "approved": false
+    },
+    "sa-peter-malinauskas": {
+      "name": "Peter Malinauskas",
+      "wikidata": "https://www.wikidata.org/wiki/Q7175622",
+      "candidates": {
+        "x": {
+          "handle": "PMalinauskasMP",
+          "url": "https://x.com/PMalinauskasMP"
+        },
+        "facebook": {
+          "handle": "PMalinauskasMP",
+          "url": "https://www.facebook.com/PMalinauskasMP"
+        },
+        "instagram": {
+          "handle": "pmalinauskasmp",
+          "url": "https://www.instagram.com/pmalinauskasmp/"
+        }
+      },
+      "approved": false
+    },
+    "sa-reggie-martin": {
+      "name": "Reggie Martin",
+      "wikidata": "https://www.wikidata.org/wiki/Q52225394",
+      "candidates": {
+        "x": {
+          "handle": "MartinReggie",
+          "url": "https://x.com/MartinReggie"
+        }
+      },
+      "approved": false
+    },
+    "sa-robert-simms": {
+      "name": "Robert Simms",
+      "wikidata": "https://www.wikidata.org/wiki/Q21066567",
+      "candidates": {
+        "x": {
+          "handle": "SimmsRobert",
+          "url": "https://x.com/SimmsRobert"
+        }
+      },
+      "approved": false
+    },
+    "sa-russell-wortley": {
+      "name": "Russell Wortley",
+      "wikidata": "https://www.wikidata.org/wiki/Q7381884",
+      "candidates": {
+        "facebook": {
+          "handle": "RussellWortleyALP",
+          "url": "https://www.facebook.com/RussellWortleyALP"
+        }
+      },
+      "approved": false
+    },
+    "sa-tim-whetstone": {
+      "name": "Tim Whetstone",
+      "wikidata": "https://www.wikidata.org/wiki/Q7804478",
+      "candidates": {
+        "x": {
+          "handle": "TimWhetstoneMP",
+          "url": "https://x.com/TimWhetstoneMP"
+        }
+      },
+      "approved": false
+    },
+    "sa-tom-koutsantonis": {
+      "name": "Tom Koutsantonis",
+      "wikidata": "https://www.wikidata.org/wiki/Q7816502",
+      "candidates": {
+        "x": {
+          "handle": "TKoutsantonisMP",
+          "url": "https://x.com/TKoutsantonisMP"
+        },
+        "facebook": {
+          "handle": "TKoutsantonisMP",
+          "url": "https://www.facebook.com/TKoutsantonisMP"
+        },
+        "instagram": {
+          "handle": "tomkoutsmp",
+          "url": "https://www.instagram.com/tomkoutsmp/"
+        }
+      },
+      "approved": false
+    },
+    "sa-zoe-bettison": {
+      "name": "Zoe Bettison",
+      "wikidata": "https://www.wikidata.org/wiki/Q8073256",
+      "candidates": {
+        "x": {
+          "handle": "ZoeBettisonMP",
+          "url": "https://x.com/ZoeBettisonMP"
+        },
+        "facebook": {
+          "handle": "SAShadowMinisterTradeTourismInvestment",
+          "url": "https://www.facebook.com/SAShadowMinisterTradeTourismInvestment"
+        }
+      },
+      "approved": false
+    },
+    "tas-anita-dow": {
+      "name": "Anita Dow",
+      "wikidata": "https://www.wikidata.org/wiki/Q50325645",
+      "candidates": {
+        "facebook": {
+          "handle": "anitadowbraddon",
+          "url": "https://www.facebook.com/anitadowbraddon"
+        }
+      },
+      "approved": false
+    },
+    "tas-brian-mitchell": {
+      "name": "Brian Mitchell",
+      "wikidata": "https://www.wikidata.org/wiki/Q26695681",
+      "candidates": {
+        "x": {
+          "handle": "BrianMitchellMP",
+          "url": "https://x.com/BrianMitchellMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-bridget-archer": {
+      "name": "Bridget Archer",
+      "wikidata": "https://www.wikidata.org/wiki/Q64225996",
+      "candidates": {
+        "x": {
+          "handle": "bridgetarcher",
+          "url": "https://x.com/bridgetarcher"
+        }
+      },
+      "approved": false
+    },
+    "tas-cassy-o-connor": {
+      "name": "Cassy O'Connor",
+      "wikidata": "https://www.wikidata.org/wiki/Q5049524",
+      "candidates": {
+        "x": {
+          "handle": "CassyOConnorMP",
+          "url": "https://x.com/CassyOConnorMP"
+        },
+        "facebook": {
+          "handle": "CassyOConnorMP",
+          "url": "https://www.facebook.com/CassyOConnorMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-cecily-rosol": {
+      "name": "Cecily Rosol",
+      "wikidata": "https://www.wikidata.org/wiki/Q125144752",
+      "candidates": {
+        "facebook": {
+          "handle": "CecilyRosolforBass",
+          "url": "https://www.facebook.com/CecilyRosolforBass"
+        },
+        "instagram": {
+          "handle": "cecilyrosol4greens",
+          "url": "https://www.instagram.com/cecilyrosol4greens/"
+        }
+      },
+      "approved": false
+    },
+    "tas-craig-farrell": {
+      "name": "Craig Farrell",
+      "wikidata": "https://www.wikidata.org/wiki/Q5180952",
+      "candidates": {
+        "x": {
+          "handle": "craig_farrell",
+          "url": "https://x.com/craig_farrell"
+        }
+      },
+      "approved": false
+    },
+    "tas-david-o-byrne": {
+      "name": "David O’Byrne",
+      "wikidata": "https://www.wikidata.org/wiki/Q15441913",
+      "candidates": {
+        "x": {
+          "handle": "DavidOByrneMP",
+          "url": "https://x.com/DavidOByrneMP"
+        },
+        "facebook": {
+          "handle": "DavidOByrneLabor",
+          "url": "https://www.facebook.com/DavidOByrneLabor"
+        }
+      },
+      "approved": false
+    },
+    "tas-dean-winter": {
+      "name": "Dean Winter",
+      "wikidata": "https://www.wikidata.org/wiki/Q106815704",
+      "candidates": {
+        "instagram": {
+          "handle": "deanwintermp",
+          "url": "https://www.instagram.com/deanwintermp/"
+        }
+      },
+      "approved": false
+    },
+    "tas-ella-haddad": {
+      "name": "Ella Haddad",
+      "wikidata": "https://www.wikidata.org/wiki/Q50545496",
+      "candidates": {
+        "x": {
+          "handle": "EllaHaddadMP",
+          "url": "https://x.com/EllaHaddadMP"
+        },
+        "facebook": {
+          "handle": "EllaHaddadMP",
+          "url": "https://www.facebook.com/EllaHaddadMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-eric-abetz": {
+      "name": "Eric Abetz",
+      "wikidata": "https://www.wikidata.org/wiki/Q964840",
+      "candidates": {
+        "x": {
+          "handle": "SenatorAbetz",
+          "url": "https://x.com/SenatorAbetz"
+        }
+      },
+      "approved": false
+    },
+    "tas-felix-ellis": {
+      "name": "Felix Ellis",
+      "wikidata": "https://www.wikidata.org/wiki/Q98433663",
+      "candidates": {
+        "x": {
+          "handle": "felix_ellis",
+          "url": "https://x.com/felix_ellis"
+        }
+      },
+      "approved": false
+    },
+    "tas-george-razay": {
+      "name": "George Razay",
+      "wikidata": "https://www.wikidata.org/wiki/Q135575894",
+      "candidates": {
+        "instagram": {
+          "handle": "razaygeorge",
+          "url": "https://www.instagram.com/razaygeorge/"
+        }
+      },
+      "approved": false
+    },
+    "tas-guy-barnett": {
+      "name": "Guy Barnett",
+      "wikidata": "https://www.wikidata.org/wiki/Q5622071",
+      "candidates": {
+        "x": {
+          "handle": "GuyBarnett",
+          "url": "https://x.com/GuyBarnett"
+        },
+        "facebook": {
+          "handle": "GuyBarnettMP",
+          "url": "https://www.facebook.com/GuyBarnettMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-jacquie-petrusma": {
+      "name": "Jacquie Petrusma",
+      "wikidata": "https://www.wikidata.org/wiki/Q6121076",
+      "candidates": {
+        "facebook": {
+          "handle": "jacquie.petrusma",
+          "url": "https://www.facebook.com/jacquie.petrusma"
+        }
+      },
+      "approved": false
+    },
+    "tas-jen-butler": {
+      "name": "Jen Butler",
+      "wikidata": "https://www.wikidata.org/wiki/Q50552970",
+      "candidates": {
+        "x": {
+          "handle": "JenButlerLyons",
+          "url": "https://x.com/JenButlerLyons"
+        },
+        "facebook": {
+          "handle": "jenbutlerlyons",
+          "url": "https://www.facebook.com/jenbutlerlyons"
+        }
+      },
+      "approved": false
+    },
+    "tas-jeremy-rockliff": {
+      "name": "Jeremy Rockliff",
+      "wikidata": "https://www.wikidata.org/wiki/Q6181827",
+      "candidates": {
+        "x": {
+          "handle": "jeremyrockliff",
+          "url": "https://x.com/jeremyrockliff"
+        },
+        "facebook": {
+          "handle": "jeremyrockliff",
+          "url": "https://www.facebook.com/jeremyrockliff"
+        }
+      },
+      "approved": false
+    },
+    "tas-jo-palmer": {
+      "name": "Jo Palmer",
+      "wikidata": "https://www.wikidata.org/wiki/Q6204378",
+      "candidates": {
+        "instagram": {
+          "handle": "jopalmer_",
+          "url": "https://www.instagram.com/jopalmer_/"
+        }
+      },
+      "approved": false
+    },
+    "tas-kristie-johnston": {
+      "name": "Kristie Johnston",
+      "wikidata": "https://www.wikidata.org/wiki/Q106809625",
+      "candidates": {
+        "x": {
+          "handle": "KrisJJohnston",
+          "url": "https://x.com/KrisJJohnston"
+        },
+        "instagram": {
+          "handle": "johnstonkristie",
+          "url": "https://www.instagram.com/johnstonkristie/"
+        }
+      },
+      "approved": false
+    },
+    "tas-madeleine-ogilvie": {
+      "name": "Madeleine Ogilvie",
+      "wikidata": "https://www.wikidata.org/wiki/Q16197978",
+      "candidates": {
+        "x": {
+          "handle": "mads_ogilvie",
+          "url": "https://x.com/mads_ogilvie"
+        },
+        "facebook": {
+          "handle": "madeleineogilvie.com.au",
+          "url": "https://www.facebook.com/madeleineogilvie.com.au"
+        }
+      },
+      "approved": false
+    },
+    "tas-mark-shelton": {
+      "name": "Mark Shelton",
+      "wikidata": "https://www.wikidata.org/wiki/Q6769690",
+      "candidates": {
+        "facebook": {
+          "handle": "MarksheltonMP",
+          "url": "https://www.facebook.com/MarksheltonMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-meg-brown": {
+      "name": "Meg Brown",
+      "wikidata": "https://www.wikidata.org/wiki/Q125341975",
+      "candidates": {
+        "instagram": {
+          "handle": "megbrownforfranklin",
+          "url": "https://www.instagram.com/megbrownforfranklin/"
+        }
+      },
+      "approved": false
+    },
+    "tas-michael-ferguson": {
+      "name": "Michael Ferguson",
+      "wikidata": "https://www.wikidata.org/wiki/Q6830267",
+      "candidates": {
+        "x": {
+          "handle": "fergusonmichael",
+          "url": "https://x.com/fergusonmichael"
+        }
+      },
+      "approved": false
+    },
+    "tas-roger-jaensch": {
+      "name": "Roger Jaensch",
+      "wikidata": "https://www.wikidata.org/wiki/Q16197831",
+      "candidates": {
+        "facebook": {
+          "handle": "jaenschMP",
+          "url": "https://www.facebook.com/jaenschMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-rosalie-woodruff": {
+      "name": "Rosalie Woodruff",
+      "wikidata": "https://www.wikidata.org/wiki/Q21062247",
+      "candidates": {
+        "x": {
+          "handle": "rosaliewoodruff",
+          "url": "https://x.com/rosaliewoodruff"
+        },
+        "facebook": {
+          "handle": "RosalieWoodruffMLA",
+          "url": "https://www.facebook.com/RosalieWoodruffMLA"
+        }
+      },
+      "approved": false
+    },
+    "tas-shane-broad": {
+      "name": "Shane Broad",
+      "wikidata": "https://www.wikidata.org/wiki/Q29139905",
+      "candidates": {
+        "x": {
+          "handle": "Shane_Broad",
+          "url": "https://x.com/Shane_Broad"
+        },
+        "facebook": {
+          "handle": "ShaneBroadMP",
+          "url": "https://www.facebook.com/ShaneBroadMP"
+        }
+      },
+      "approved": false
+    },
+    "tas-tabatha-badger": {
+      "name": "Tabatha Badger",
+      "wikidata": "https://www.wikidata.org/wiki/Q125144767",
+      "candidates": {
+        "facebook": {
+          "handle": "TabathaBadgerGreens",
+          "url": "https://www.facebook.com/TabathaBadgerGreens"
+        },
+        "instagram": {
+          "handle": "tabatha_politas",
+          "url": "https://www.instagram.com/tabatha_politas/"
+        }
+      },
+      "approved": false
+    },
+    "act-andrew-barr": {
+      "name": "Andrew Barr",
+      "wikidata": "https://www.wikidata.org/wiki/Q4756289",
+      "candidates": {
+        "x": {
+          "handle": "ABarrMLA",
+          "url": "https://x.com/ABarrMLA"
+        }
+      },
+      "approved": false
+    },
+    "act-elizabeth-lee": {
+      "name": "Elizabeth Lee",
+      "wikidata": "https://www.wikidata.org/wiki/Q27617468",
+      "candidates": {
+        "x": {
+          "handle": "ElizabethLeeCBR",
+          "url": "https://x.com/ElizabethLeeCBR"
+        }
+      },
+      "approved": false
+    },
+    "act-suzanne-orr": {
+      "name": "Suzanne Orr",
+      "wikidata": "https://www.wikidata.org/wiki/Q27617251",
+      "candidates": {
+        "instagram": {
+          "handle": "suzanneorrmla",
+          "url": "https://www.instagram.com/suzanneorrmla/"
+        }
+      },
+      "approved": false
+    },
+    "act-tara-cheyne": {
+      "name": "Tara Cheyne",
+      "wikidata": "https://www.wikidata.org/wiki/Q23001033",
+      "candidates": {
+        "instagram": {
+          "handle": "in_the_taratory",
+          "url": "https://www.instagram.com/in_the_taratory/"
+        }
+      },
+      "approved": false
+    },
+    "act-yvette-berry": {
+      "name": "Yvette Berry",
+      "wikidata": "https://www.wikidata.org/wiki/Q8062355",
+      "candidates": {
+        "x": {
+          "handle": "YvetteSBerry",
+          "url": "https://x.com/YvetteSBerry"
+        },
+        "facebook": {
+          "handle": "YvetteSBerry",
+          "url": "https://www.facebook.com/YvetteSBerry"
+        }
+      },
+      "approved": false
+    },
+    "nt-bill-yan": {
+      "name": "Bill Yan",
+      "wikidata": "https://www.wikidata.org/wiki/Q98973290",
+      "candidates": {
+        "instagram": {
+          "handle": "billyanmla",
+          "url": "https://www.instagram.com/billyanmla/"
+        }
+      },
+      "approved": false
+    },
+    "nt-khoda-patel": {
+      "name": "Khoda Patel",
+      "wikidata": "https://www.wikidata.org/wiki/Q129740039",
+      "candidates": {
+        "facebook": {
+          "handle": "khodapatelmla",
+          "url": "https://www.facebook.com/khodapatelmla"
+        },
+        "instagram": {
+          "handle": "khodapatel.mla",
+          "url": "https://www.instagram.com/khodapatel.mla/"
+        }
+      },
+      "approved": false
+    },
+    "nt-laurie-zio": {
+      "name": "Laurie Zio",
+      "wikidata": "https://www.wikidata.org/wiki/Q130209025",
+      "candidates": {
+        "instagram": {
+          "handle": "laurieziomla",
+          "url": "https://www.instagram.com/laurieziomla/"
+        }
+      },
+      "approved": false
+    },
+    "nt-lia-finocchiaro": {
+      "name": "Lia Finocchiaro",
+      "wikidata": "https://www.wikidata.org/wiki/Q6539377",
+      "candidates": {
+        "x": {
+          "handle": "LiaFinocchiaro",
+          "url": "https://x.com/LiaFinocchiaro"
+        }
+      },
+      "approved": false
     }
-   },
-   "approved": false
-  },
-  "anthony-marsh": {
-   "name": "Anthony Marsh",
-   "wikidata": "https://www.wikidata.org/wiki/Q139487746",
-   "candidates": {
-    "facebook": {
-     "handle": "AnthonyMarshNepean",
-     "url": "https://www.facebook.com/AnthonyMarshNepean"
-    }
-   },
-   "approved": false
-  },
-  "ben-carroll": {
-   "name": "Ben Carroll",
-   "wikidata": "https://www.wikidata.org/wiki/Q4885393",
-   "candidates": {
-    "x": {
-     "handle": "BenCarrollMP",
-     "url": "https://x.com/BenCarrollMP"
-    },
-    "facebook": {
-     "handle": "bencarrollmp",
-     "url": "https://www.facebook.com/bencarrollmp"
-    },
-    "instagram": {
-     "handle": "bencarrollmp",
-     "url": "https://www.instagram.com/bencarrollmp/"
-    }
-   },
-   "approved": false
-  },
-  "brad-rowswell": {
-   "name": "Brad Rowswell",
-   "wikidata": "https://www.wikidata.org/wiki/Q59306437",
-   "candidates": {
-    "x": {
-     "handle": "BradRowswell",
-     "url": "https://x.com/BradRowswell"
-    }
-   },
-   "approved": false
-  },
-  "chris-crewther": {
-   "name": "Chris Crewther",
-   "wikidata": "https://www.wikidata.org/wiki/Q25756186",
-   "candidates": {
-    "x": {
-     "handle": "ChrisCrewtherMP",
-     "url": "https://x.com/ChrisCrewtherMP"
-    }
-   },
-   "approved": false
-  },
-  "cindy-mcleish": {
-   "name": "Cindy McLeish",
-   "wikidata": "https://www.wikidata.org/wiki/Q5120560",
-   "candidates": {
-    "x": {
-     "handle": "CindyMcLeishMP",
-     "url": "https://x.com/CindyMcLeishMP"
-    }
-   },
-   "approved": false
-  },
-  "ellen-sandell": {
-   "name": "Ellen Sandell",
-   "wikidata": "https://www.wikidata.org/wiki/Q17017384",
-   "candidates": {
-    "x": {
-     "handle": "ellensandell",
-     "url": "https://x.com/ellensandell"
-    },
-    "instagram": {
-     "handle": "elleninmelbourne",
-     "url": "https://www.instagram.com/elleninmelbourne/"
-    }
-   },
-   "approved": false
-  },
-  "emma-kealy": {
-   "name": "Emma Kealy",
-   "wikidata": "https://www.wikidata.org/wiki/Q19664385",
-   "candidates": {
-    "x": {
-     "handle": "EmmaKealyMP",
-     "url": "https://x.com/EmmaKealyMP"
-    }
-   },
-   "approved": false
-  },
-  "gabrielle-de-vietri": {
-   "name": "Gabrielle de Vietri",
-   "wikidata": "https://www.wikidata.org/wiki/Q115467071",
-   "candidates": {
-    "x": {
-     "handle": "GabrielledeVie",
-     "url": "https://x.com/GabrielledeVie"
-    }
-   },
-   "approved": false
-  },
-  "georgie-purcell": {
-   "name": "Georgie Purcell",
-   "wikidata": "https://www.wikidata.org/wiki/Q116642610",
-   "candidates": {
-    "instagram": {
-     "handle": "georgie.purcell.ajp",
-     "url": "https://www.instagram.com/georgie.purcell.ajp/"
-    }
-   },
-   "approved": false
-  },
-  "ingrid-stitt": {
-   "name": "Ingrid Stitt",
-   "wikidata": "https://www.wikidata.org/wiki/Q59660398",
-   "candidates": {
-    "x": {
-     "handle": "IngridStitt",
-     "url": "https://x.com/IngridStitt"
-    }
-   },
-   "approved": false
-  },
-  "jaclyn-symes": {
-   "name": "Jaclyn Symes",
-   "wikidata": "https://www.wikidata.org/wiki/Q19605122",
-   "candidates": {
-    "x": {
-     "handle": "JaclynSymes",
-     "url": "https://x.com/JaclynSymes"
-    }
-   },
-   "approved": false
-  },
-  "james-newbury": {
-   "name": "James Newbury",
-   "wikidata": "https://www.wikidata.org/wiki/Q59180516",
-   "candidates": {
-    "x": {
-     "handle": "newbury3186",
-     "url": "https://x.com/newbury3186"
-    }
-   },
-   "approved": false
-  },
-  "john-berger": {
-   "name": "John Berger",
-   "wikidata": "https://www.wikidata.org/wiki/Q116814697",
-   "candidates": {
-    "facebook": {
-     "handle": "johnbergermp",
-     "url": "https://www.facebook.com/johnbergermp"
-    },
-    "instagram": {
-     "handle": "johnbergermp",
-     "url": "https://www.instagram.com/johnbergermp/"
-    }
-   },
-   "approved": false
-  },
-  "kat-theophanous": {
-   "name": "Kat Theophanous",
-   "wikidata": "https://www.wikidata.org/wiki/Q59167929",
-   "candidates": {
-    "instagram": {
-     "handle": "kattheomp",
-     "url": "https://www.instagram.com/kattheomp/"
-    }
-   },
-   "approved": false
-  },
-  "katie-hall": {
-   "name": "Katie Hall",
-   "wikidata": "https://www.wikidata.org/wiki/Q59177174",
-   "candidates": {
-    "x": {
-     "handle": "Katie_Footscray",
-     "url": "https://x.com/Katie_Footscray"
-    },
-    "facebook": {
-     "handle": "KatieHallMP",
-     "url": "https://www.facebook.com/KatieHallMP"
-    },
-    "instagram": {
-     "handle": "katie_for_footscray",
-     "url": "https://www.instagram.com/katie_for_footscray/"
-    }
-   },
-   "approved": false
-  },
-  "matthew-guy": {
-   "name": "Matthew Guy",
-   "wikidata": "https://www.wikidata.org/wiki/Q6790609",
-   "candidates": {
-    "x": {
-     "handle": "MatthewGuyMP",
-     "url": "https://x.com/MatthewGuyMP"
-    },
-    "facebook": {
-     "handle": "MatthewGuyMP",
-     "url": "https://www.facebook.com/MatthewGuyMP"
-    },
-    "instagram": {
-     "handle": "matthewguymp",
-     "url": "https://www.instagram.com/matthewguymp/"
-    }
-   },
-   "approved": false
-  },
-  "michaela-settle": {
-   "name": "Michaela Settle",
-   "wikidata": "https://www.wikidata.org/wiki/Q59173410",
-   "candidates": {
-    "x": {
-     "handle": "michaelasettle",
-     "url": "https://x.com/michaelasettle"
-    }
-   },
-   "approved": false
-  },
-  "natalie-suleyman": {
-   "name": "Natalie Suleyman",
-   "wikidata": "https://www.wikidata.org/wiki/Q17022238",
-   "candidates": {
-    "x": {
-     "handle": "NatalieSuleyman",
-     "url": "https://x.com/NatalieSuleyman"
-    }
-   },
-   "approved": false
-  },
-  "nicole-werner": {
-   "name": "Nicole Werner",
-   "wikidata": "https://www.wikidata.org/wiki/Q121863825",
-   "candidates": {
-    "instagram": {
-     "handle": "nicolewerner_warrandyte",
-     "url": "https://www.instagram.com/nicolewerner_warrandyte/"
-    }
-   },
-   "approved": false
-  },
-  "paul-edbrooke": {
-   "name": "Paul Edbrooke",
-   "wikidata": "https://www.wikidata.org/wiki/Q18685846",
-   "candidates": {
-    "x": {
-     "handle": "paul4frankston",
-     "url": "https://x.com/paul4frankston"
-    }
-   },
-   "approved": false
-  },
-  "paul-hamer": {
-   "name": "Paul Hamer",
-   "wikidata": "https://www.wikidata.org/wiki/Q59179398",
-   "candidates": {
-    "x": {
-     "handle": "paulhamermp",
-     "url": "https://x.com/paulhamermp"
-    }
-   },
-   "approved": false
-  },
-  "rachel-westaway": {
-   "name": "Rachel Westaway",
-   "wikidata": "https://www.wikidata.org/wiki/Q132177892",
-   "candidates": {
-    "instagram": {
-     "handle": "rachelwestawayprahran",
-     "url": "https://www.instagram.com/rachelwestawayprahran/"
-    }
-   },
-   "approved": false
-  },
-  "ryan-batchelor": {
-   "name": "Ryan Batchelor",
-   "wikidata": "https://www.wikidata.org/wiki/Q116637635",
-   "candidates": {
-    "x": {
-     "handle": "ryanbatchelor",
-     "url": "https://x.com/ryanbatchelor"
-    },
-    "facebook": {
-     "handle": "ryanbatchelormp",
-     "url": "https://www.facebook.com/ryanbatchelormp"
-    },
-    "instagram": {
-     "handle": "ryanbatchelormp",
-     "url": "https://www.instagram.com/ryanbatchelormp/"
-    }
-   },
-   "approved": false
-  },
-  "sarah-connolly": {
-   "name": "Sarah Connolly",
-   "wikidata": "https://www.wikidata.org/wiki/Q59177932",
-   "candidates": {
-    "x": {
-     "handle": "sarahfortarneit",
-     "url": "https://x.com/sarahfortarneit"
-    },
-    "instagram": {
-     "handle": "sarah_for_tarneit",
-     "url": "https://www.instagram.com/sarah_for_tarneit/"
-    }
-   },
-   "approved": false
-  },
-  "sheena-watt": {
-   "name": "Sheena Watt",
-   "wikidata": "https://www.wikidata.org/wiki/Q100327610",
-   "candidates": {
-    "x": {
-     "handle": "sheenajwatt",
-     "url": "https://x.com/sheenajwatt"
-    }
-   },
-   "approved": false
-  },
-  "sonya-kilkenny": {
-   "name": "Sonya Kilkenny",
-   "wikidata": "https://www.wikidata.org/wiki/Q18640479",
-   "candidates": {
-    "x": {
-     "handle": "SonyaKilkenny",
-     "url": "https://x.com/SonyaKilkenny"
-    }
-   },
-   "approved": false
-  },
-  "steve-dimopoulos": {
-   "name": "Steve Dimopoulos",
-   "wikidata": "https://www.wikidata.org/wiki/Q18685736",
-   "candidates": {
-    "x": {
-     "handle": "Steve_Dimo",
-     "url": "https://x.com/Steve_Dimo"
-    }
-   },
-   "approved": false
-  },
-  "fed-alicia-payne": {
-   "name": "Alicia Payne",
-   "wikidata": "https://www.wikidata.org/wiki/Q64223413",
-   "candidates": {
-    "x": {
-     "handle": "AliciaPayneMP",
-     "url": "https://x.com/AliciaPayneMP"
-    },
-    "facebook": {
-     "handle": "AliciaPayneforCanberra",
-     "url": "https://www.facebook.com/AliciaPayneforCanberra"
-    },
-    "instagram": {
-     "handle": "aliciapayne_cbr",
-     "url": "https://www.instagram.com/aliciapayne_cbr/"
-    }
-   },
-   "approved": false
-  },
-  "fed-allegra-spender": {
-   "name": "Allegra Spender",
-   "wikidata": "https://www.wikidata.org/wiki/Q109652019",
-   "candidates": {
-    "x": {
-     "handle": "spenderallegra",
-     "url": "https://x.com/spenderallegra"
-    },
-    "facebook": {
-     "handle": "allegraforwentworth",
-     "url": "https://www.facebook.com/allegraforwentworth"
-    },
-    "instagram": {
-     "handle": "allegra.spender",
-     "url": "https://www.instagram.com/allegra.spender/"
-    }
-   },
-   "approved": false
-  },
-  "fed-amanda-rishworth": {
-   "name": "Amanda Rishworth",
-   "wikidata": "https://www.wikidata.org/wiki/Q4739745",
-   "candidates": {
-    "x": {
-     "handle": "AmandaRishworth",
-     "url": "https://x.com/AmandaRishworth"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-bragg": {
-   "name": "Andrew Bragg",
-   "wikidata": "https://www.wikidata.org/wiki/Q64152252",
-   "candidates": {
-    "x": {
-     "handle": "ajamesbragg",
-     "url": "https://x.com/ajamesbragg"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-charlton": {
-   "name": "Andrew Charlton",
-   "wikidata": "https://www.wikidata.org/wiki/Q112567447",
-   "candidates": {
-    "x": {
-     "handle": "Charlton_AB",
-     "url": "https://x.com/Charlton_AB"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-gee": {
-   "name": "Andrew Gee",
-   "wikidata": "https://www.wikidata.org/wiki/Q4757071",
-   "candidates": {
-    "x": {
-     "handle": "AndrewGeeMP",
-     "url": "https://x.com/AndrewGeeMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-giles": {
-   "name": "Andrew Giles",
-   "wikidata": "https://www.wikidata.org/wiki/Q16214422",
-   "candidates": {
-    "x": {
-     "handle": "andrewjgiles",
-     "url": "https://x.com/andrewjgiles"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-hastie": {
-   "name": "Andrew Hastie",
-   "wikidata": "https://www.wikidata.org/wiki/Q21066082",
-   "candidates": {
-    "facebook": {
-     "handle": "hastieandrew",
-     "url": "https://www.facebook.com/hastieandrew"
-    },
-    "instagram": {
-     "handle": "andrewhastiemp",
-     "url": "https://www.instagram.com/andrewhastiemp/"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-leigh": {
-   "name": "Andrew Leigh",
-   "wikidata": "https://www.wikidata.org/wiki/Q4757734",
-   "candidates": {
-    "x": {
-     "handle": "ALeighMP",
-     "url": "https://x.com/ALeighMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-andrew-wilkie": {
-   "name": "Andrew Wilkie",
-   "wikidata": "https://www.wikidata.org/wiki/Q4758919",
-   "candidates": {
-    "x": {
-     "handle": "WilkieMP",
-     "url": "https://x.com/WilkieMP"
-    },
-    "instagram": {
-     "handle": "andrew.wilkie.mp",
-     "url": "https://www.instagram.com/andrew.wilkie.mp/"
-    }
-   },
-   "approved": false
-  },
-  "fed-angus-taylor": {
-   "name": "Angus Taylor",
-   "wikidata": "https://www.wikidata.org/wiki/Q16196728",
-   "candidates": {
-    "x": {
-     "handle": "AngusTaylorMP",
-     "url": "https://x.com/AngusTaylorMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-anika-wells": {
-   "name": "Anika Wells",
-   "wikidata": "https://www.wikidata.org/wiki/Q64205577",
-   "candidates": {
-    "x": {
-     "handle": "AnikaWells",
-     "url": "https://x.com/AnikaWells"
-    }
-   },
-   "approved": false
-  },
-  "fed-anne-aly": {
-   "name": "Anne Aly",
-   "wikidata": "https://www.wikidata.org/wiki/Q20631311",
-   "candidates": {
-    "facebook": {
-     "handle": "anneazzaaly",
-     "url": "https://www.facebook.com/anneazzaaly"
-    },
-    "instagram": {
-     "handle": "anne.aly",
-     "url": "https://www.instagram.com/anne.aly/"
-    }
-   },
-   "approved": false
-  },
-  "fed-anne-ruston": {
-   "name": "Anne Ruston",
-   "wikidata": "https://www.wikidata.org/wiki/Q4768766",
-   "candidates": {
-    "x": {
-     "handle": "Anne_Ruston",
-     "url": "https://x.com/Anne_Ruston"
-    }
-   },
-   "approved": false
-  },
-  "fed-anne-stanley": {
-   "name": "Anne Stanley",
-   "wikidata": "https://www.wikidata.org/wiki/Q25768264",
-   "candidates": {
-    "x": {
-     "handle": "AnneWerriwa",
-     "url": "https://x.com/AnneWerriwa"
-    }
-   },
-   "approved": false
-  },
-  "fed-anne-urquhart": {
-   "name": "Anne Urquhart",
-   "wikidata": "https://www.wikidata.org/wiki/Q4768857",
-   "candidates": {
-    "x": {
-     "handle": "AUSenator",
-     "url": "https://x.com/AUSenator"
-    }
-   },
-   "approved": false
-  },
-  "fed-anne-webster": {
-   "name": "Anne Webster",
-   "wikidata": "https://www.wikidata.org/wiki/Q64216519",
-   "candidates": {
-    "x": {
-     "handle": "AnneWebster2013",
-     "url": "https://x.com/AnneWebster2013"
-    }
-   },
-   "approved": false
-  },
-  "fed-anthony-albanese": {
-   "name": "Anthony Albanese",
-   "wikidata": "https://www.wikidata.org/wiki/Q335697",
-   "candidates": {
-    "x": {
-     "handle": "AlboMP",
-     "url": "https://x.com/AlboMP"
-    },
-    "facebook": {
-     "handle": "AlboMP",
-     "url": "https://www.facebook.com/AlboMP"
-    },
-    "instagram": {
-     "handle": "albomp",
-     "url": "https://www.instagram.com/albomp/"
-    }
-   },
-   "approved": false
-  },
-  "fed-anthony-chisholm": {
-   "name": "Anthony Chisholm",
-   "wikidata": "https://www.wikidata.org/wiki/Q18719336",
-   "candidates": {
-    "x": {
-     "handle": "AnthonyChisholm",
-     "url": "https://x.com/AnthonyChisholm"
-    }
-   },
-   "approved": false
-  },
-  "fed-barbara-pocock": {
-   "name": "Barbara Pocock",
-   "wikidata": "https://www.wikidata.org/wiki/Q63405944",
-   "candidates": {
-    "x": {
-     "handle": "BarbaraPocock",
-     "url": "https://x.com/BarbaraPocock"
-    },
-    "instagram": {
-     "handle": "barbarapocock",
-     "url": "https://www.instagram.com/barbarapocock/"
-    }
-   },
-   "approved": false
-  },
-  "fed-barnaby-joyce": {
-   "name": "Barnaby Joyce",
-   "wikidata": "https://www.wikidata.org/wiki/Q4861362",
-   "candidates": {
-    "x": {
-     "handle": "Barnaby_Joyce",
-     "url": "https://x.com/Barnaby_Joyce"
-    },
-    "facebook": {
-     "handle": "BarnabyJoyceMP",
-     "url": "https://www.facebook.com/BarnabyJoyceMP"
-    },
-    "instagram": {
-     "handle": "barnaby.joyce",
-     "url": "https://www.instagram.com/barnaby.joyce/"
-    }
-   },
-   "approved": false
-  },
-  "fed-basem-abdo": {
-   "name": "Basem Abdo",
-   "wikidata": "https://www.wikidata.org/wiki/Q134311976",
-   "candidates": {
-    "facebook": {
-     "handle": "BasemAbdoMP",
-     "url": "https://www.facebook.com/BasemAbdoMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-bridget-mckenzie": {
-   "name": "Bridget McKenzie",
-   "wikidata": "https://www.wikidata.org/wiki/Q4966734",
-   "candidates": {
-    "x": {
-     "handle": "senbmckenzie",
-     "url": "https://x.com/senbmckenzie"
-    }
-   },
-   "approved": false
-  },
-  "fed-carol-brown": {
-   "name": "Carol Brown",
-   "wikidata": "https://www.wikidata.org/wiki/Q5044273",
-   "candidates": {
-    "x": {
-     "handle": "SenCarolBrown",
-     "url": "https://x.com/SenCarolBrown"
-    }
-   },
-   "approved": false
-  },
-  "fed-catherine-king": {
-   "name": "Catherine King",
-   "wikidata": "https://www.wikidata.org/wiki/Q5052776",
-   "candidates": {
-    "x": {
-     "handle": "CatherineKingMP",
-     "url": "https://x.com/CatherineKingMP"
-    },
-    "instagram": {
-     "handle": "catherine_kingmp",
-     "url": "https://www.instagram.com/catherine_kingmp/"
-    }
-   },
-   "approved": false
-  },
-  "fed-clare-o-neil": {
-   "name": "Clare O'Neil",
-   "wikidata": "https://www.wikidata.org/wiki/Q5126228",
-   "candidates": {
-    "x": {
-     "handle": "ClareONeilMP",
-     "url": "https://x.com/ClareONeilMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-daniel-mulino": {
-   "name": "Daniel Mulino",
-   "wikidata": "https://www.wikidata.org/wiki/Q19518195",
-   "candidates": {
-    "x": {
-     "handle": "DanielMulinoMP",
-     "url": "https://x.com/DanielMulinoMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-darren-chester": {
-   "name": "Darren Chester",
-   "wikidata": "https://www.wikidata.org/wiki/Q5224839",
-   "candidates": {
-    "x": {
-     "handle": "DarrenChesterMP",
-     "url": "https://x.com/DarrenChesterMP"
-    },
-    "facebook": {
-     "handle": "darrenchestermp",
-     "url": "https://www.facebook.com/darrenchestermp"
-    }
-   },
-   "approved": false
-  },
-  "fed-david-littleproud": {
-   "name": "David Littleproud",
-   "wikidata": "https://www.wikidata.org/wiki/Q25756209",
-   "candidates": {
-    "x": {
-     "handle": "D_LittleproudMP",
-     "url": "https://x.com/D_LittleproudMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-david-moncrieff": {
-   "name": "David Moncrieff",
-   "wikidata": "https://www.wikidata.org/wiki/Q134370438",
-   "candidates": {
-    "facebook": {
-     "handle": "davidmoncrieffmp",
-     "url": "https://www.facebook.com/davidmoncrieffmp"
-    },
-    "instagram": {
-     "handle": "moncrieffhughes",
-     "url": "https://www.instagram.com/moncrieffhughes/"
-    }
-   },
-   "approved": false
-  },
-  "fed-david-pocock": {
-   "name": "David Pocock",
-   "wikidata": "https://www.wikidata.org/wiki/Q2777809",
-   "candidates": {
-    "x": {
-     "handle": "pocockdavid",
-     "url": "https://x.com/pocockdavid"
-    },
-    "instagram": {
-     "handle": "pocockdavid",
-     "url": "https://www.instagram.com/pocockdavid/"
-    }
-   },
-   "approved": false
-  },
-  "fed-david-shoebridge": {
-   "name": "David Shoebridge",
-   "wikidata": "https://www.wikidata.org/wiki/Q5239754",
-   "candidates": {
-    "x": {
-     "handle": "ShoebridgeMLC",
-     "url": "https://x.com/ShoebridgeMLC"
-    },
-    "facebook": {
-     "handle": "DavidShoebridgeMLC",
-     "url": "https://www.facebook.com/DavidShoebridgeMLC"
-    },
-    "instagram": {
-     "handle": "shoebridgemlc",
-     "url": "https://www.instagram.com/shoebridgemlc/"
-    }
-   },
-   "approved": false
-  },
-  "fed-david-smith": {
-   "name": "David Smith",
-   "wikidata": "https://www.wikidata.org/wiki/Q53960880",
-   "candidates": {
-    "x": {
-     "handle": "SenDaveSmith",
-     "url": "https://x.com/SenDaveSmith"
-    }
-   },
-   "approved": false
-  },
-  "fed-dean-smith": {
-   "name": "Dean Smith",
-   "wikidata": "https://www.wikidata.org/wiki/Q5246470",
-   "candidates": {
-    "x": {
-     "handle": "DeanSmithWA",
-     "url": "https://x.com/DeanSmithWA"
-    }
-   },
-   "approved": false
-  },
-  "fed-deborah-o-neill": {
-   "name": "Deborah O'Neill",
-   "wikidata": "https://www.wikidata.org/wiki/Q5248341",
-   "candidates": {
-    "x": {
-     "handle": "Deborah_ONeill",
-     "url": "https://x.com/Deborah_ONeill"
-    }
-   },
-   "approved": false
-  },
-  "fed-dorinda-cox": {
-   "name": "Dorinda Cox",
-   "wikidata": "https://www.wikidata.org/wiki/Q108441696",
-   "candidates": {
-    "x": {
-     "handle": "dorinda_cox",
-     "url": "https://x.com/dorinda_cox"
-    },
-    "facebook": {
-     "handle": "dorindaforsenate",
-     "url": "https://www.facebook.com/dorindaforsenate"
-    },
-    "instagram": {
-     "handle": "dorindaforsenate",
-     "url": "https://www.instagram.com/dorindaforsenate/"
-    }
-   },
-   "approved": false
-  },
-  "fed-emma-mcbride": {
-   "name": "Emma McBride",
-   "wikidata": "https://www.wikidata.org/wiki/Q25844494",
-   "candidates": {
-    "x": {
-     "handle": "Emma4Dobell",
-     "url": "https://x.com/Emma4Dobell"
-    }
-   },
-   "approved": false
-  },
-  "fed-fatima-payman": {
-   "name": "Fatima Payman",
-   "wikidata": "https://www.wikidata.org/wiki/Q112152550",
-   "candidates": {
-    "x": {
-     "handle": "senatorpayman",
-     "url": "https://x.com/senatorpayman"
-    },
-    "facebook": {
-     "handle": "100077402947532",
-     "url": "https://www.facebook.com/100077402947532"
-    },
-    "instagram": {
-     "handle": "senatorfatimapayman",
-     "url": "https://www.instagram.com/senatorfatimapayman/"
-    }
-   },
-   "approved": false
-  },
-  "fed-fiona-phillips": {
-   "name": "Fiona Phillips",
-   "wikidata": "https://www.wikidata.org/wiki/Q64038637",
-   "candidates": {
-    "x": {
-     "handle": "fiboydphillips",
-     "url": "https://x.com/fiboydphillips"
-    }
-   },
-   "approved": false
-  },
-  "fed-glenn-sterle": {
-   "name": "Glenn Sterle",
-   "wikidata": "https://www.wikidata.org/wiki/Q5569124",
-   "candidates": {
-    "x": {
-     "handle": "GlennSterle",
-     "url": "https://x.com/GlennSterle"
-    }
-   },
-   "approved": false
-  },
-  "fed-gordon-reid": {
-   "name": "Gordon Reid",
-   "wikidata": "https://www.wikidata.org/wiki/Q112252168",
-   "candidates": {
-    "facebook": {
-     "handle": "DoctorGordonReid",
-     "url": "https://www.facebook.com/DoctorGordonReid"
-    },
-    "instagram": {
-     "handle": "reid4robertson",
-     "url": "https://www.instagram.com/reid4robertson/"
-    }
-   },
-   "approved": false
-  },
-  "fed-helen-haines": {
-   "name": "Helen Haines",
-   "wikidata": "https://www.wikidata.org/wiki/Q41662205",
-   "candidates": {
-    "x": {
-     "handle": "helenhainesindi",
-     "url": "https://x.com/helenhainesindi"
-    },
-    "facebook": {
-     "handle": "helenhainesindi",
-     "url": "https://www.facebook.com/helenhainesindi"
-    },
-    "instagram": {
-     "handle": "helenhainesindi",
-     "url": "https://www.instagram.com/helenhainesindi/"
-    }
-   },
-   "approved": false
-  },
-  "fed-helen-polley": {
-   "name": "Helen Polley",
-   "wikidata": "https://www.wikidata.org/wiki/Q16189453",
-   "candidates": {
-    "x": {
-     "handle": "polley_helen",
-     "url": "https://x.com/polley_helen"
-    }
-   },
-   "approved": false
-  },
-  "fed-jacinta-nampijinpa-price": {
-   "name": "Jacinta Nampijinpa Price",
-   "wikidata": "https://www.wikidata.org/wiki/Q106869875",
-   "candidates": {
-    "x": {
-     "handle": "Jnampijinpa",
-     "url": "https://x.com/Jnampijinpa"
-    }
-   },
-   "approved": false
-  },
-  "fed-james-mcgrath": {
-   "name": "James McGrath",
-   "wikidata": "https://www.wikidata.org/wiki/Q16732314",
-   "candidates": {
-    "x": {
-     "handle": "JamesMcGrathLNP",
-     "url": "https://x.com/JamesMcGrathLNP"
-    }
-   },
-   "approved": false
-  },
-  "fed-james-paterson": {
-   "name": "James Paterson",
-   "wikidata": "https://www.wikidata.org/wiki/Q23016290",
-   "candidates": {
-    "x": {
-     "handle": "SenPaterson",
-     "url": "https://x.com/SenPaterson"
-    }
-   },
-   "approved": false
-  },
-  "fed-jason-clare": {
-   "name": "Jason Clare",
-   "wikidata": "https://www.wikidata.org/wiki/Q6162219",
-   "candidates": {
-    "x": {
-     "handle": "JasonClareMP",
-     "url": "https://x.com/JasonClareMP"
-    },
-    "facebook": {
-     "handle": "JasonClareMP",
-     "url": "https://www.facebook.com/JasonClareMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-jason-wood": {
-   "name": "Jason Wood",
-   "wikidata": "https://www.wikidata.org/wiki/Q6163809",
-   "candidates": {
-    "x": {
-     "handle": "JasonWood_MP",
-     "url": "https://x.com/JasonWood_MP"
-    }
-   },
-   "approved": false
-  },
-  "fed-jerome-laxale": {
-   "name": "Jerome Laxale",
-   "wikidata": "https://www.wikidata.org/wiki/Q112116312",
-   "candidates": {
-    "instagram": {
-     "handle": "jeromelaxale",
-     "url": "https://www.instagram.com/jeromelaxale/"
-    }
-   },
-   "approved": false
-  },
-  "fed-jess-walsh": {
-   "name": "Jess Walsh",
-   "wikidata": "https://www.wikidata.org/wiki/Q64711059",
-   "candidates": {
-    "x": {
-     "handle": "JessWalshVic",
-     "url": "https://x.com/JessWalshVic"
-    }
-   },
-   "approved": false
-  },
-  "fed-jo-briskey": {
-   "name": "Jo Briskey",
-   "wikidata": "https://www.wikidata.org/wiki/Q134312684",
-   "candidates": {
-    "instagram": {
-     "handle": "jobriskey",
-     "url": "https://www.instagram.com/jobriskey/"
-    }
-   },
-   "approved": false
-  },
-  "fed-joanne-ryan": {
-   "name": "Joanne Ryan",
-   "wikidata": "https://www.wikidata.org/wiki/Q16194303",
-   "candidates": {
-    "x": {
-     "handle": "JoanneRyanLalor",
-     "url": "https://x.com/JoanneRyanLalor"
-    }
-   },
-   "approved": false
-  },
-  "fed-jordon-steele-john": {
-   "name": "Jordon Steele-John",
-   "wikidata": "https://www.wikidata.org/wiki/Q33139188",
-   "candidates": {
-    "x": {
-     "handle": "Jordonsteele",
-     "url": "https://x.com/Jordonsteele"
-    },
-    "facebook": {
-     "handle": "JordonSteeleJohn",
-     "url": "https://www.facebook.com/JordonSteeleJohn"
-    },
-    "instagram": {
-     "handle": "jordonsteelejohn",
-     "url": "https://www.instagram.com/jordonsteelejohn/"
-    }
-   },
-   "approved": false
-  },
-  "fed-julian-hill": {
-   "name": "Julian Hill",
-   "wikidata": "https://www.wikidata.org/wiki/Q27435059",
-   "candidates": {
-    "x": {
-     "handle": "JulianHillMP",
-     "url": "https://x.com/JulianHillMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-julian-leeser": {
-   "name": "Julian Leeser",
-   "wikidata": "https://www.wikidata.org/wiki/Q24191457",
-   "candidates": {
-    "x": {
-     "handle": "JulianLeeser",
-     "url": "https://x.com/JulianLeeser"
-    }
-   },
-   "approved": false
-  },
-  "fed-kate-chaney": {
-   "name": "Kate Chaney",
-   "wikidata": "https://www.wikidata.org/wiki/Q112103422",
-   "candidates": {
-    "x": {
-     "handle": "chaneyforcurtin",
-     "url": "https://x.com/chaneyforcurtin"
-    }
-   },
-   "approved": false
-  },
-  "fed-kevin-hogan": {
-   "name": "Kevin Hogan",
-   "wikidata": "https://www.wikidata.org/wiki/Q16195119",
-   "candidates": {
-    "x": {
-     "handle": "KevinHoganMP",
-     "url": "https://x.com/KevinHoganMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-kristy-mcbain": {
-   "name": "Kristy McBain",
-   "wikidata": "https://www.wikidata.org/wiki/Q96970848",
-   "candidates": {
-    "x": {
-     "handle": "KristyMcBain",
-     "url": "https://x.com/KristyMcBain"
-    },
-    "facebook": {
-     "handle": "kristymcbainMP",
-     "url": "https://www.facebook.com/kristymcbainMP"
-    },
-    "instagram": {
-     "handle": "kristymcbain",
-     "url": "https://www.instagram.com/kristymcbain/"
-    }
-   },
-   "approved": false
-  },
-  "fed-larissa-waters": {
-   "name": "Larissa Waters",
-   "wikidata": "https://www.wikidata.org/wiki/Q6489515",
-   "candidates": {
-    "x": {
-     "handle": "larissawaters",
-     "url": "https://x.com/larissawaters"
-    },
-    "facebook": {
-     "handle": "larissawaters",
-     "url": "https://www.facebook.com/larissawaters"
-    },
-    "instagram": {
-     "handle": "larissawaters",
-     "url": "https://www.instagram.com/larissawaters/"
-    }
-   },
-   "approved": false
-  },
-  "fed-lidia-thorpe": {
-   "name": "Lidia Thorpe",
-   "wikidata": "https://www.wikidata.org/wiki/Q43285578",
-   "candidates": {
-    "x": {
-     "handle": "lidia__thorpe",
-     "url": "https://x.com/lidia__thorpe"
-    }
-   },
-   "approved": false
-  },
-  "fed-lisa-chesters": {
-   "name": "Lisa Chesters",
-   "wikidata": "https://www.wikidata.org/wiki/Q16727986",
-   "candidates": {
-    "x": {
-     "handle": "LMChesters",
-     "url": "https://x.com/LMChesters"
-    }
-   },
-   "approved": false
-  },
-  "fed-louise-miller-frost": {
-   "name": "Louise Miller-Frost",
-   "wikidata": "https://www.wikidata.org/wiki/Q112112804",
-   "candidates": {
-    "instagram": {
-     "handle": "louisemillerfrostboothby",
-     "url": "https://www.instagram.com/louisemillerfrostboothby/"
-    }
-   },
-   "approved": false
-  },
-  "fed-luke-gosling": {
-   "name": "Luke Gosling",
-   "wikidata": "https://www.wikidata.org/wiki/Q25288450",
-   "candidates": {
-    "x": {
-     "handle": "lukejgosling",
-     "url": "https://x.com/lukejgosling"
-    }
-   },
-   "approved": false
-  },
-  "fed-madeleine-king": {
-   "name": "Madeleine King",
-   "wikidata": "https://www.wikidata.org/wiki/Q25756137",
-   "candidates": {
-    "x": {
-     "handle": "MadeleineMHKing",
-     "url": "https://x.com/MadeleineMHKing"
-    }
-   },
-   "approved": false
-  },
-  "fed-malarndirri-mccarthy": {
-   "name": "Malarndirri McCarthy",
-   "wikidata": "https://www.wikidata.org/wiki/Q6741359",
-   "candidates": {
-    "x": {
-     "handle": "Malarndirri19",
-     "url": "https://x.com/Malarndirri19"
-    }
-   },
-   "approved": false
-  },
-  "fed-malcolm-roberts": {
-   "name": "Malcolm Roberts",
-   "wikidata": "https://www.wikidata.org/wiki/Q26848575",
-   "candidates": {
-    "x": {
-     "handle": "SenatorMRoberts",
-     "url": "https://x.com/SenatorMRoberts"
-    },
-    "facebook": {
-     "handle": "malcolmrobertsonenation",
-     "url": "https://www.facebook.com/malcolmrobertsonenation"
-    }
-   },
-   "approved": false
-  },
-  "fed-maria-kovacic": {
-   "name": "Maria Kovacic",
-   "wikidata": "https://www.wikidata.org/wiki/Q118750056",
-   "candidates": {
-    "x": {
-     "handle": "KovacicMaria",
-     "url": "https://x.com/KovacicMaria"
-    }
-   },
-   "approved": false
-  },
-  "fed-marielle-smith": {
-   "name": "Marielle Smith",
-   "wikidata": "https://www.wikidata.org/wiki/Q63531157",
-   "candidates": {
-    "x": {
-     "handle": "MsMarielleSmith",
-     "url": "https://x.com/MsMarielleSmith"
-    },
-    "facebook": {
-     "handle": "mariellesmith4sa",
-     "url": "https://www.facebook.com/mariellesmith4sa"
-    },
-    "instagram": {
-     "handle": "senatormariellesmith",
-     "url": "https://www.instagram.com/senatormariellesmith/"
-    }
-   },
-   "approved": false
-  },
-  "fed-mark-butler": {
-   "name": "Mark Butler",
-   "wikidata": "https://www.wikidata.org/wiki/Q6766947",
-   "candidates": {
-    "x": {
-     "handle": "Mark_Butler_MP",
-     "url": "https://x.com/Mark_Butler_MP"
-    }
-   },
-   "approved": false
-  },
-  "fed-mark-dreyfus": {
-   "name": "Mark Dreyfus",
-   "wikidata": "https://www.wikidata.org/wiki/Q6767411",
-   "candidates": {
-    "x": {
-     "handle": "markdreyfusQCMP",
-     "url": "https://x.com/markdreyfusQCMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-mehreen-faruqi": {
-   "name": "Mehreen Faruqi",
-   "wikidata": "https://www.wikidata.org/wiki/Q16728926",
-   "candidates": {
-    "x": {
-     "handle": "MehreenFaruqi",
-     "url": "https://x.com/MehreenFaruqi"
-    },
-    "facebook": {
-     "handle": "mehreenfaruqi",
-     "url": "https://www.facebook.com/mehreenfaruqi"
-    },
-    "instagram": {
-     "handle": "mehreenfaruqi",
-     "url": "https://www.instagram.com/mehreenfaruqi/"
-    }
-   },
-   "approved": false
-  },
-  "fed-melissa-mcintosh": {
-   "name": "Melissa McIntosh",
-   "wikidata": "https://www.wikidata.org/wiki/Q64038211",
-   "candidates": {
-    "x": {
-     "handle": "MGrahMcIntosh",
-     "url": "https://x.com/MGrahMcIntosh"
-    }
-   },
-   "approved": false
-  },
-  "fed-melissa-price": {
-   "name": "Melissa Price",
-   "wikidata": "https://www.wikidata.org/wiki/Q16195275",
-   "candidates": {
-    "x": {
-     "handle": "Melissa4Durack",
-     "url": "https://x.com/Melissa4Durack"
-    }
-   },
-   "approved": false
-  },
-  "fed-meryl-swanson": {
-   "name": "Meryl Swanson",
-   "wikidata": "https://www.wikidata.org/wiki/Q25350223",
-   "candidates": {
-    "x": {
-     "handle": "MerylSwanson",
-     "url": "https://x.com/MerylSwanson"
-    }
-   },
-   "approved": false
-  },
-  "fed-michael-mccormack": {
-   "name": "Michael McCormack",
-   "wikidata": "https://www.wikidata.org/wiki/Q6832641",
-   "candidates": {
-    "x": {
-     "handle": "M_McCormackMP",
-     "url": "https://x.com/M_McCormackMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-michaelia-cash": {
-   "name": "Michaelia Cash",
-   "wikidata": "https://www.wikidata.org/wiki/Q572783",
-   "candidates": {
-    "x": {
-     "handle": "SenatorCash",
-     "url": "https://x.com/SenatorCash"
-    }
-   },
-   "approved": false
-  },
-  "fed-michelle-ananda-rajah": {
-   "name": "Michelle Ananda-Rajah",
-   "wikidata": "https://www.wikidata.org/wiki/Q90398588",
-   "candidates": {
-    "x": {
-     "handle": "rajah_mich",
-     "url": "https://x.com/rajah_mich"
-    },
-    "instagram": {
-     "handle": "michelleforhiggins",
-     "url": "https://www.instagram.com/michelleforhiggins/"
-    }
-   },
-   "approved": false
-  },
-  "fed-michelle-landry": {
-   "name": "Michelle Landry",
-   "wikidata": "https://www.wikidata.org/wiki/Q16194644",
-   "candidates": {
-    "instagram": {
-     "handle": "themichellelandry",
-     "url": "https://www.instagram.com/themichellelandry/"
-    }
-   },
-   "approved": false
-  },
-  "fed-michelle-rowland": {
-   "name": "Michelle Rowland",
-   "wikidata": "https://www.wikidata.org/wiki/Q6837228",
-   "candidates": {
-    "x": {
-     "handle": "MRowlandMP",
-     "url": "https://x.com/MRowlandMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-murray-watt": {
-   "name": "Murray Watt",
-   "wikidata": "https://www.wikidata.org/wiki/Q6939517",
-   "candidates": {
-    "x": {
-     "handle": "MurrayWatt",
-     "url": "https://x.com/MurrayWatt"
-    }
-   },
-   "approved": false
-  },
-  "fed-nicolette-boele": {
-   "name": "Nicolette Boele",
-   "wikidata": "https://www.wikidata.org/wiki/Q133500279",
-   "candidates": {
-    "x": {
-     "handle": "nicolette_boele",
-     "url": "https://x.com/nicolette_boele"
-    },
-    "facebook": {
-     "handle": "NicBoele",
-     "url": "https://www.facebook.com/NicBoele"
-    },
-    "instagram": {
-     "handle": "nicolette_boele",
-     "url": "https://www.instagram.com/nicolette_boele/"
-    }
-   },
-   "approved": false
-  },
-  "fed-pauline-hanson": {
-   "name": "Pauline Hanson",
-   "wikidata": "https://www.wikidata.org/wiki/Q466220",
-   "candidates": {
-    "x": {
-     "handle": "PaulineHansonOz",
-     "url": "https://x.com/PaulineHansonOz"
-    },
-    "facebook": {
-     "handle": "PaulineHansonAu",
-     "url": "https://www.facebook.com/PaulineHansonAu"
-    },
-    "instagram": {
-     "handle": "senatorpaulinehanson",
-     "url": "https://www.instagram.com/senatorpaulinehanson/"
-    }
-   },
-   "approved": false
-  },
-  "fed-peter-khalil": {
-   "name": "Peter Khalil",
-   "wikidata": "https://www.wikidata.org/wiki/Q25756187",
-   "candidates": {
-    "x": {
-     "handle": "PeterKhalilMP",
-     "url": "https://x.com/PeterKhalilMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-phillip-thompson": {
-   "name": "Phillip Thompson",
-   "wikidata": "https://www.wikidata.org/wiki/Q64009045",
-   "candidates": {
-    "x": {
-     "handle": "P_Thompson88",
-     "url": "https://x.com/P_Thompson88"
-    }
-   },
-   "approved": false
-  },
-  "fed-ralph-babet": {
-   "name": "Ralph Babet",
-   "wikidata": "https://www.wikidata.org/wiki/Q112642694",
-   "candidates": {
-    "instagram": {
-     "handle": "senatorbabet",
-     "url": "https://www.instagram.com/senatorbabet/"
-    }
-   },
-   "approved": false
-  },
-  "fed-rebecca-white": {
-   "name": "Rebecca White",
-   "wikidata": "https://www.wikidata.org/wiki/Q7301966",
-   "candidates": {
-    "x": {
-     "handle": "bec_white",
-     "url": "https://x.com/bec_white"
-    },
-    "facebook": {
-     "handle": "Rebecca.White.MP",
-     "url": "https://www.facebook.com/Rebecca.White.MP"
-    },
-    "instagram": {
-     "handle": "rebecca_white_lyons",
-     "url": "https://www.instagram.com/rebecca_white_lyons/"
-    }
-   },
-   "approved": false
-  },
-  "fed-rebekha-sharkie": {
-   "name": "Rebekha Sharkie",
-   "wikidata": "https://www.wikidata.org/wiki/Q25324881",
-   "candidates": {
-    "x": {
-     "handle": "MakeMayoMatter",
-     "url": "https://x.com/MakeMayoMatter"
-    }
-   },
-   "approved": false
-  },
-  "fed-richard-colbeck": {
-   "name": "Richard Colbeck",
-   "wikidata": "https://www.wikidata.org/wiki/Q7324825",
-   "candidates": {
-    "x": {
-     "handle": "richardmcolbeck",
-     "url": "https://x.com/richardmcolbeck"
-    }
-   },
-   "approved": false
-  },
-  "fed-richard-marles": {
-   "name": "Richard Marles",
-   "wikidata": "https://www.wikidata.org/wiki/Q7327642",
-   "candidates": {
-    "x": {
-     "handle": "RichardMarlesMP",
-     "url": "https://x.com/RichardMarlesMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-sally-sitou": {
-   "name": "Sally Sitou",
-   "wikidata": "https://www.wikidata.org/wiki/Q112108474",
-   "candidates": {
-    "x": {
-     "handle": "SallySitou",
-     "url": "https://x.com/SallySitou"
-    }
-   },
-   "approved": false
-  },
-  "fed-sarah-hanson-young": {
-   "name": "Sarah Hanson-Young",
-   "wikidata": "https://www.wikidata.org/wiki/Q2224379",
-   "candidates": {
-    "x": {
-     "handle": "sarahinthesen8",
-     "url": "https://x.com/sarahinthesen8"
-    },
-    "facebook": {
-     "handle": "Senator.Sarah.Hanson.Young",
-     "url": "https://www.facebook.com/Senator.Sarah.Hanson.Young"
-    },
-    "instagram": {
-     "handle": "sarah_hansonyoung",
-     "url": "https://www.instagram.com/sarah_hansonyoung/"
-    }
-   },
-   "approved": false
-  },
-  "fed-sarah-henderson": {
-   "name": "Sarah Henderson",
-   "wikidata": "https://www.wikidata.org/wiki/Q7422387",
-   "candidates": {
-    "x": {
-     "handle": "SHendersonMP",
-     "url": "https://x.com/SHendersonMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-scott-buchholz": {
-   "name": "Scott Buchholz",
-   "wikidata": "https://www.wikidata.org/wiki/Q7436060",
-   "candidates": {
-    "x": {
-     "handle": "ScottBuchholzMP",
-     "url": "https://x.com/ScottBuchholzMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-sharon-claydon": {
-   "name": "Sharon Claydon",
-   "wikidata": "https://www.wikidata.org/wiki/Q16195468",
-   "candidates": {
-    "x": {
-     "handle": "SharonClaydon",
-     "url": "https://x.com/SharonClaydon"
-    }
-   },
-   "approved": false
-  },
-  "fed-shayne-neumann": {
-   "name": "Shayne Neumann",
-   "wikidata": "https://www.wikidata.org/wiki/Q7491712",
-   "candidates": {
-    "x": {
-     "handle": "ShayneNeumannMP",
-     "url": "https://x.com/ShayneNeumannMP"
-    }
-   },
-   "approved": false
-  },
-  "fed-susan-templeman": {
-   "name": "Susan Templeman",
-   "wikidata": "https://www.wikidata.org/wiki/Q25753992",
-   "candidates": {
-    "x": {
-     "handle": "stemplemanmp",
-     "url": "https://x.com/stemplemanmp"
-    }
-   },
-   "approved": false
-  },
-  "fed-tanya-plibersek": {
-   "name": "Tanya Plibersek",
-   "wikidata": "https://www.wikidata.org/wiki/Q7684036",
-   "candidates": {
-    "x": {
-     "handle": "tanya_plibersek",
-     "url": "https://x.com/tanya_plibersek"
-    }
-   },
-   "approved": false
-  },
-  "fed-tom-venning": {
-   "name": "Tom Venning",
-   "wikidata": "https://www.wikidata.org/wiki/Q134310411",
-   "candidates": {
-    "facebook": {
-     "handle": "TomVenningMP",
-     "url": "https://www.facebook.com/TomVenningMP"
-    },
-    "instagram": {
-     "handle": "tomvenninggrey",
-     "url": "https://www.instagram.com/tomvenninggrey/"
-    }
-   },
-   "approved": false
-  },
-  "fed-tyron-whitten": {
-   "name": "Tyron Whitten",
-   "wikidata": "https://www.wikidata.org/wiki/Q134612355",
-   "candidates": {
-    "instagram": {
-     "handle": "senator_whitten",
-     "url": "https://www.instagram.com/senator_whitten/"
-    }
-   },
-   "approved": false
-  },
-  "fed-vanessa-bleyer": {
-   "name": "Vanessa Bleyer",
-   "wikidata": "https://www.wikidata.org/wiki/Q140467157",
-   "candidates": {
-    "instagram": {
-     "handle": "vanessa4greens",
-     "url": "https://www.instagram.com/vanessa4greens/"
-    }
-   },
-   "approved": false
-  },
-  "fed-varun-ghosh": {
-   "name": "Varun Ghosh",
-   "wikidata": "https://www.wikidata.org/wiki/Q124172491",
-   "candidates": {
-    "instagram": {
-     "handle": "senatorvarunghosh",
-     "url": "https://www.instagram.com/senatorvarunghosh/"
-    }
-   },
-   "approved": false
-  },
-  "fed-zali-steggall": {
-   "name": "Zali Steggall",
-   "wikidata": "https://www.wikidata.org/wiki/Q145103",
-   "candidates": {
-    "x": {
-     "handle": "zalisteggall",
-     "url": "https://x.com/zalisteggall"
-    }
-   },
-   "approved": false
-  },
-  "nsw-abigail-boyd": {
-   "name": "Abigail Boyd",
-   "wikidata": "https://www.wikidata.org/wiki/Q62961056",
-   "candidates": {
-    "instagram": {
-     "handle": "abigailboydmlc",
-     "url": "https://www.instagram.com/abigailboydmlc/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-amanda-cohn": {
-   "name": "Amanda Cohn",
-   "wikidata": "https://www.wikidata.org/wiki/Q117689146",
-   "candidates": {
-    "instagram": {
-     "handle": "amandacohn.greens",
-     "url": "https://www.instagram.com/amandacohn.greens/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-cate-faehrmann": {
-   "name": "Cate Faehrmann",
-   "wikidata": "https://www.wikidata.org/wiki/Q5051778",
-   "candidates": {
-    "x": {
-     "handle": "greencate",
-     "url": "https://x.com/greencate"
-    },
-    "facebook": {
-     "handle": "greencate",
-     "url": "https://www.facebook.com/greencate"
-    },
-    "instagram": {
-     "handle": "greencate",
-     "url": "https://www.instagram.com/greencate/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-eleni-petinos": {
-   "name": "Eleni Petinos",
-   "wikidata": "https://www.wikidata.org/wiki/Q19786996",
-   "candidates": {
-    "facebook": {
-     "handle": "elenipetinos4miranda",
-     "url": "https://www.facebook.com/elenipetinos4miranda"
-    }
-   },
-   "approved": false
-  },
-  "nsw-emma-hurst": {
-   "name": "Emma Hurst",
-   "wikidata": "https://www.wikidata.org/wiki/Q63153112",
-   "candidates": {
-    "x": {
-     "handle": "MlcHurst",
-     "url": "https://x.com/MlcHurst"
-    }
-   },
-   "approved": false
-  },
-  "nsw-greg-piper": {
-   "name": "Greg Piper",
-   "wikidata": "https://www.wikidata.org/wiki/Q5606139",
-   "candidates": {
-    "x": {
-     "handle": "GregPiperMP",
-     "url": "https://x.com/GregPiperMP"
-    }
-   },
-   "approved": false
-  },
-  "nsw-jacqui-munro": {
-   "name": "Jacqui Munro",
-   "wikidata": "https://www.wikidata.org/wiki/Q115058503",
-   "candidates": {
-    "x": {
-     "handle": "jacquifunro",
-     "url": "https://x.com/jacquifunro"
-    },
-    "instagram": {
-     "handle": "jacquimunroforsydney",
-     "url": "https://www.instagram.com/jacquimunroforsydney/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-james-griffin": {
-   "name": "James Griffin",
-   "wikidata": "https://www.wikidata.org/wiki/Q29386045",
-   "candidates": {
-    "x": {
-     "handle": "James_HGriffin",
-     "url": "https://x.com/James_HGriffin"
-    }
-   },
-   "approved": false
-  },
-  "nsw-jason-li": {
-   "name": "Jason Li",
-   "wikidata": "https://www.wikidata.org/wiki/Q110439070",
-   "candidates": {
-    "x": {
-     "handle": "Jason4strath",
-     "url": "https://x.com/Jason4strath"
-    }
-   },
-   "approved": false
-  },
-  "nsw-jeremy-buckingham": {
-   "name": "Jeremy Buckingham",
-   "wikidata": "https://www.wikidata.org/wiki/Q13412180",
-   "candidates": {
-    "x": {
-     "handle": "greensjeremy",
-     "url": "https://x.com/greensjeremy"
-    }
-   },
-   "approved": false
-  },
-  "nsw-jihad-dib": {
-   "name": "Jihad Dib",
-   "wikidata": "https://www.wikidata.org/wiki/Q19872872",
-   "candidates": {
-    "x": {
-     "handle": "jihaddibmp",
-     "url": "https://x.com/jihaddibmp"
-    }
-   },
-   "approved": false
-  },
-  "nsw-jodie-harrison": {
-   "name": "Jodie Harrison",
-   "wikidata": "https://www.wikidata.org/wiki/Q18379290",
-   "candidates": {
-    "x": {
-     "handle": "MayorJodieH",
-     "url": "https://x.com/MayorJodieH"
-    },
-    "facebook": {
-     "handle": "JodieHarrisonMP",
-     "url": "https://www.facebook.com/JodieHarrisonMP"
-    }
-   },
-   "approved": false
-  },
-  "nsw-john-graham": {
-   "name": "John Graham",
-   "wikidata": "https://www.wikidata.org/wiki/Q27450715",
-   "candidates": {
-    "x": {
-     "handle": "JohnGrahamALP",
-     "url": "https://x.com/JohnGrahamALP"
-    }
-   },
-   "approved": false
-  },
-  "nsw-katelin-mcinerney": {
-   "name": "Katelin McInerney",
-   "wikidata": "https://www.wikidata.org/wiki/Q136249311",
-   "candidates": {
-    "facebook": {
-     "handle": "KatelinMcInerneyKiama",
-     "url": "https://www.facebook.com/KatelinMcInerneyKiama"
-    },
-    "instagram": {
-     "handle": "katelin4kiama",
-     "url": "https://www.instagram.com/katelin4kiama/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-kobi-shetty": {
-   "name": "Kobi Shetty",
-   "wikidata": "https://www.wikidata.org/wiki/Q117316523",
-   "candidates": {
-    "x": {
-     "handle": "KobiShettyGreen",
-     "url": "https://x.com/KobiShettyGreen"
-    }
-   },
-   "approved": false
-  },
-  "nsw-kylie-wilkinson": {
-   "name": "Kylie Wilkinson",
-   "wikidata": "https://www.wikidata.org/wiki/Q117294450",
-   "candidates": {
-    "facebook": {
-     "handle": "KylieEastHills",
-     "url": "https://www.facebook.com/KylieEastHills"
-    }
-   },
-   "approved": false
-  },
-  "nsw-liesl-tesch": {
-   "name": "Liesl Tesch",
-   "wikidata": "https://www.wikidata.org/wiki/Q6544335",
-   "candidates": {
-    "x": {
-     "handle": "LieslTesch",
-     "url": "https://x.com/LieslTesch"
-    },
-    "instagram": {
-     "handle": "liesltesch",
-     "url": "https://www.instagram.com/liesltesch/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-mark-latham": {
-   "name": "Mark Latham",
-   "wikidata": "https://www.wikidata.org/wiki/Q982227",
-   "candidates": {
-    "x": {
-     "handle": "RealMarkLatham",
-     "url": "https://x.com/RealMarkLatham"
-    }
-   },
-   "approved": false
-  },
-  "nsw-mark-speakman": {
-   "name": "Mark Speakman",
-   "wikidata": "https://www.wikidata.org/wiki/Q6769797",
-   "candidates": {
-    "x": {
-     "handle": "MarkSpeakman",
-     "url": "https://x.com/MarkSpeakman"
-    }
-   },
-   "approved": false
-  },
-  "nsw-monica-tudehope": {
-   "name": "Monica Tudehope",
-   "wikidata": "https://www.wikidata.org/wiki/Q130378517",
-   "candidates": {
-    "instagram": {
-     "handle": "monicatudehopemp",
-     "url": "https://www.instagram.com/monicatudehopemp/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-natasha-maclaren-jones": {
-   "name": "Natasha Maclaren-Jones",
-   "wikidata": "https://www.wikidata.org/wiki/Q6968474",
-   "candidates": {
-    "x": {
-     "handle": "nmaclarenjones",
-     "url": "https://x.com/nmaclarenjones"
-    }
-   },
-   "approved": false
-  },
-  "nsw-paul-scully": {
-   "name": "Paul Scully",
-   "wikidata": "https://www.wikidata.org/wiki/Q27897941",
-   "candidates": {
-    "x": {
-     "handle": "paulscullymp",
-     "url": "https://x.com/paulscullymp"
-    }
-   },
-   "approved": false
-  },
-  "nsw-paul-toole": {
-   "name": "Paul Toole",
-   "wikidata": "https://www.wikidata.org/wiki/Q7154043",
-   "candidates": {
-    "x": {
-     "handle": "PaulTooleMP",
-     "url": "https://x.com/PaulTooleMP"
-    }
-   },
-   "approved": false
-  },
-  "nsw-sophie-cotsis": {
-   "name": "Sophie Cotsis",
-   "wikidata": "https://www.wikidata.org/wiki/Q7562979",
-   "candidates": {
-    "x": {
-     "handle": "SophieCotsis",
-     "url": "https://x.com/SophieCotsis"
-    }
-   },
-   "approved": false
-  },
-  "nsw-steph-cooke": {
-   "name": "Steph Cooke",
-   "wikidata": "https://www.wikidata.org/wiki/Q41994666",
-   "candidates": {
-    "x": {
-     "handle": "StephCookeNats",
-     "url": "https://x.com/StephCookeNats"
-    },
-    "facebook": {
-     "handle": "stephcookenats",
-     "url": "https://www.facebook.com/stephcookenats"
-    }
-   },
-   "approved": false
-  },
-  "nsw-steve-whan": {
-   "name": "Steve Whan",
-   "wikidata": "https://www.wikidata.org/wiki/Q7614277",
-   "candidates": {
-    "x": {
-     "handle": "SteveWhan",
-     "url": "https://x.com/SteveWhan"
-    }
-   },
-   "approved": false
-  },
-  "nsw-sue-higginson": {
-   "name": "Sue Higginson",
-   "wikidata": "https://www.wikidata.org/wiki/Q111972517",
-   "candidates": {
-    "x": {
-     "handle": "SueHigginson_",
-     "url": "https://x.com/SueHigginson_"
-    },
-    "instagram": {
-     "handle": "suehgreens",
-     "url": "https://www.instagram.com/suehgreens/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-tania-mihailuk": {
-   "name": "Tania Mihailuk",
-   "wikidata": "https://www.wikidata.org/wiki/Q7683250",
-   "candidates": {
-    "x": {
-     "handle": "TaniaMihailukMP",
-     "url": "https://x.com/TaniaMihailukMP"
-    },
-    "instagram": {
-     "handle": "taniamihailukmp",
-     "url": "https://www.instagram.com/taniamihailukmp/"
-    }
-   },
-   "approved": false
-  },
-  "nsw-tara-moriarty": {
-   "name": "Tara Moriarty",
-   "wikidata": "https://www.wikidata.org/wiki/Q62960643",
-   "candidates": {
-    "x": {
-     "handle": "TaraMoriarty",
-     "url": "https://x.com/TaraMoriarty"
-    }
-   },
-   "approved": false
-  },
-  "nsw-tim-crakanthorp": {
-   "name": "Tim Crakanthorp",
-   "wikidata": "https://www.wikidata.org/wiki/Q18394398",
-   "candidates": {
-    "x": {
-     "handle": "crakanthorp",
-     "url": "https://x.com/crakanthorp"
-    }
-   },
-   "approved": false
-  },
-  "nsw-wes-fang": {
-   "name": "Wes Fang",
-   "wikidata": "https://www.wikidata.org/wiki/Q39743779",
-   "candidates": {
-    "x": {
-     "handle": "WesFangNats",
-     "url": "https://x.com/WesFangNats"
-    }
-   },
-   "approved": false
-  },
-  "qld-amanda-camm": {
-   "name": "Amanda Camm",
-   "wikidata": "https://www.wikidata.org/wiki/Q101068208",
-   "candidates": {
-    "x": {
-     "handle": "AmandaCammMP",
-     "url": "https://x.com/AmandaCammMP"
-    }
-   },
-   "approved": false
-  },
-  "qld-amanda-stoker": {
-   "name": "Amanda Stoker",
-   "wikidata": "https://www.wikidata.org/wiki/Q50808634",
-   "candidates": {
-    "x": {
-     "handle": "stoker_aj",
-     "url": "https://x.com/stoker_aj"
-    }
-   },
-   "approved": false
-  },
-  "qld-david-crisafulli": {
-   "name": "David Crisafulli",
-   "wikidata": "https://www.wikidata.org/wiki/Q5232664",
-   "candidates": {
-    "x": {
-     "handle": "DavidCrisafulli",
-     "url": "https://x.com/DavidCrisafulli"
-    },
-    "facebook": {
-     "handle": "DavidCrisafulliMP",
-     "url": "https://www.facebook.com/DavidCrisafulliMP"
-    },
-    "instagram": {
-     "handle": "david_crisafulli",
-     "url": "https://www.instagram.com/david_crisafulli/"
-    }
-   },
-   "approved": false
-  },
-  "qld-fiona-simpson": {
-   "name": "Fiona Simpson",
-   "wikidata": "https://www.wikidata.org/wiki/Q5451108",
-   "candidates": {
-    "x": {
-     "handle": "FionaSimpsonMP",
-     "url": "https://x.com/FionaSimpsonMP"
-    }
-   },
-   "approved": false
-  },
-  "qld-james-martin": {
-   "name": "James Martin",
-   "wikidata": "https://www.wikidata.org/wiki/Q107639233",
-   "candidates": {
-    "facebook": {
-     "handle": "JamesMartin4Stretton",
-     "url": "https://www.facebook.com/JamesMartin4Stretton"
-    }
-   },
-   "approved": false
-  },
-  "qld-jarrod-bleijie": {
-   "name": "Jarrod Bleijie",
-   "wikidata": "https://www.wikidata.org/wiki/Q6161053",
-   "candidates": {
-    "x": {
-     "handle": "JarrodBleijieMP",
-     "url": "https://x.com/JarrodBleijieMP"
-    }
-   },
-   "approved": false
-  },
-  "qld-leeanne-enoch": {
-   "name": "Leeanne Enoch",
-   "wikidata": "https://www.wikidata.org/wiki/Q18977960",
-   "candidates": {
-    "x": {
-     "handle": "LeeanneEnoch",
-     "url": "https://x.com/LeeanneEnoch"
-    }
-   },
-   "approved": false
-  },
-  "qld-meaghan-scanlon": {
-   "name": "Meaghan Scanlon",
-   "wikidata": "https://www.wikidata.org/wiki/Q44219403",
-   "candidates": {
-    "x": {
-     "handle": "meaghan_scanlon",
-     "url": "https://x.com/meaghan_scanlon"
-    }
-   },
-   "approved": false
-  },
-  "qld-michael-berkman": {
-   "name": "Michael Berkman",
-   "wikidata": "https://www.wikidata.org/wiki/Q44775990",
-   "candidates": {
-    "instagram": {
-     "handle": "michaelberkmanmp",
-     "url": "https://www.instagram.com/michaelberkmanmp/"
-    }
-   },
-   "approved": false
-  },
-  "qld-rob-molhoek": {
-   "name": "Rob Molhoek",
-   "wikidata": "https://www.wikidata.org/wiki/Q7340386",
-   "candidates": {
-    "x": {
-     "handle": "Molhoek",
-     "url": "https://x.com/Molhoek"
-    }
-   },
-   "approved": false
-  },
-  "wa-adam-hort": {
-   "name": "Adam Hort",
-   "wikidata": "https://www.wikidata.org/wiki/Q92923036",
-   "candidates": {
-    "instagram": {
-     "handle": "adam_hort_",
-     "url": "https://www.instagram.com/adam_hort_/"
-    }
-   },
-   "approved": false
-  },
-  "wa-ayor-makur-chuot": {
-   "name": "Ayor Makur Chuot",
-   "wikidata": "https://www.wikidata.org/wiki/Q106318802",
-   "candidates": {
-    "x": {
-     "handle": "ayormakurchuot",
-     "url": "https://x.com/ayormakurchuot"
-    }
-   },
-   "approved": false
-  },
-  "wa-basil-zempilas": {
-   "name": "Basil Zempilas",
-   "wikidata": "https://www.wikidata.org/wiki/Q4867286",
-   "candidates": {
-    "x": {
-     "handle": "BasilZempilas",
-     "url": "https://x.com/BasilZempilas"
-    }
-   },
-   "approved": false
-  },
-  "wa-brad-pettitt": {
-   "name": "Brad Pettitt",
-   "wikidata": "https://www.wikidata.org/wiki/Q28961882",
-   "candidates": {
-    "x": {
-     "handle": "bradpettitt",
-     "url": "https://x.com/bradpettitt"
-    }
-   },
-   "approved": false
-  },
-  "wa-brian-walker": {
-   "name": "Brian Walker",
-   "wikidata": "https://www.wikidata.org/wiki/Q106622497",
-   "candidates": {
-    "x": {
-     "handle": "BrianWalkerMLC",
-     "url": "https://x.com/BrianWalkerMLC"
-    },
-    "facebook": {
-     "handle": "BrianWalkerMLC",
-     "url": "https://www.facebook.com/BrianWalkerMLC"
-    }
-   },
-   "approved": false
-  },
-  "wa-colleen-egan": {
-   "name": "Colleen Egan",
-   "wikidata": "https://www.wikidata.org/wiki/Q5146249",
-   "candidates": {
-    "instagram": {
-     "handle": "colleenegan4thornlie",
-     "url": "https://www.instagram.com/colleenegan4thornlie/"
-    }
-   },
-   "approved": false
-  },
-  "wa-daniel-pastorelli": {
-   "name": "Daniel Pastorelli",
-   "wikidata": "https://www.wikidata.org/wiki/Q133042544",
-   "candidates": {
-    "instagram": {
-     "handle": "danielpastorelli",
-     "url": "https://www.instagram.com/danielpastorelli/"
-    }
-   },
-   "approved": false
-  },
-  "wa-divina-d-anna": {
-   "name": "Divina D'Anna",
-   "wikidata": "https://www.wikidata.org/wiki/Q105949457",
-   "candidates": {
-    "x": {
-     "handle": "divinadanna76",
-     "url": "https://x.com/divinadanna76"
-    }
-   },
-   "approved": false
-  },
-  "wa-hannah-beazley": {
-   "name": "Hannah Beazley",
-   "wikidata": "https://www.wikidata.org/wiki/Q105949236",
-   "candidates": {
-    "facebook": {
-     "handle": "HannahForVicPark",
-     "url": "https://www.facebook.com/HannahForVicPark"
-    },
-    "instagram": {
-     "handle": "hannahforvicpark",
-     "url": "https://www.instagram.com/hannahforvicpark/"
-    }
-   },
-   "approved": false
-  },
-  "wa-john-carey": {
-   "name": "John Carey",
-   "wikidata": "https://www.wikidata.org/wiki/Q30122047",
-   "candidates": {
-    "x": {
-     "handle": "JohnCareyPerth",
-     "url": "https://x.com/JohnCareyPerth"
-    },
-    "facebook": {
-     "handle": "johncareyperth",
-     "url": "https://www.facebook.com/johncareyperth"
-    }
-   },
-   "approved": false
-  },
-  "wa-klara-andric": {
-   "name": "Klara Andric",
-   "wikidata": "https://www.wikidata.org/wiki/Q106459651",
-   "candidates": {
-    "x": {
-     "handle": "KlaraAndric",
-     "url": "https://x.com/KlaraAndric"
-    }
-   },
-   "approved": false
-  },
-  "wa-klasey-hirst": {
-   "name": "Klasey Hirst",
-   "wikidata": "https://www.wikidata.org/wiki/Q134190513",
-   "candidates": {
-    "facebook": {
-     "handle": "HonKlaseyHirstMLC",
-     "url": "https://www.facebook.com/HonKlaseyHirstMLC"
-    },
-    "instagram": {
-     "handle": "klaseyhirstmlc",
-     "url": "https://www.instagram.com/klaseyhirstmlc/"
-    }
-   },
-   "approved": false
-  },
-  "wa-luke-herdegen": {
-   "name": "Luke Herdegen",
-   "wikidata": "https://www.wikidata.org/wiki/Q141220383",
-   "candidates": {
-    "instagram": {
-     "handle": "lukeherdegen.on",
-     "url": "https://www.instagram.com/lukeherdegen.on/"
-    }
-   },
-   "approved": false
-  },
-  "wa-meredith-hammat": {
-   "name": "Meredith Hammat",
-   "wikidata": "https://www.wikidata.org/wiki/Q105948323",
-   "candidates": {
-    "x": {
-     "handle": "meredithhammat",
-     "url": "https://x.com/meredithhammat"
-    }
-   },
-   "approved": false
-  },
-  "wa-parwinder-kaur": {
-   "name": "Parwinder Kaur",
-   "wikidata": "https://www.wikidata.org/wiki/Q58244516",
-   "candidates": {
-    "x": {
-     "handle": "Dr_Parwinder",
-     "url": "https://x.com/Dr_Parwinder"
-    }
-   },
-   "approved": false
-  },
-  "wa-roger-cook": {
-   "name": "Roger Cook",
-   "wikidata": "https://www.wikidata.org/wiki/Q7358015",
-   "candidates": {
-    "x": {
-     "handle": "RogerCookMLA",
-     "url": "https://x.com/RogerCookMLA"
-    },
-    "facebook": {
-     "handle": "RogerCookMLA",
-     "url": "https://www.facebook.com/RogerCookMLA"
-    }
-   },
-   "approved": false
-  },
-  "wa-sook-yee-lai": {
-   "name": "Sook Yee Lai",
-   "wikidata": "https://www.wikidata.org/wiki/Q133217384",
-   "candidates": {
-    "instagram": {
-     "handle": "sookyeelaimla",
-     "url": "https://www.instagram.com/sookyeelaimla/"
-    }
-   },
-   "approved": false
-  },
-  "wa-sophie-mcneill": {
-   "name": "Sophie McNeill",
-   "wikidata": "https://www.wikidata.org/wiki/Q80051758",
-   "candidates": {
-    "instagram": {
-     "handle": "sophie_mcneill1",
-     "url": "https://www.instagram.com/sophie_mcneill1/"
-    }
-   },
-   "approved": false
-  },
-  "sa-aria-bolkus": {
-   "name": "Aria Bolkus",
-   "wikidata": "https://www.wikidata.org/wiki/Q138751248",
-   "candidates": {
-    "instagram": {
-     "handle": "ariabolkuscolton",
-     "url": "https://www.instagram.com/ariabolkuscolton/"
-    }
-   },
-   "approved": false
-  },
-  "sa-blair-boyer": {
-   "name": "Blair Boyer",
-   "wikidata": "https://www.wikidata.org/wiki/Q50728309",
-   "candidates": {
-    "facebook": {
-     "handle": "BlairBoyerMP",
-     "url": "https://www.facebook.com/BlairBoyerMP"
-    },
-    "instagram": {
-     "handle": "blairboyer",
-     "url": "https://www.instagram.com/blairboyer/"
-    }
-   },
-   "approved": false
-  },
-  "sa-cory-bernardi": {
-   "name": "Cory Bernardi",
-   "wikidata": "https://www.wikidata.org/wiki/Q4354299",
-   "candidates": {
-    "x": {
-     "handle": "corybernardi",
-     "url": "https://x.com/corybernardi"
-    }
-   },
-   "approved": false
-  },
-  "sa-cressida-o-hanlon": {
-   "name": "Cressida O'Hanlon",
-   "wikidata": "https://www.wikidata.org/wiki/Q63509439",
-   "candidates": {
-    "facebook": {
-     "handle": "CressidaOHanlon",
-     "url": "https://www.facebook.com/CressidaOHanlon"
-    },
-    "instagram": {
-     "handle": "cressidaohanlon",
-     "url": "https://www.instagram.com/cressidaohanlon/"
-    }
-   },
-   "approved": false
-  },
-  "sa-david-wilkins": {
-   "name": "David Wilkins",
-   "wikidata": "https://www.wikidata.org/wiki/Q58483094",
-   "candidates": {
-    "facebook": {
-     "handle": "davidforsemaphore",
-     "url": "https://www.facebook.com/davidforsemaphore"
-    }
-   },
-   "approved": false
-  },
-  "sa-dennis-hood": {
-   "name": "Dennis Hood",
-   "wikidata": "https://www.wikidata.org/wiki/Q5258529",
-   "candidates": {
-    "x": {
-     "handle": "dennishood",
-     "url": "https://x.com/dennishood"
-    }
-   },
-   "approved": false
-  },
-  "sa-emily-bourke": {
-   "name": "Emily Bourke",
-   "wikidata": "https://www.wikidata.org/wiki/Q50726965",
-   "candidates": {
-    "instagram": {
-     "handle": "emilybourkemlc",
-     "url": "https://www.instagram.com/emilybourkemlc/"
-    }
-   },
-   "approved": false
-  },
-  "sa-geoff-brock": {
-   "name": "Geoff Brock",
-   "wikidata": "https://www.wikidata.org/wiki/Q5534059",
-   "candidates": {
-    "x": {
-     "handle": "GeoffBrock2",
-     "url": "https://x.com/GeoffBrock2"
-    },
-    "facebook": {
-     "handle": "Geoff-Brock-MP-446908352009044",
-     "url": "https://www.facebook.com/Geoff-Brock-MP-446908352009044"
-    }
-   },
-   "approved": false
-  },
-  "sa-jayne-stinson": {
-   "name": "Jayne Stinson",
-   "wikidata": "https://www.wikidata.org/wiki/Q50728716",
-   "candidates": {
-    "x": {
-     "handle": "jaynestinson",
-     "url": "https://x.com/jaynestinson"
-    }
-   },
-   "approved": false
-  },
-  "sa-joe-szakacs": {
-   "name": "Joe Szakacs",
-   "wikidata": "https://www.wikidata.org/wiki/Q60609980",
-   "candidates": {
-    "x": {
-     "handle": "joe_szakacs",
-     "url": "https://x.com/joe_szakacs"
-    }
-   },
-   "approved": false
-  },
-  "sa-justin-hanson": {
-   "name": "Justin Hanson",
-   "wikidata": "https://www.wikidata.org/wiki/Q28839980",
-   "candidates": {
-    "instagram": {
-     "handle": "justinhanson.sa",
-     "url": "https://www.instagram.com/justinhanson.sa/"
-    }
-   },
-   "approved": false
-  },
-  "sa-laura-henderson": {
-   "name": "Laura Henderson",
-   "wikidata": "https://www.wikidata.org/wiki/Q54669952",
-   "candidates": {
-    "facebook": {
-     "handle": "LauraCurranKingston",
-     "url": "https://www.facebook.com/LauraCurranKingston"
-    }
-   },
-   "approved": false
-  },
-  "sa-nat-cook": {
-   "name": "Nat Cook",
-   "wikidata": "https://www.wikidata.org/wiki/Q18685498",
-   "candidates": {
-    "x": {
-     "handle": "NatCookMP",
-     "url": "https://x.com/NatCookMP"
-    },
-    "facebook": {
-     "handle": "NatCookMP",
-     "url": "https://www.facebook.com/NatCookMP"
-    }
-   },
-   "approved": false
-  },
-  "sa-nick-champion": {
-   "name": "Nick Champion",
-   "wikidata": "https://www.wikidata.org/wiki/Q7026894",
-   "candidates": {
-    "x": {
-     "handle": "NickChampionMP",
-     "url": "https://x.com/NickChampionMP"
-    }
-   },
-   "approved": false
-  },
-  "sa-nicola-centofanti": {
-   "name": "Nicola Centofanti",
-   "wikidata": "https://www.wikidata.org/wiki/Q90334712",
-   "candidates": {
-    "x": {
-     "handle": "N_Centofanti",
-     "url": "https://x.com/N_Centofanti"
-    }
-   },
-   "approved": false
-  },
-  "sa-peter-malinauskas": {
-   "name": "Peter Malinauskas",
-   "wikidata": "https://www.wikidata.org/wiki/Q7175622",
-   "candidates": {
-    "x": {
-     "handle": "PMalinauskasMP",
-     "url": "https://x.com/PMalinauskasMP"
-    },
-    "facebook": {
-     "handle": "PMalinauskasMP",
-     "url": "https://www.facebook.com/PMalinauskasMP"
-    },
-    "instagram": {
-     "handle": "pmalinauskasmp",
-     "url": "https://www.instagram.com/pmalinauskasmp/"
-    }
-   },
-   "approved": false
-  },
-  "sa-reggie-martin": {
-   "name": "Reggie Martin",
-   "wikidata": "https://www.wikidata.org/wiki/Q52225394",
-   "candidates": {
-    "x": {
-     "handle": "MartinReggie",
-     "url": "https://x.com/MartinReggie"
-    }
-   },
-   "approved": false
-  },
-  "sa-robert-simms": {
-   "name": "Robert Simms",
-   "wikidata": "https://www.wikidata.org/wiki/Q21066567",
-   "candidates": {
-    "x": {
-     "handle": "SimmsRobert",
-     "url": "https://x.com/SimmsRobert"
-    }
-   },
-   "approved": false
-  },
-  "sa-russell-wortley": {
-   "name": "Russell Wortley",
-   "wikidata": "https://www.wikidata.org/wiki/Q7381884",
-   "candidates": {
-    "facebook": {
-     "handle": "RussellWortleyALP",
-     "url": "https://www.facebook.com/RussellWortleyALP"
-    }
-   },
-   "approved": false
-  },
-  "sa-tim-whetstone": {
-   "name": "Tim Whetstone",
-   "wikidata": "https://www.wikidata.org/wiki/Q7804478",
-   "candidates": {
-    "x": {
-     "handle": "TimWhetstoneMP",
-     "url": "https://x.com/TimWhetstoneMP"
-    }
-   },
-   "approved": false
-  },
-  "sa-tom-koutsantonis": {
-   "name": "Tom Koutsantonis",
-   "wikidata": "https://www.wikidata.org/wiki/Q7816502",
-   "candidates": {
-    "x": {
-     "handle": "TKoutsantonisMP",
-     "url": "https://x.com/TKoutsantonisMP"
-    },
-    "facebook": {
-     "handle": "TKoutsantonisMP",
-     "url": "https://www.facebook.com/TKoutsantonisMP"
-    },
-    "instagram": {
-     "handle": "tomkoutsmp",
-     "url": "https://www.instagram.com/tomkoutsmp/"
-    }
-   },
-   "approved": false
-  },
-  "sa-zoe-bettison": {
-   "name": "Zoe Bettison",
-   "wikidata": "https://www.wikidata.org/wiki/Q8073256",
-   "candidates": {
-    "x": {
-     "handle": "ZoeBettisonMP",
-     "url": "https://x.com/ZoeBettisonMP"
-    },
-    "facebook": {
-     "handle": "SAShadowMinisterTradeTourismInvestment",
-     "url": "https://www.facebook.com/SAShadowMinisterTradeTourismInvestment"
-    }
-   },
-   "approved": false
-  },
-  "tas-anita-dow": {
-   "name": "Anita Dow",
-   "wikidata": "https://www.wikidata.org/wiki/Q50325645",
-   "candidates": {
-    "facebook": {
-     "handle": "anitadowbraddon",
-     "url": "https://www.facebook.com/anitadowbraddon"
-    }
-   },
-   "approved": false
-  },
-  "tas-brian-mitchell": {
-   "name": "Brian Mitchell",
-   "wikidata": "https://www.wikidata.org/wiki/Q26695681",
-   "candidates": {
-    "x": {
-     "handle": "BrianMitchellMP",
-     "url": "https://x.com/BrianMitchellMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-bridget-archer": {
-   "name": "Bridget Archer",
-   "wikidata": "https://www.wikidata.org/wiki/Q64225996",
-   "candidates": {
-    "x": {
-     "handle": "bridgetarcher",
-     "url": "https://x.com/bridgetarcher"
-    }
-   },
-   "approved": false
-  },
-  "tas-cassy-o-connor": {
-   "name": "Cassy O'Connor",
-   "wikidata": "https://www.wikidata.org/wiki/Q5049524",
-   "candidates": {
-    "x": {
-     "handle": "CassyOConnorMP",
-     "url": "https://x.com/CassyOConnorMP"
-    },
-    "facebook": {
-     "handle": "CassyOConnorMP",
-     "url": "https://www.facebook.com/CassyOConnorMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-cecily-rosol": {
-   "name": "Cecily Rosol",
-   "wikidata": "https://www.wikidata.org/wiki/Q125144752",
-   "candidates": {
-    "facebook": {
-     "handle": "CecilyRosolforBass",
-     "url": "https://www.facebook.com/CecilyRosolforBass"
-    },
-    "instagram": {
-     "handle": "cecilyrosol4greens",
-     "url": "https://www.instagram.com/cecilyrosol4greens/"
-    }
-   },
-   "approved": false
-  },
-  "tas-craig-farrell": {
-   "name": "Craig Farrell",
-   "wikidata": "https://www.wikidata.org/wiki/Q5180952",
-   "candidates": {
-    "x": {
-     "handle": "craig_farrell",
-     "url": "https://x.com/craig_farrell"
-    }
-   },
-   "approved": false
-  },
-  "tas-david-o-byrne": {
-   "name": "David O’Byrne",
-   "wikidata": "https://www.wikidata.org/wiki/Q15441913",
-   "candidates": {
-    "x": {
-     "handle": "DavidOByrneMP",
-     "url": "https://x.com/DavidOByrneMP"
-    },
-    "facebook": {
-     "handle": "DavidOByrneLabor",
-     "url": "https://www.facebook.com/DavidOByrneLabor"
-    }
-   },
-   "approved": false
-  },
-  "tas-dean-winter": {
-   "name": "Dean Winter",
-   "wikidata": "https://www.wikidata.org/wiki/Q106815704",
-   "candidates": {
-    "instagram": {
-     "handle": "deanwintermp",
-     "url": "https://www.instagram.com/deanwintermp/"
-    }
-   },
-   "approved": false
-  },
-  "tas-ella-haddad": {
-   "name": "Ella Haddad",
-   "wikidata": "https://www.wikidata.org/wiki/Q50545496",
-   "candidates": {
-    "x": {
-     "handle": "EllaHaddadMP",
-     "url": "https://x.com/EllaHaddadMP"
-    },
-    "facebook": {
-     "handle": "EllaHaddadMP",
-     "url": "https://www.facebook.com/EllaHaddadMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-eric-abetz": {
-   "name": "Eric Abetz",
-   "wikidata": "https://www.wikidata.org/wiki/Q964840",
-   "candidates": {
-    "x": {
-     "handle": "SenatorAbetz",
-     "url": "https://x.com/SenatorAbetz"
-    }
-   },
-   "approved": false
-  },
-  "tas-felix-ellis": {
-   "name": "Felix Ellis",
-   "wikidata": "https://www.wikidata.org/wiki/Q98433663",
-   "candidates": {
-    "x": {
-     "handle": "felix_ellis",
-     "url": "https://x.com/felix_ellis"
-    }
-   },
-   "approved": false
-  },
-  "tas-george-razay": {
-   "name": "George Razay",
-   "wikidata": "https://www.wikidata.org/wiki/Q135575894",
-   "candidates": {
-    "instagram": {
-     "handle": "razaygeorge",
-     "url": "https://www.instagram.com/razaygeorge/"
-    }
-   },
-   "approved": false
-  },
-  "tas-guy-barnett": {
-   "name": "Guy Barnett",
-   "wikidata": "https://www.wikidata.org/wiki/Q5622071",
-   "candidates": {
-    "x": {
-     "handle": "GuyBarnett",
-     "url": "https://x.com/GuyBarnett"
-    },
-    "facebook": {
-     "handle": "GuyBarnettMP",
-     "url": "https://www.facebook.com/GuyBarnettMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-jacquie-petrusma": {
-   "name": "Jacquie Petrusma",
-   "wikidata": "https://www.wikidata.org/wiki/Q6121076",
-   "candidates": {
-    "facebook": {
-     "handle": "jacquie.petrusma",
-     "url": "https://www.facebook.com/jacquie.petrusma"
-    }
-   },
-   "approved": false
-  },
-  "tas-jen-butler": {
-   "name": "Jen Butler",
-   "wikidata": "https://www.wikidata.org/wiki/Q50552970",
-   "candidates": {
-    "x": {
-     "handle": "JenButlerLyons",
-     "url": "https://x.com/JenButlerLyons"
-    },
-    "facebook": {
-     "handle": "jenbutlerlyons",
-     "url": "https://www.facebook.com/jenbutlerlyons"
-    }
-   },
-   "approved": false
-  },
-  "tas-jeremy-rockliff": {
-   "name": "Jeremy Rockliff",
-   "wikidata": "https://www.wikidata.org/wiki/Q6181827",
-   "candidates": {
-    "x": {
-     "handle": "jeremyrockliff",
-     "url": "https://x.com/jeremyrockliff"
-    },
-    "facebook": {
-     "handle": "jeremyrockliff",
-     "url": "https://www.facebook.com/jeremyrockliff"
-    }
-   },
-   "approved": false
-  },
-  "tas-jo-palmer": {
-   "name": "Jo Palmer",
-   "wikidata": "https://www.wikidata.org/wiki/Q6204378",
-   "candidates": {
-    "instagram": {
-     "handle": "jopalmer_",
-     "url": "https://www.instagram.com/jopalmer_/"
-    }
-   },
-   "approved": false
-  },
-  "tas-kristie-johnston": {
-   "name": "Kristie Johnston",
-   "wikidata": "https://www.wikidata.org/wiki/Q106809625",
-   "candidates": {
-    "x": {
-     "handle": "KrisJJohnston",
-     "url": "https://x.com/KrisJJohnston"
-    },
-    "instagram": {
-     "handle": "johnstonkristie",
-     "url": "https://www.instagram.com/johnstonkristie/"
-    }
-   },
-   "approved": false
-  },
-  "tas-madeleine-ogilvie": {
-   "name": "Madeleine Ogilvie",
-   "wikidata": "https://www.wikidata.org/wiki/Q16197978",
-   "candidates": {
-    "x": {
-     "handle": "mads_ogilvie",
-     "url": "https://x.com/mads_ogilvie"
-    },
-    "facebook": {
-     "handle": "madeleineogilvie.com.au",
-     "url": "https://www.facebook.com/madeleineogilvie.com.au"
-    }
-   },
-   "approved": false
-  },
-  "tas-mark-shelton": {
-   "name": "Mark Shelton",
-   "wikidata": "https://www.wikidata.org/wiki/Q6769690",
-   "candidates": {
-    "facebook": {
-     "handle": "MarksheltonMP",
-     "url": "https://www.facebook.com/MarksheltonMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-meg-brown": {
-   "name": "Meg Brown",
-   "wikidata": "https://www.wikidata.org/wiki/Q125341975",
-   "candidates": {
-    "instagram": {
-     "handle": "megbrownforfranklin",
-     "url": "https://www.instagram.com/megbrownforfranklin/"
-    }
-   },
-   "approved": false
-  },
-  "tas-michael-ferguson": {
-   "name": "Michael Ferguson",
-   "wikidata": "https://www.wikidata.org/wiki/Q6830267",
-   "candidates": {
-    "x": {
-     "handle": "fergusonmichael",
-     "url": "https://x.com/fergusonmichael"
-    }
-   },
-   "approved": false
-  },
-  "tas-roger-jaensch": {
-   "name": "Roger Jaensch",
-   "wikidata": "https://www.wikidata.org/wiki/Q16197831",
-   "candidates": {
-    "facebook": {
-     "handle": "jaenschMP",
-     "url": "https://www.facebook.com/jaenschMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-rosalie-woodruff": {
-   "name": "Rosalie Woodruff",
-   "wikidata": "https://www.wikidata.org/wiki/Q21062247",
-   "candidates": {
-    "x": {
-     "handle": "rosaliewoodruff",
-     "url": "https://x.com/rosaliewoodruff"
-    },
-    "facebook": {
-     "handle": "RosalieWoodruffMLA",
-     "url": "https://www.facebook.com/RosalieWoodruffMLA"
-    }
-   },
-   "approved": false
-  },
-  "tas-shane-broad": {
-   "name": "Shane Broad",
-   "wikidata": "https://www.wikidata.org/wiki/Q29139905",
-   "candidates": {
-    "x": {
-     "handle": "Shane_Broad",
-     "url": "https://x.com/Shane_Broad"
-    },
-    "facebook": {
-     "handle": "ShaneBroadMP",
-     "url": "https://www.facebook.com/ShaneBroadMP"
-    }
-   },
-   "approved": false
-  },
-  "tas-tabatha-badger": {
-   "name": "Tabatha Badger",
-   "wikidata": "https://www.wikidata.org/wiki/Q125144767",
-   "candidates": {
-    "facebook": {
-     "handle": "TabathaBadgerGreens",
-     "url": "https://www.facebook.com/TabathaBadgerGreens"
-    },
-    "instagram": {
-     "handle": "tabatha_politas",
-     "url": "https://www.instagram.com/tabatha_politas/"
-    }
-   },
-   "approved": false
-  },
-  "act-andrew-barr": {
-   "name": "Andrew Barr",
-   "wikidata": "https://www.wikidata.org/wiki/Q4756289",
-   "candidates": {
-    "x": {
-     "handle": "ABarrMLA",
-     "url": "https://x.com/ABarrMLA"
-    }
-   },
-   "approved": false
-  },
-  "act-elizabeth-lee": {
-   "name": "Elizabeth Lee",
-   "wikidata": "https://www.wikidata.org/wiki/Q27617468",
-   "candidates": {
-    "x": {
-     "handle": "ElizabethLeeCBR",
-     "url": "https://x.com/ElizabethLeeCBR"
-    }
-   },
-   "approved": false
-  },
-  "act-suzanne-orr": {
-   "name": "Suzanne Orr",
-   "wikidata": "https://www.wikidata.org/wiki/Q27617251",
-   "candidates": {
-    "instagram": {
-     "handle": "suzanneorrmla",
-     "url": "https://www.instagram.com/suzanneorrmla/"
-    }
-   },
-   "approved": false
-  },
-  "act-tara-cheyne": {
-   "name": "Tara Cheyne",
-   "wikidata": "https://www.wikidata.org/wiki/Q23001033",
-   "candidates": {
-    "instagram": {
-     "handle": "in_the_taratory",
-     "url": "https://www.instagram.com/in_the_taratory/"
-    }
-   },
-   "approved": false
-  },
-  "act-yvette-berry": {
-   "name": "Yvette Berry",
-   "wikidata": "https://www.wikidata.org/wiki/Q8062355",
-   "candidates": {
-    "x": {
-     "handle": "YvetteSBerry",
-     "url": "https://x.com/YvetteSBerry"
-    },
-    "facebook": {
-     "handle": "YvetteSBerry",
-     "url": "https://www.facebook.com/YvetteSBerry"
-    }
-   },
-   "approved": false
-  },
-  "nt-bill-yan": {
-   "name": "Bill Yan",
-   "wikidata": "https://www.wikidata.org/wiki/Q98973290",
-   "candidates": {
-    "instagram": {
-     "handle": "billyanmla",
-     "url": "https://www.instagram.com/billyanmla/"
-    }
-   },
-   "approved": false
-  },
-  "nt-khoda-patel": {
-   "name": "Khoda Patel",
-   "wikidata": "https://www.wikidata.org/wiki/Q129740039",
-   "candidates": {
-    "facebook": {
-     "handle": "khodapatelmla",
-     "url": "https://www.facebook.com/khodapatelmla"
-    },
-    "instagram": {
-     "handle": "khodapatel.mla",
-     "url": "https://www.instagram.com/khodapatel.mla/"
-    }
-   },
-   "approved": false
-  },
-  "nt-laurie-zio": {
-   "name": "Laurie Zio",
-   "wikidata": "https://www.wikidata.org/wiki/Q130209025",
-   "candidates": {
-    "instagram": {
-     "handle": "laurieziomla",
-     "url": "https://www.instagram.com/laurieziomla/"
-    }
-   },
-   "approved": false
-  },
-  "nt-lia-finocchiaro": {
-   "name": "Lia Finocchiaro",
-   "wikidata": "https://www.wikidata.org/wiki/Q6539377",
-   "candidates": {
-    "x": {
-     "handle": "LiaFinocchiaro",
-     "url": "https://x.com/LiaFinocchiaro"
-    }
-   },
-   "approved": false
   }
- }
 }
