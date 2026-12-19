@@ -15,9 +15,30 @@ git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git fetch origin main
 
+# Rebuild from main only for the known stale bot/news layout: news files
+# nested under data/news/incoming/, and that branch cannot merge main.
+# Any other merge failure is aborted so an open data PR keeps its updates.
+# Never force-push. The remote bot branch is replaced only after that rebuild.
+rebuilt_from_main=0
 if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+  git fetch origin "$branch"
   git checkout -B "$branch" "origin/$branch"
-  git merge origin/main --no-edit
+  stale_nested_news=0
+  if [ "$branch" = "bot/news" ] && [ -d data/news/incoming ]; then
+    stale_nested_news=1
+  fi
+  if ! git merge origin/main --no-edit; then
+    git merge --abort >/dev/null 2>&1 || true
+    git reset --hard HEAD >/dev/null 2>&1 || true
+    if [ "$stale_nested_news" = "1" ]; then
+      echo "Stale bot/news has data/news/incoming/ and could not merge origin/main; rebuilding from main."
+      git checkout -B "$branch" origin/main
+      rebuilt_from_main=1
+    else
+      echo "ERROR: bot branch $branch could not merge origin/main; leaving the remote branch and any open pull request unchanged." >&2
+      exit 1
+    fi
+  fi
 else
   git checkout -B "$branch" origin/main
 fi
@@ -172,7 +193,15 @@ elif git diff --staged --quiet; then
 fi
 
 git commit -m "$title"
-git push origin "HEAD:$branch"
+if [ "$rebuilt_from_main" = "1" ]; then
+  echo "Replacing stale bot branch $branch after rebuild from main (delete, then push; main is not force-pushed)."
+  if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+    git push origin --delete "$branch"
+  fi
+  git push origin "HEAD:$branch"
+else
+  git push origin "HEAD:$branch"
+fi
 
 existing=$(gh pr list --base main --head "$branch" --state open --json number --jq '.[0].number')
 if [ -n "$existing" ] && [ "$existing" != "null" ]; then
