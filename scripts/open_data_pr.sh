@@ -15,9 +15,21 @@ git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git fetch origin main
 
+# Data bot branches are rebuilt from the fetch artifact plus current main.
+# If the leftover bot branch cannot merge main (for example bot/news still
+# has files nested under data/news/incoming/), start again from main.
+# Never force-push; a diverged bot branch is deleted and recreated below.
+rebuilt_from_main=0
 if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+  git fetch origin "$branch"
   git checkout -B "$branch" "origin/$branch"
-  git merge origin/main --no-edit
+  if ! git merge origin/main --no-edit; then
+    echo "Bot branch $branch could not merge origin/main; rebuilding from main."
+    git merge --abort >/dev/null 2>&1 || true
+    git reset --hard HEAD >/dev/null 2>&1 || true
+    git checkout -B "$branch" origin/main
+    rebuilt_from_main=1
+  fi
 else
   git checkout -B "$branch" origin/main
 fi
@@ -172,7 +184,19 @@ elif git diff --staged --quiet; then
 fi
 
 git commit -m "$title"
-git push origin "HEAD:$branch"
+replace_bot_branch() {
+  echo "Replacing bot branch $branch (delete, then push; main is not force-pushed)."
+  if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+    git push origin --delete "$branch"
+  fi
+  git push origin "HEAD:$branch"
+}
+
+if [ "$rebuilt_from_main" = "1" ]; then
+  replace_bot_branch
+elif ! git push origin "HEAD:$branch"; then
+  replace_bot_branch
+fi
 
 existing=$(gh pr list --base main --head "$branch" --state open --json number --jq '.[0].number')
 if [ -n "$existing" ] && [ "$existing" != "null" ]; then
