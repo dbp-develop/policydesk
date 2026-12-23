@@ -249,7 +249,9 @@ def main() -> int:
         text = json.dumps(doc, indent=1, ensure_ascii=False) + "\n"
         if not path.exists() or path.read_text(encoding="utf-8") != text:
             path.write_text(text, encoding="utf-8")
-        index[m["id"]] = len(items)
+        # Count from the file on disk so the index cannot drift from stored items.
+        written = json.loads(path.read_text(encoding="utf-8"))
+        index[m["id"]] = len(written.get("items") or [])
 
     idx = {
         "source": SOURCE,

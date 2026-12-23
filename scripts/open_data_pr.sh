@@ -181,11 +181,32 @@ PY
   fi
 done
 
+# The fetch job builds from main. A later run can rebuild index.json with a
+# zero count while leave_unchanged keeps a member file that still has items
+# from an earlier bot commit. Rebuild counts from the files now on this branch,
+# then refuse to open or update the PR if the news validator fails.
+if [ "$1" = "data/news" ]; then
+  python3 scripts/sync_news_index.py
+  python3 scripts/validate_news.py
+fi
+
 git add -- "$@"
 if [ "$1" = "data/news" ]; then
+  # Ignore generated_at-only index bumps, but do commit a counts correction.
   if git diff --staged --quiet -- data/news ':!data/news/index.json'; then
-    echo "No news item changes"
-    exit 0
+    if python3 - << 'PY'
+import json
+import subprocess
+import sys
+
+head = json.loads(subprocess.check_output(["git", "show", "HEAD:data/news/index.json"]))
+now = json.loads(open("data/news/index.json", encoding="utf-8").read())
+sys.exit(0 if head.get("counts") == now.get("counts") else 1)
+PY
+    then
+      echo "No news item changes"
+      exit 0
+    fi
   fi
 elif git diff --staged --quiet; then
   echo "No changes"
