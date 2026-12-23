@@ -1,5 +1,15 @@
 {
  "member_id": "fed-david-farley",
  "member_name": "David Farley",
- "items": []
+ "items": [
+  {
+   "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/earthquake-or-even-revolution-2026-provided-upheaval-and-discontent-in-australian-politics-296507",
+   "published": "2026-12-10",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }

@@ -1,5 +1,15 @@
 {
  "member_id": "nsw-roy-butler",
  "member_name": "Roy Butler",
- "items": []
+ "items": [
+  {
+   "title": "Australia has lost more than 120 local news outlets since COVID. Here’s why that matters",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/australia-has-lost-more-than-120-local-news-outlets-since-covid-heres-why-that-matters-296471",
+   "published": "2026-12-16",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }

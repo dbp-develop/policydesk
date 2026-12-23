@@ -1,5 +1,15 @@
 {
  "member_id": "fed-malarndirri-mccarthy",
  "member_name": "Malarndirri McCarthy",
- "items": []
+ "items": [
+  {
+   "title": "Grattan on Friday: The Albanese government needs a ‘reset’ in Indigenous policy after years of failure",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/grattan-on-friday-the-albanese-government-needs-a-reset-in-indigenous-policy-after-years-of-failure-298505",
+   "published": "2026-12-10",
+   "verified": false,
+   "match_reason": "electorate",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }

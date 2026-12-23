@@ -1,5 +1,15 @@
 {
  "member_id": "fed-anthony-albanese",
  "member_name": "Anthony Albanese",
- "items": []
+ "items": [
+  {
+   "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/royal-commission-on-antisemitism-finds-bondi-attack-not-preventable-with-better-intelligence-298499",
+   "published": "2026-12-18",
+   "verified": true,
+   "match_reason": "headline",
+   "licence": "CC BY-ND 4.0"
+  }
+ ]
 }
