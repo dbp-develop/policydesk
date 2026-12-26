@@ -1495,6 +1495,55 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0;
 }
 .historic-svg { max-height: 60vh; }
+.historic-pickers { align-items: flex-end; }
+.historic-toolbar select,
+.historic-pickers select {
+  max-width: 100%;
+  min-width: 0;
+}
+@media (max-width: 767px) {
+  .historic-pickers {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .historic-pickers select,
+  .historic-toolbar select {
+    width: 100%;
+  }
+}
+.historic-winner-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.historic-winner-btn {
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+}
+.historic-gaps { margin-top: 28px; }
+.historic-gaps ul { padding-left: 1.2rem; }
+.historic-swatch[data-pattern="pat-a"] {
+  background-image: repeating-linear-gradient(0deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+}
+.historic-swatch[data-pattern="pat-b"] {
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+}
+.historic-swatch[data-pattern="pat-c"] {
+  background-image: repeating-linear-gradient(-45deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+}
+.historic-swatch[data-pattern="pat-d"] {
+  background-image: repeating-linear-gradient(90deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+}
+.historic-swatch[data-pattern="pat-e"] {
+  background-image: repeating-linear-gradient(0deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+}
+.historic-swatch[data-pattern="pat-f"] {
+  background-image: radial-gradient(var(--map-pattern-ink) 1.4px, transparent 1.5px);
+  background-size: 8px 8px;
+}
 @media (min-width: 768px) {
   .historic-svg { max-height: 70vh; }
 }
