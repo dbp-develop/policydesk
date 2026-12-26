@@ -1485,6 +1485,10 @@ a:hover { text-decoration-thickness: 2px; }
 .page-historic .historic-seat.is-selected:hover { filter: none; }
 .historic-detail .historic-meta,
 .historic-detail .historic-note { color: var(--muted); font-size: 0.9375rem; }
+.historic-detail:focus {
+  outline: 3px solid var(--focus-ring, #F4A300);
+  outline-offset: 2px;
+}
 .historic-list-wrap { margin-top: 20px; }
 .historic-seat-list {
   display: flex;

@@ -293,6 +293,7 @@
       });
       btn.appendChild(el("strong", null, seat.district));
       btn.appendChild(document.createTextNode(" — " + lines.join("; ")));
+      if (selected === seat.district) btn.setAttribute("aria-current", "true");
       btn.addEventListener("click", function () {
         select(seat.district, true);
       });
@@ -349,6 +350,10 @@
       els.detail.hidden = true;
       return;
     }
+    els.list.querySelectorAll("button.historic-winner-btn").forEach(function (btn) {
+      if (btn.dataset.name === name) btn.setAttribute("aria-current", "true");
+      else btn.removeAttribute("aria-current");
+    });
     if (boundaries) {
       els.svg.querySelectorAll("path.historic-seat").forEach(function (p) {
         p.classList.toggle("is-selected", p.dataset.name === name);
@@ -394,7 +399,11 @@
         var w = b[2] - b[0], h = b[3] - b[1];
         setViewBox([b[0] - w * 0.4, b[1] - h * 0.4, w * 1.8, h * 1.8]);
       }
-      els.mapSection.scrollIntoView({ block: "nearest" });
+    }
+    if (fromList) {
+      setStatus("Showing " + name + ".");
+      els.detail.scrollIntoView({ block: "nearest" });
+      els.detail.focus({ preventScroll: true });
     }
   }
 
@@ -439,6 +448,7 @@
     setStatus("Loading historic results…");
     boundaries = null;
     byArea = {};
+    selected = null;
     els.detail.hidden = true;
     els.detail.replaceChildren();
     els.mapSection.hidden = true;
