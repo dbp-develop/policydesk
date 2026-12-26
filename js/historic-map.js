@@ -517,8 +517,17 @@
       });
     }).catch(function (err) {
       if (seq !== loadSeq) return;
-      els.title.textContent = entry.title;
-      els.lede.textContent = "These results could not be loaded. The winners list is left blank.";
+      els.title.textContent = (results && results.title) || entry.title;
+      if (results) {
+        var lede = "Election day " + results.election_date + ".";
+        if (results.election_date_note) lede += " " + results.election_date_note;
+        lede += " The map could not be loaded. The winners list is shown.";
+        els.lede.textContent = lede;
+        els.mapSection.hidden = true;
+        els.svg.replaceChildren(els.svgTitle);
+      } else {
+        els.lede.textContent = "These results could not be loaded. The winners list is left blank.";
+      }
       setStatus(String(err.message || err));
     });
   }
