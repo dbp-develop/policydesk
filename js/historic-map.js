@@ -271,6 +271,10 @@
   }
 
   function renderList() {
+    if (!results || !results.seats) {
+      els.list.replaceChildren();
+      return;
+    }
     var party = els.filter.value;
     var frag = document.createDocumentFragment();
     results.seats.forEach(function (seat) {
@@ -334,7 +338,7 @@
   function applyFilter() {
     var party = els.filter.value;
     renderList();
-    if (!boundaries) return;
+    if (!results || !boundaries) return;
     els.svg.querySelectorAll("path.historic-seat").forEach(function (p) {
       var seat = byArea[p.dataset.name];
       var match = seatMatches(seat || { winners: [] }, party);
@@ -344,12 +348,13 @@
   }
 
   function select(name, fromList) {
-    selected = name;
     var seat = byArea[name];
     if (!seat) {
+      selected = null;
       els.detail.hidden = true;
       return;
     }
+    selected = name;
     els.list.querySelectorAll("button.historic-winner-btn").forEach(function (btn) {
       if (btn.dataset.name === name) btn.setAttribute("aria-current", "true");
       else btn.removeAttribute("aria-current");
@@ -437,6 +442,27 @@
 
   var loadSeq = 0;
 
+  function clearShownElection() {
+    results = null;
+    boundaries = null;
+    byArea = {};
+    patternForParty = {};
+    selected = null;
+    els.detail.hidden = true;
+    els.detail.replaceChildren();
+    els.list.replaceChildren();
+    els.legend.replaceChildren();
+    els.filter.replaceChildren();
+    var all = document.createElement("option");
+    all.value = "";
+    all.textContent = "All parties";
+    els.filter.appendChild(all);
+    els.filter.disabled = true;
+    els.mapSection.hidden = true;
+    els.svg.replaceChildren(els.svgTitle);
+    els.credit.replaceChildren();
+  }
+
   function showElection() {
     var id = els.election.value;
     var entry = catalog.elections.find(function (row) { return row.id === id; });
@@ -446,13 +472,7 @@
     }
     var seq = ++loadSeq;
     setStatus("Loading historic results…");
-    boundaries = null;
-    byArea = {};
-    selected = null;
-    els.detail.hidden = true;
-    els.detail.replaceChildren();
-    els.mapSection.hidden = true;
-    els.svg.replaceChildren(els.svgTitle);
+    clearShownElection();
     fetch(entry.file).then(function (r) {
       if (!r.ok) throw new Error("Could not load " + entry.file);
       return r.json();
@@ -472,6 +492,7 @@
       renderLegend();
       renderList();
       renderCredit();
+      els.filter.disabled = false;
       if (!(doc.boundaries && doc.boundaries.file)) {
         els.mapSection.hidden = true;
         els.svg.replaceChildren(els.svgTitle);
