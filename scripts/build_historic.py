@@ -247,15 +247,24 @@ def parse_vec_region(page: str, url: str) -> dict:
     )
     if len(found) != 5:
         fail(f"VEC region page {url} listed {len(found)} elected members, expected 5")
+    prefs = parse_pref_table(page, "1st pref. votes")
+    dist = parse_pref_table(page, "Votes after distribution")
+    if "First preference results" in page and not prefs:
+        fail(f"VEC region page printed first preferences that could not be read: {url}")
     winners = []
     for order, name, party in found:
+        published = textify(name)
+        if prefs and published not in prefs:
+            fail(f"VEC region page {url} has no first-preference total for {published}")
         winners.append(
             winner(
-                textify(name),
+                published,
                 textify(party) or None,
                 "Victorian Electoral Commission",
                 url,
                 order=int(order),
+                first_preference_votes=prefs.get(published),
+                votes_after_distribution=dist.get(published),
             )
         )
     if not region:

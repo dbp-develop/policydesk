@@ -205,6 +205,11 @@ def check_new(entry: dict) -> None:
                 fail(f"{entry['id']} party_abbr must stay null unless the source published one")
             for vote_key in ("first_preference_votes", "votes_after_distribution", "margin"):
                 check_vote(winner[vote_key], f"{entry['id']} {seat['district']} {vote_key}")
+            if entry["id"] == "vic-lc-2026" and not isinstance(winner["first_preference_votes"], int):
+                fail(
+                    f"{entry['id']} {seat['district']} {winner['elected_name_as_published']} "
+                    "is missing the first-preference total printed on the VEC region page"
+                )
             party = winner.get("party") or "Party not published"
             counts[party] = counts.get(party, 0) + 1
             winners_n += 1
