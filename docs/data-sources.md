@@ -1274,3 +1274,216 @@ Hatch patterns and text party abbreviations only — **no party colour fills**. 
 | `scripts/build_historic_vic_2022.py` | Fetch VEC HTML or `--from-dir`; rebuild JSON |
 | `scripts/validate_historic.py` | Names match boundaries; sources present; expected counts |
 | `historic.html` / `js/historic-map.js` | Dedicated pilot page (keeps index free of this UI) |
+
+---
+
+# Data sources — Election history (past results)
+
+**Date checked:** 2026-12-26  
+**Checker User-Agent:** `Mozilla/5.0 (compatible; PolicyDeskAU/1.0; +https://policydesk.au) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36`  
+**Scope:** official electoral-commission past results for every parliament already on the site. Facts only. Unknown stays null. A map is attached only when this repository already holds boundaries for that election and the boundary licence allows reuse.
+
+This section was written before any new historic result file was committed. The Stage 19 Victoria 2022 file above is unchanged.
+
+## What this run stores
+
+| Election | Stored | Why |
+|----------|--------|-----|
+| Victoria Legislative Assembly 2022 | Yes (existing pilot) | VEC pages, CC BY 4.0 |
+| Victoria Legislative Assembly 2026 | Yes | VEC district pages, Declared / Final 88/88, last updated Friday, 18 December 2026 16:49:53 |
+| Victoria Legislative Council 2026 | Yes | VEC region pages, 8 regions, 5 elected members each |
+| South Australia House of Assembly 2026 | Yes | ECSA results-display API, election status final |
+| South Australia Legislative Council 2026 | Yes | ECSA Statement of Results Report PDF |
+| Tasmania House of Assembly 2025 | Yes | TEC “Candidates elected” page, marked Final |
+
+Everything else listed below was left blank. Gaps are also listed in `data/historic/catalog.json`.
+
+## Victoria — Victorian Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| Past results index | https://www.vec.vic.gov.au/results/state-election-results |
+| 2026 district results | https://www.vec.vic.gov.au/results/2026-results/district-election-page |
+| 2026 region results | https://www.vec.vic.gov.au/results/2026-results/region-election-page |
+| Election day page | https://www.vec.vic.gov.au/voting/2026-state-election |
+| Older result indexes linked from the VEC results index | 2018, 2014, 2010, 2006 |
+| Licence page | https://www.vec.vic.gov.au/legal |
+| Fetch | District and region pages returned HTTP 200 |
+
+**Licence (quote from https://www.vec.vic.gov.au/legal):**
+
+> All material provided on this website is provided under a Creative Commons Attribution 4.0 international license, with the exception of: any images, photographs, videos or branding, including the VEC logo, and content supplied by third parties.
+
+**Attribution:** © Victorian Electoral Commission
+
+**2026 facts stored:** elected name and party as published on each district or region page. First-preference votes and votes after distribution are stored only when that page prints them for the elected candidate. A margin is stored only if the page publishes a margin. The 2026 election-day page says “Election day: Saturday 28 November”. The year is not printed in that sentence; the page title and the 2026 results path are the year source, so the stored election date is 2026-11-28.
+
+**Map:** `data/boundaries/vic_districts.json` and `vic_regions.json` describe the 2020-21 redivision, in effect from 1 November 2022, and the 2022 dataset note says those Assembly boundaries applied at the 2022 election. No fetched VEC page in this run said the same polygons applied at the 2026 election. 2026 is list only.
+
+**Left blank:** 2018, 2014, 2010, 2006, and earlier Victorian elections. The VEC index links those years. Per-district winner pages were not parsed in this run. The VEC results index does not publish a first-election year, so none is stored.
+
+## Federal — Australian Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| Federal elections index | https://www.aec.gov.au/Elections/federal_elections/ |
+| Copyright | https://www.aec.gov.au/footer/Copyright.htm |
+| Tally Room members elected (2025) | https://results.aec.gov.au/31496/Website/HouseMembersElected-31496.htm |
+| Fetch on 2026-12-26 | `results.aec.gov.au` redirected to the AEC homepage. The homepage said some online services were taken offline over Christmas and New Year, with other services due to resume on 4 January 2027. |
+
+**Licence (quote from https://www.aec.gov.au/footer/Copyright.htm):**
+
+> Unless otherwise noted, the AEC has applied the Creative Commons Attribution 4.0 International Licence (Licence) to all material on this website with the exception of: the Commonwealth Coat of Arms; AEC's logos; AEC's maps; and content supplied by third parties.
+
+**Attribution (as printed on that page):** © Commonwealth of Australia 2017
+
+The federal elections index lists elections from 1996 to 2025 and links “Election dates 1901 – present”. Those pages were not used as winner lists. AEC statistics zips for 1993–1998 and 2001 were downloaded; a members-elected table was not identified in this run. Federal House and Senate winners are blank. Current `federal_divisions.json` is the March 2025 national file; it is not attached to a historic result until an official elected-member list is stored.
+
+## New South Wales — NSW Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| Past results | https://elections.nsw.gov.au/elections/past-results |
+| Detailed results host | https://results.elections.nsw.gov.au/ |
+| Maintenance notice | https://elections.nsw.gov.au/service-maintenance-schedule |
+| Copyright | https://elections.nsw.gov.au/copyright |
+| Fetch on 2026-12-26 | Past-results and results hosts showed the maintenance notice. |
+
+**Maintenance (quote):**
+
+> 5pm 24 December 2026 – 9am 4 January 2027. … some services are unavailable during public holidays and weekends.
+
+**Licence (quote from https://elections.nsw.gov.au/copyright):**
+
+> This website is licensed under the Creative Commons Attribution 4.0 License (CCA License), except as noted below. This CCA License enables a person to copy, distribute and adapt the Material for any purpose on the condition that it is appropriately attributed to the NSW Electoral Commission by including the copyright notice ‘© State of New South Wales through the NSW Electoral Commission’ on all uses.
+
+NSW Legislative Assembly and Legislative Council winners are blank because the detailed results service was unavailable. No saved NSW elected-member file was held. `nsw_districts.json` is the 2021 redistribution (EFF_START 2023-03-25) and is not attached to a blank result.
+
+## Queensland — Electoral Commission of Queensland
+
+| Field | Value |
+|-------|--------|
+| Past results portal | https://results.ecq.qld.gov.au/elections/index.html |
+| 2020 and 2024 result data | https://resultsdata.elections.qld.gov.au/elections.json |
+| 2017 / 2015 / 2012 summaries | `https://results.ecq.qld.gov.au/elections/state/State{year}/results/summary.html` |
+| Disclaimer | https://www.ecq.qld.gov.au/disclaimer |
+| Fetch | Results hosts returned HTTP 200 with the Chrome-compatible User-Agent. `ecq.qld.gov.au` returned HTTP 403 to that User-Agent. The disclaimer text was read from the official disclaimer URL. |
+
+The results index lists Queensland state general elections for 2004, 2006, 2009, 2012, 2015 and 2017. The 2020 and 2024 general elections are listed in the official elections index JSON. Summary and XML result files include declared candidates.
+
+**Copyright (quote from https://www.ecq.qld.gov.au/disclaimer):**
+
+> Copyright © 2026 Electoral Commission of Queensland. All rights reserved.
+
+Some ECQ election reports are published under CC BY 4.0. Those report PDFs were not downloaded in this run (`ecq.qld.gov.au` returned HTTP 403 to the script User-Agent). Queensland winners are blank. The results-site copyright line that was fetched says © Electoral Commission Queensland and does not grant a reuse licence. `qld_districts.json` is the 2017 redistribution and is not attached while winner files are blank.
+
+## Western Australia — Western Australian Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| Past state elections | https://www.elections.wa.gov.au/elections/state/past-elections |
+| Results API index | https://eis.waec.wa.gov.au/api/sgElections |
+| Elected members example | https://eis.waec.wa.gov.au/api/sgElections/sg2025/LAElectedMembers |
+| Copyright | https://www.elections.wa.gov.au/copyright |
+| Fetch | Past-elections page and API returned HTTP 200 |
+
+The past-elections page lists state general elections from 1993 to 2021. The API index lists state general elections for 1996, 2001, 2005, 2008, 2013, 2017, 2021 and 2025, with `APPOINTMENT_STATUS` “Elected”. 1993 is on the past-elections page and was not in the API list.
+
+**Copyright (quote from https://www.elections.wa.gov.au/copyright):**
+
+> Apart from any fair dealing for the purposes of private study, research, criticism or review, as permitted under the provisions of the Copyright Act 1968, no part may be reproduced or re-used for any purposes whatsoever without the prior written permission of the Electoral Commissioner.
+
+WA winners are blank. The official pages were readable, and the copyright page does not permit reuse without written permission. `wa_districts.json` is the 2025 election boundary file and is not attached.
+
+## South Australia — Electoral Commission of South Australia
+
+| Field | Value |
+|-------|--------|
+| Past parliamentary elections | https://www.ecsa.sa.gov.au/elections/past-state-election-results |
+| Results site | https://result.ecsa.sa.gov.au/ |
+| Election dates API | https://apim-ecsa-production.azure-api.net/results-display/ElectionDates |
+| House of Assembly static / change | `…/HAStatic/2026-03-21` and `…/HAChange/2026-03-21/0` |
+| Legislative Council statement | https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf |
+| Copyright | https://www.ecsa.sa.gov.au/copyright |
+| Fetch | Past-results page, API, and Council PDF returned HTTP 200 |
+
+The results API lists State General Election 2026 (2026-03-21, final) and State General Election 2022 (2022-03-19, final), plus later by-elections. The past-elections page also links 2018 and earlier results, and Dean Jaensch PDFs titled as a history of South Australian elections 1857–2006. Those Jaensch PDFs are third-party author material. They were not used.
+
+**Licence (quote from https://www.ecsa.sa.gov.au/copyright):**
+
+> With the exception of the Piping Shrike emblem, images, and other material or devices protected by a trademark and subject to review by the Government of South Australia at all times, the content of this website is licensed under the Creative Commons Australia Attribution 3.0 Licence. The Government of South Australia requests attribution as 'Government of South Australia 2011'.
+
+**2026 House of Assembly facts stored:** district, elected candidate where the final distribution marks `isElected`, and party name from the matching official candidate record. First-preference votes are the `FirstPreference` round `progressiveTotal` for that elected candidate. Final two-candidate totals are the last distribution `progressiveTotal`. Ordinary plus declaration votes alone are not used, because they omit absent votes. Margin is null because the API does not publish a margin field. District names matched `data/boundaries/sa_districts.json` (EFF_START 20260321, in force from the 2026 state general election), so the 2026 House map is attached.
+
+**2026 Legislative Council facts stored:** order elected, candidate name, and group name from the Statement of Results Report. The report does not give each elected candidate’s vote total, so votes and margin are null. The Council is statewide, so the list is shown without a district map.
+
+**Left blank:** 2022 House of Assembly, because the 2022 change file did not include a final distribution with an elected flag. 2022 Council, 2018 and earlier, and the Jaensch histories.
+
+## Tasmania — Tasmanian Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| House of Assembly elections | https://www.tec.tas.gov.au/house-of-assembly/index.html |
+| 2025 candidates elected | https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html |
+| Legislative Council history | https://www.tec.tas.gov.au/legislative-council/LCHistory/index.html |
+| Copyright | https://www.tec.tas.gov.au/info/Copyright.html |
+| Fetch | Those TEC pages returned HTTP 200 |
+
+The House of Assembly page says the 2025 general election was held on Saturday 19 July 2025, and that the five divisions are Bass, Braddon, Clark, Franklin and Lyons, with seven members elected in each. The candidates-elected page says elected candidates are listed in order of election, and marks the list Final as at 12:10 pm Saturday 2 August 2025. The same House page links archived elections for 2024, 2021, 2018 and 2014, and parliamentary election reports “since 1909”.
+
+**Licence (quote from https://www.tec.tas.gov.au/info/Copyright.html):**
+
+> Unless otherwise noted, the TEC has applied the Creative Commons Attribution 4.0 International Licence to all material on this website with the exception of: TEC logos, and content supplied by a third party.
+
+**Attribution (as printed on that page):** © Tasmanian Electoral Commission
+
+**2025 facts stored:** division, elected name, and party as published. The page does not print each elected candidate’s vote total, so votes and margin are null. Division names matched `data/boundaries/tas_districts.json` (Assembly boundaries aligned from 2018). The map shows the five divisions. A division can have members from more than one party, so the map does not paint a single party pattern.
+
+**Left blank:** earlier House elections, recounts, and Legislative Council periodic elections. Council history pages were identified and not parsed into winner files in this run.
+
+## Australian Capital Territory — Elections ACT
+
+| Field | Value |
+|-------|--------|
+| Previous Assembly elections | https://www.elections.act.gov.au/elections/previous-assembly-elections |
+| 2024 elected candidates | https://www.elections.act.gov.au/elections/previous-assembly-elections/2024-election/2020-list-of-elected-candidates |
+| Copyright | https://www.elections.act.gov.au/about-the-commission/copyright |
+| Fetch | Unattended script requests received a Cloudflare challenge. The previous-elections list and copyright text were read from the official URLs. No raw elected-candidate HTML file was saved. |
+
+The previous-elections page lists Assembly elections from 1989 to 2024.
+
+**Copyright (quote from the Elections ACT copyright page):**
+
+> You may download, display, print, copy and distribute any material on this website, in unaltered form only unless otherwise specified, for your personal use, educational use or for non-commercial use within your organisation provided the copyright to such material is attributed to the ACT Electoral Commission. Except as permitted above you must not copy, adapt, publish, distribute or commercialise any material contained on this site without the permission of the ACT Electoral Commission.
+
+ACT winners are blank. Script fetch was blocked, a saved official result file was not held, and the copyright page requires permission for publication beyond the uses it lists. `act_districts.json` is the 2024 election boundary file and is not attached.
+
+## Northern Territory — Northern Territory Electoral Commission
+
+| Field | Value |
+|-------|--------|
+| Past elections | https://ntec.nt.gov.au/elections/past-elections |
+| 2024 results | https://ntec.nt.gov.au/elections/past-elections/legislative-assembly/2024-territory-election/results |
+| Copyright URL tried | https://ntec.nt.gov.au/copyright |
+| Fetch | Script requests to `ntec.nt.gov.au` returned HTTP 403. The copyright URL returned 404. No saved official result HTML was held. |
+
+A division page can state that a named candidate was elected. Winners were not inferred from vote tables. NT winners are blank because unattended fetch was blocked and no official source file was saved. `nt_districts.json` is the 2024 election boundary file and is not attached.
+
+## Boundaries and maps
+
+Maps reuse boundary files already in `data/boundaries/`. No new historic boundary vintage was downloaded. A map is shown only when the election file names a boundary file and every result area matches a boundary name. Statewide upper houses are list only.
+
+## Build outputs
+
+| File | Role |
+|------|------|
+| `data/historic/catalog.json` | Elections on the historic page, plus gaps left blank |
+| `data/historic/vic_la_2022.json` | Existing Victoria Assembly 2022 pilot |
+| `data/historic/vic_la_2026.json` | Victoria Assembly 2026 |
+| `data/historic/vic_lc_2026.json` | Victoria Council 2026 |
+| `data/historic/sa_ha_2026.json` | South Australia House of Assembly 2026 |
+| `data/historic/sa_lc_2026.json` | South Australia Legislative Council 2026 |
+| `data/historic/tas_ha_2025.json` | Tasmania House of Assembly 2025 |
+| `scripts/build_historic.py` | Fetch official sources or rebuild from `--from-dir` |
+| `scripts/validate_historic.py` | Pilot checks, plus source fields, null votes, and map-name match |
+| `historic.html` / `js/historic-map.js` | Parliament, house, and election pickers; list always; map only when boundaries are present |

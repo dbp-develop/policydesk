@@ -1,0 +1,153 @@
+{
+  "parliament": "sa",
+  "chamber": "Legislative Council",
+  "chamber_id": "lc",
+  "title": "South Australia Legislative Council — 2026 state election",
+  "election_date": "2026-03-21",
+  "election_date_note": "ElectionDates lists the State General Election on 2026-03-21. The Council statement of results is dated Mon, 4 May 2026.",
+  "fetched_at": "2026-12-26T02:37:05Z",
+  "source": "Electoral Commission of South Australia",
+  "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf",
+  "results_index_url": "https://www.ecsa.sa.gov.au/elections/past-state-election-results",
+  "licence": "CC BY 3.0 AU",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0/au/",
+  "licence_page_url": "https://www.ecsa.sa.gov.au/copyright",
+  "credit": "Government of South Australia 2011",
+  "boundaries": null,
+  "boundaries_note": "List only. The Legislative Council is elected statewide.",
+  "map_style_note": "Where a map is shown it uses hatch patterns and text labels only — no party colour fills.",
+  "seat_counts": {
+    "AUSTRALIAN LABOR PARTY": 5,
+    "PAULINE HANSON'S ONE NATION": 3,
+    "LIBERAL PARTY": 2,
+    "THE GREENS": 1
+  },
+  "seats": [
+    {
+      "district": "South Australia",
+      "winners": [
+        {
+          "elected_name_as_published": "Emily BOURKE",
+          "party": "AUSTRALIAN LABOR PARTY",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Cory BERNARDI",
+          "party": "PAULINE HANSON'S ONE NATION",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Ben HOOD",
+          "party": "LIBERAL PARTY",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Melanie SELWOOD",
+          "party": "THE GREENS",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Mira EL DANNAWI",
+          "party": "AUSTRALIAN LABOR PARTY",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Carlos QUAREMBA",
+          "party": "PAULINE HANSON'S ONE NATION",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Heidi GIROLAMO",
+          "party": "LIBERAL PARTY",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Justin HANSON",
+          "party": "AUSTRALIAN LABOR PARTY",
+          "party_abbr": null,
+          "order_elected": 8,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Hilton GUMBYS",
+          "party": "AUSTRALIAN LABOR PARTY",
+          "party_abbr": null,
+          "order_elected": 9,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Rebecca HEWETT",
+          "party": "PAULINE HANSON'S ONE NATION",
+          "party_abbr": null,
+          "order_elected": 10,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        },
+        {
+          "elected_name_as_published": "Clare SCRIVEN",
+          "party": "AUSTRALIAN LABOR PARTY",
+          "party_abbr": null,
+          "order_elected": 11,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+        }
+      ]
+    }
+  ]
+}

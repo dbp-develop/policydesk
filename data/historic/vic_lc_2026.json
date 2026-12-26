@@ -1,0 +1,508 @@
+{
+  "parliament": "vic",
+  "chamber": "Legislative Council",
+  "chamber_id": "lc",
+  "title": "Victoria Legislative Council — 2026 state election",
+  "election_date": "2026-11-28",
+  "election_date_note": "VEC election page: “Election day: Saturday 28 November”. The year is taken from the 2026 results pages.",
+  "fetched_at": "2026-12-26T02:48:17Z",
+  "source": "Victorian Electoral Commission",
+  "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+  "results_index_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licence_page_url": "https://www.vec.vic.gov.au/legal",
+  "credit": "© Victorian Electoral Commission",
+  "boundaries": null,
+  "boundaries_note": "List only. The stored Council boundary file is the 2022 map. No VEC page fetched for this build said those polygons applied in 2026.",
+  "map_style_note": "Where a map is shown it uses hatch patterns and text labels only — no party colour fills.",
+  "seat_counts": {
+    "Liberal": 14,
+    "One Nation Victoria": 9,
+    "The Greens": 9,
+    "Australian Labor Party": 6,
+    "The Nationals": 2
+  },
+  "seats": [
+    {
+      "district": "Eastern Victoria",
+      "winners": [
+        {
+          "elected_name_as_published": "HEATH, Renee",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 182031,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "ESLER, Clay",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 157775,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "BATH, Melina",
+          "party": "The Nationals",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 1249,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "DAVISON, Neil",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 728,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "MORGAN, Mat",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 58472,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "North-Eastern Metropolitan",
+      "winners": [
+        {
+          "elected_name_as_published": "WELCH, Richard",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 203779,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "BATCHELOR, Ryan",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 91952,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "DIAMANTE, Deirdre",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 709,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "PUGLIELLI, Aiv",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 75057,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "ADAMS, Natalie",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 77645,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "Northern Metropolitan",
+      "winners": [
+        {
+          "elected_name_as_published": "MULHOLLAND, Evan",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 123647,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "GRAY-BARBERIO, Anasina",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 121557,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "WATT, Sheena",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 94938,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "NICHOLSON, Mark",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 74299,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "DRUMMOND, Sam",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 1611,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "Northern Victoria",
+      "winners": [
+        {
+          "elected_name_as_published": "BROOKS, Steve",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 162548,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "TYRRELL, Rikkie-Lee",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 158365,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "BROAD, Gaelle",
+          "party": "The Nationals",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 1486,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "THOMAS, Athol",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 372,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "SINCLAIR, Cate",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 49099,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "South-Eastern Metropolitan",
+      "winners": [
+        {
+          "elected_name_as_published": "PEASE, Phillip",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 173932,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "TARLAMIS, Lee",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 113755,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "HARKIN, Colleen",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 109978,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "HERMANS, Ann-Marie",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 1495,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "KIRWAN, Matthew",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 67124,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "Southern Metropolitan",
+      "winners": [
+        {
+          "elected_name_as_published": "DAVIS, David",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 237030,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "COPSEY, Katherine",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 89519,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "CROZIER, Georgie",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 1953,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "BERGER, John",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 78207,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "BOFFA, Xavier",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 540,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "Western Metropolitan",
+      "winners": [
+        {
+          "elected_name_as_published": "CAMPBELL, Roshena",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 154068,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "BLANDTHORN, Lizzie",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 106652,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "LOPEZ, Fiona",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 106183,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "LUU, Trung",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 1241,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+        },
+        {
+          "elected_name_as_published": "HENDERSON, Brittney",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 67433,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results"
+        }
+      ]
+    },
+    {
+      "district": "Western Victoria",
+      "winners": [
+        {
+          "elected_name_as_published": "MCARTHUR, Bev",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": 169070,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "BURSON, Chris",
+          "party": "One Nation Victoria",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": 140481,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "MAXFIELD, Kate",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": 87349,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "MANSFIELD, Sarah",
+          "party": "The Greens",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": 81533,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        },
+        {
+          "elected_name_as_published": "WATT, Graham",
+          "party": "Liberal",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": 401,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Victorian Electoral Commission",
+          "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
+        }
+      ]
+    }
+  ]
+}

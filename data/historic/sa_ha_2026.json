@@ -1,0 +1,787 @@
+{
+  "parliament": "sa",
+  "chamber": "House of Assembly",
+  "chamber_id": "ha",
+  "title": "South Australia House of Assembly — 2026 state election",
+  "election_date": "2026-03-21",
+  "fetched_at": "2026-12-26T03:05:47Z",
+  "source": "Electoral Commission of South Australia",
+  "source_url": "https://result.ecsa.sa.gov.au/",
+  "results_index_url": "https://apim-ecsa-production.azure-api.net/results-display/ElectionDates",
+  "licence": "CC BY 3.0 AU",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0/au/",
+  "licence_page_url": "https://www.ecsa.sa.gov.au/copyright",
+  "credit": "Government of South Australia 2011",
+  "boundaries": {
+    "file": "data/boundaries/sa_districts.json",
+    "boundary_version": "SA electoral redistribution (EFF_START 20260321); in force from the 2026 state general election",
+    "source": "Geoscape Australia / Commonwealth of Australia (data.gov.au)",
+    "dataset": "SA State Electoral Boundaries — Geoscape Administrative Boundaries (GDA2020, EFF_START 20260321)",
+    "dataset_url": "https://data.gov.au/data/dataset/sa-state-electoral-boundaries",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "This product (The Policy Desk AU map) incorporates or was developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence (CC BY 4.0). Simplified by The Policy Desk AU. South Australia House of Assembly districts and Legislative Council statewide boundary from the Geoscape GDA2020 release (EFF_START 20260321; in force from the 2026 state election).",
+    "note": "Boundary file records EFF_START 20260321, in force from the 2026 state general election. District names matched the 2026 results."
+  },
+  "map_style_note": "Where a map is shown it uses hatch patterns and text labels only — no party colour fills.",
+  "seat_counts": {
+    "Australian Labor Party": 34,
+    "Liberal Party": 5,
+    "Independent": 4,
+    "Pauline Hanson's One Nation": 4
+  },
+  "seats": [
+    {
+      "district": "Adelaide",
+      "winners": [
+        {
+          "elected_name_as_published": "HOOD, Lucy",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10189,
+          "votes_after_distribution": 16307,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Badcoe",
+      "winners": [
+        {
+          "elected_name_as_published": "STINSON, Jayne",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11508,
+          "votes_after_distribution": 16700,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Black",
+      "winners": [
+        {
+          "elected_name_as_published": "DIGHTON, Alex",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10286,
+          "votes_after_distribution": 15647,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Bragg",
+      "winners": [
+        {
+          "elected_name_as_published": "BATTY, Jack",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11684,
+          "votes_after_distribution": 14145,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Chaffey",
+      "winners": [
+        {
+          "elected_name_as_published": "WHETSTONE, Tim",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 7839,
+          "votes_after_distribution": 12392,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Cheltenham",
+      "winners": [
+        {
+          "elected_name_as_published": "SZAKACS, Joe",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11434,
+          "votes_after_distribution": 16028,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Colton",
+      "winners": [
+        {
+          "elected_name_as_published": "BOLKUS, Aria",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10988,
+          "votes_after_distribution": 14869,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Croydon",
+      "winners": [
+        {
+          "elected_name_as_published": "MALINAUSKAS, Peter",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 12774,
+          "votes_after_distribution": 17067,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Davenport",
+      "winners": [
+        {
+          "elected_name_as_published": "THOMPSON, Erin",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11829,
+          "votes_after_distribution": 16171,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Dunstan",
+      "winners": [
+        {
+          "elected_name_as_published": "O'HANLON, Cressida",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8824,
+          "votes_after_distribution": 13532,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Elder",
+      "winners": [
+        {
+          "elected_name_as_published": "CLANCY, Nadia",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 12364,
+          "votes_after_distribution": 17032,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Elizabeth",
+      "winners": [
+        {
+          "elected_name_as_published": "SHAW, Ella",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8506,
+          "votes_after_distribution": 11607,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Enfield",
+      "winners": [
+        {
+          "elected_name_as_published": "BEN, Lawrence",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10792,
+          "votes_after_distribution": 16184,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Finniss",
+      "winners": [
+        {
+          "elected_name_as_published": "NICHOLSON, Lou",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 4617,
+          "votes_after_distribution": 14102,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Flinders",
+      "winners": [
+        {
+          "elected_name_as_published": "TELFER, Sam",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 7232,
+          "votes_after_distribution": 12762,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Florey",
+      "winners": [
+        {
+          "elected_name_as_published": "BROWN, Michael",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10376,
+          "votes_after_distribution": 14505,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Gibson",
+      "winners": [
+        {
+          "elected_name_as_published": "ANDREWS, Sarah",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11335,
+          "votes_after_distribution": 15706,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Giles",
+      "winners": [
+        {
+          "elected_name_as_published": "HUGHES, Eddie",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10450,
+          "votes_after_distribution": 12547,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Hammond",
+      "winners": [
+        {
+          "elected_name_as_published": "ROYLANCE, Robert",
+          "party": "Pauline Hanson's One Nation",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 6440,
+          "votes_after_distribution": 12913,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Hartley",
+      "winners": [
+        {
+          "elected_name_as_published": "ROBERTS, Jenn",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8374,
+          "votes_after_distribution": 12455,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Heysen",
+      "winners": [
+        {
+          "elected_name_as_published": "TEAGUE, Josh",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8697,
+          "votes_after_distribution": 13531,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Hurtle Vale",
+      "winners": [
+        {
+          "elected_name_as_published": "COOK, Nat",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11245,
+          "votes_after_distribution": 15181,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Kaurna",
+      "winners": [
+        {
+          "elected_name_as_published": "PICTON, Chris",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10935,
+          "votes_after_distribution": 15071,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Kavel",
+      "winners": [
+        {
+          "elected_name_as_published": "SCHULTZ, Matt",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 5227,
+          "votes_after_distribution": 15182,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "King",
+      "winners": [
+        {
+          "elected_name_as_published": "PEARCE, Rhiannon",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10901,
+          "votes_after_distribution": 14125,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Lee",
+      "winners": [
+        {
+          "elected_name_as_published": "WILKINS, David",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10072,
+          "votes_after_distribution": 13666,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Light",
+      "winners": [
+        {
+          "elected_name_as_published": "AGNESS, James",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8878,
+          "votes_after_distribution": 12445,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "MacKillop",
+      "winners": [
+        {
+          "elected_name_as_published": "VIRGO, Jason",
+          "party": "Pauline Hanson's One Nation",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8407,
+          "votes_after_distribution": 12123,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Mawson",
+      "winners": [
+        {
+          "elected_name_as_published": "MITTON, Jenni",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9394,
+          "votes_after_distribution": 14224,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Morialta",
+      "winners": [
+        {
+          "elected_name_as_published": "MAROZZI, Matthew",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9610,
+          "votes_after_distribution": 13846,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Morphett",
+      "winners": [
+        {
+          "elected_name_as_published": "PRIEST, Toby",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8052,
+          "votes_after_distribution": 11360,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Mount Gambier",
+      "winners": [
+        {
+          "elected_name_as_published": "FATCHEN, Travis",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 5979,
+          "votes_after_distribution": 13349,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Narungga",
+      "winners": [
+        {
+          "elected_name_as_published": "THOMAS, Chantelle",
+          "party": "Pauline Hanson's One Nation",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9044,
+          "votes_after_distribution": 12073,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Newland",
+      "winners": [
+        {
+          "elected_name_as_published": "SAVVAS, Olivia",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10927,
+          "votes_after_distribution": 14221,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Ngadjuri",
+      "winners": [
+        {
+          "elected_name_as_published": "PATON, David",
+          "party": "Pauline Hanson's One Nation",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8522,
+          "votes_after_distribution": 13944,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Playford",
+      "winners": [
+        {
+          "elected_name_as_published": "FULBROOK, John",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11209,
+          "votes_after_distribution": 14809,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Port Adelaide",
+      "winners": [
+        {
+          "elected_name_as_published": "RICH, Cheyne",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9312,
+          "votes_after_distribution": 15272,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Ramsay",
+      "winners": [
+        {
+          "elected_name_as_published": "BETTISON, Zoe",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10896,
+          "votes_after_distribution": 13996,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Reynell",
+      "winners": [
+        {
+          "elected_name_as_published": "HILDYARD, Katrine",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10279,
+          "votes_after_distribution": 14013,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Schubert",
+      "winners": [
+        {
+          "elected_name_as_published": "HURN, Ashton",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 12512,
+          "votes_after_distribution": 17946,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Stuart",
+      "winners": [
+        {
+          "elected_name_as_published": "BROCK, Geoff",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 8603,
+          "votes_after_distribution": 12757,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Taylor",
+      "winners": [
+        {
+          "elected_name_as_published": "CHAMPION, Nick",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9201,
+          "votes_after_distribution": 12577,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Torrens",
+      "winners": [
+        {
+          "elected_name_as_published": "SPENCER, Meagan",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 10294,
+          "votes_after_distribution": 15582,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Unley",
+      "winners": [
+        {
+          "elected_name_as_published": "ROLLS, Alice",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 9390,
+          "votes_after_distribution": 13905,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Waite",
+      "winners": [
+        {
+          "elected_name_as_published": "HUTCHESSON, Catherine",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 12742,
+          "votes_after_distribution": 18012,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "West Torrens",
+      "winners": [
+        {
+          "elected_name_as_published": "KOUTSANTONIS, Tom",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11802,
+          "votes_after_distribution": 16439,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    },
+    {
+      "district": "Wright",
+      "winners": [
+        {
+          "elected_name_as_published": "BOYER, Blair",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": null,
+          "first_preference_votes": 11939,
+          "votes_after_distribution": 15512,
+          "margin": null,
+          "source": "Electoral Commission of South Australia",
+          "source_url": "https://apim-ecsa-production.azure-api.net/results-display/HAChange/2026-03-21/0"
+        }
+      ]
+    }
+  ]
+}
