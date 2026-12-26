@@ -390,20 +390,20 @@ def build_sa(from_dir: Path | None, fetched_at: str) -> list[dict]:
                 break
         if not match:
             fail(f"SA elected name {elected_name!r} not in static candidates for {district}")
-        change_cand = None
-        for cand in dist.get("candidates") or []:
-            if cand.get("candidateId") == match.get("candidateId"):
-                change_cand = cand
-                break
-        # Change-file candidate ids can differ from the static file. Match by votes only
-        # when the static id is absent: use the elected distribution total, and look up
-        # first preferences by the published elected name on the change candidate rows
-        # only if a name is present. Otherwise leave first preferences null.
-        first_prefs = None
-        if change_cand and isinstance(change_cand.get("ordinaryVotes"), int) and isinstance(
-            change_cand.get("declarationVotes"), int
-        ):
-            first_prefs = change_cand["ordinaryVotes"] + change_cand["declarationVotes"]
+        # Candidate ids on the change-file ordinary rows differ from the
+        # distribution rows. The FirstPreference round publishes the elected
+        # candidate's first-preference total, including absent votes.
+        first_round = rounds[0]
+        if first_round.get("roundType") != "FirstPreference":
+            fail(f"SA district {district} first distribution round is not FirstPreference")
+        first_rows = [
+            c
+            for c in first_round.get("candidateResults") or []
+            if norm_person(c.get("candidateName") or "") == norm_person(elected_name)
+        ]
+        if len(first_rows) != 1 or not isinstance(first_rows[0].get("progressiveTotal"), int):
+            fail(f"SA district {district} has no FirstPreference total for {elected_name}")
+        first_prefs = first_rows[0]["progressiveTotal"]
         tcp = elected[0].get("progressiveTotal")
         if not isinstance(tcp, int):
             tcp = None

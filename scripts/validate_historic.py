@@ -210,6 +210,11 @@ def check_new(entry: dict) -> None:
                     f"{entry['id']} {seat['district']} {winner['elected_name_as_published']} "
                     "is missing the first-preference total printed on the VEC region page"
                 )
+            if entry["id"] == "sa-ha-2026" and not isinstance(winner["first_preference_votes"], int):
+                fail(
+                    f"{entry['id']} {seat['district']} is missing the FirstPreference total "
+                    "published by the ECSA results API"
+                )
             party = winner.get("party") or "Party not published"
             counts[party] = counts.get(party, 0) + 1
             winners_n += 1
