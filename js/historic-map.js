@@ -442,12 +442,14 @@
 
   var loadSeq = 0;
 
-  function clearShownElection() {
+  function clearShownElection(entry) {
     results = null;
     boundaries = null;
     byArea = {};
     patternForParty = {};
     selected = null;
+    els.title.textContent = (entry && entry.title) || "Choose an election";
+    els.lede.textContent = "Loading historic results…";
     els.detail.hidden = true;
     els.detail.replaceChildren();
     els.list.replaceChildren();
@@ -472,7 +474,7 @@
     }
     var seq = ++loadSeq;
     setStatus("Loading historic results…");
-    clearShownElection();
+    clearShownElection(entry);
     fetch(entry.file).then(function (r) {
       if (!r.ok) throw new Error("Could not load " + entry.file);
       return r.json();
@@ -515,6 +517,8 @@
       });
     }).catch(function (err) {
       if (seq !== loadSeq) return;
+      els.title.textContent = entry.title;
+      els.lede.textContent = "These results could not be loaded. The winners list is left blank.";
       setStatus(String(err.message || err));
     });
   }
