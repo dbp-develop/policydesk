@@ -1538,7 +1538,9 @@ a:hover { text-decoration-thickness: 2px; }
   background-image: repeating-linear-gradient(90deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
 }
 .historic-swatch[data-pattern="pat-e"] {
-  background-image: repeating-linear-gradient(0deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px),
+    repeating-linear-gradient(90deg, transparent, transparent 3px, var(--map-pattern-ink) 3px, var(--map-pattern-ink) 5px);
 }
 .historic-swatch[data-pattern="pat-f"] {
   background-image: radial-gradient(var(--map-pattern-ink) 1.4px, transparent 1.5px);

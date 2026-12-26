@@ -185,7 +185,7 @@
     hatch("pat-b", "M0 0 L140 140 M-40 100 L40 180 M100 -40 L180 40");
     hatch("pat-c", "M140 0 L0 140 M100 180 L180 100 M-40 40 L40 -40");
     hatch("pat-d", "M0 0 V140 M70 0 V140");
-    hatch("pat-e", "M0 70 H140 M0 0 H140");
+    hatch("pat-e", "M0 35 H140 M0 105 H140 M35 0 V140 M105 0 V140");
     var dots = document.createElementNS(SVG_NS, "pattern");
     dots.setAttribute("id", "pat-f");
     dots.setAttribute("patternUnits", "userSpaceOnUse");
@@ -279,7 +279,9 @@
       var btn = el("button", "seat-btn historic-winner-btn");
       btn.type = "button";
       btn.dataset.name = seat.district;
-      var lines = winnersOf(seat).map(function (winner) {
+      var lines = winnersOf(seat).filter(function (winner) {
+        return !party || partyKey(winner) === party;
+      }).map(function (winner) {
         var bit = winner.elected_name_as_published + " · " + partyLabel(winner);
         if (winner.first_preference_votes != null) {
           bit += " · first preferences " + winner.first_preference_votes;
@@ -424,6 +426,8 @@
     els.gaps.replaceChildren(frag);
   }
 
+  var loadSeq = 0;
+
   function showElection() {
     var id = els.election.value;
     var entry = catalog.elections.find(function (row) { return row.id === id; });
@@ -431,14 +435,19 @@
       setStatus("No stored election for that choice.");
       return;
     }
+    var seq = ++loadSeq;
     setStatus("Loading historic results…");
     boundaries = null;
     byArea = {};
     els.detail.hidden = true;
+    els.detail.replaceChildren();
+    els.mapSection.hidden = true;
+    els.svg.replaceChildren(els.svgTitle);
     fetch(entry.file).then(function (r) {
       if (!r.ok) throw new Error("Could not load " + entry.file);
       return r.json();
     }).then(function (doc) {
+      if (seq !== loadSeq) return null;
       results = doc;
       results.seats.forEach(function (s) { byArea[s.district] = s; });
       els.title.textContent = doc.title;
@@ -447,7 +456,7 @@
       if (doc.boundaries && doc.boundaries.file) {
         lede += " A map is shown because boundaries for this election are stored.";
       } else {
-        lede += " List only. " + (doc.boundaries_note || "No matching boundary file is stored for this election.");
+        lede += " " + (doc.boundaries_note || "List only. No matching boundary file is stored for this election.");
       }
       els.lede.textContent = lede;
       renderLegend();
@@ -463,6 +472,7 @@
         if (!r.ok) throw new Error("Could not load " + doc.boundaries.file);
         return r.json();
       }).then(function (geo) {
+        if (seq !== loadSeq) return;
         boundaries = geo;
         els.mapSection.hidden = false;
         els.svgTitle.textContent = doc.title + " winners";
@@ -473,6 +483,7 @@
         setStatus("");
       });
     }).catch(function (err) {
+      if (seq !== loadSeq) return;
       setStatus(String(err.message || err));
     });
   }
