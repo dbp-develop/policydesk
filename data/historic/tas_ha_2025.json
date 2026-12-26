@@ -1,0 +1,446 @@
+{
+  "parliament": "tas",
+  "chamber": "House of Assembly",
+  "chamber_id": "ha",
+  "title": "Tasmania House of Assembly — 2025 state election",
+  "election_date": "2025-07-19",
+  "fetched_at": "2026-12-26T02:37:05Z",
+  "source": "Tasmanian Electoral Commission",
+  "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html",
+  "results_index_url": "https://www.tec.tas.gov.au/house-of-assembly/index.html",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licence_page_url": "https://www.tec.tas.gov.au/info/Copyright.html",
+  "credit": "© Tasmanian Electoral Commission",
+  "boundaries": {
+    "file": "data/boundaries/tas_districts.json",
+    "boundary_version": "TEC / Geoscape FEB26 GDA2020; Assembly SECL_CODE=1 (EFF_START 2018-09-28); Council SECL_CODE=3 (2016–17 redistribution)",
+    "source": "Geoscape Australia / Commonwealth of Australia (data.gov.au)",
+    "dataset": "TAS State Electoral Boundaries — Geoscape Administrative Boundaries (GDA2020) (House of Assembly divisions)",
+    "dataset_url": "https://data.gov.au/data/dataset/tas-state-electoral-boundaries-geoscape-administrative-boundaries",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "This product (The Policy Desk AU map) incorporates or was developed using Administrative Boundaries © Geoscape Australia licensed by the Commonwealth of Australia under Creative Commons Attribution 4.0 International licence (CC BY 4.0). Simplified by The Policy Desk AU. Tasmania House of Assembly multi-member divisions and Legislative Council divisions from the FEB26 GDA2020 Geoscape release (TEC boundaries; Assembly aligned to Commonwealth divisions from 2018; Council from the 2016–17 redistribution).",
+    "note": "TEC House of Assembly page: the five divisions have the same boundaries as the Commonwealth divisions, with electoral names and boundaries updated 28 September 2018. The stored Assembly file is aligned from 2018. Division names matched."
+  },
+  "map_style_note": "Where a map is shown it uses hatch patterns and text labels only — no party colour fills.",
+  "seat_counts": {
+    "Liberal Party": 14,
+    "Australian Labor Party": 10,
+    "Independent": 5,
+    "Tasmanian Greens": 5,
+    "Shooters, Fishers, Farmers TAS": 1
+  },
+  "seats": [
+    {
+      "district": "Bass",
+      "winners": [
+        {
+          "elected_name_as_published": "ARCHER, Bridget",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "FINLAY, Janie",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "FERGUSON, Michael",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "ROSOL, Cecily",
+          "party": "Tasmanian Greens",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "FAIRS, Rob",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "RAZAY, George",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "GREENE, Jess",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        }
+      ]
+    },
+    {
+      "district": "Braddon",
+      "winners": [
+        {
+          "elected_name_as_published": "ROCKLIFF, Jeremy",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "PEARCE, Gavin",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "GARLAND, Craig",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "ELLIS, Felix",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "DOW, Anita",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "JAENSCH, Roger",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BROAD, Shane",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        }
+      ]
+    },
+    {
+      "district": "Clark",
+      "winners": [
+        {
+          "elected_name_as_published": "JOHNSTON, Kristie",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BAYLEY, Vica",
+          "party": "Tasmanian Greens",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "HADDAD, Ella",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "WILLIE, Josh",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BURNET, Helen",
+          "party": "Tasmanian Greens",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "VERMEY, Marcus",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "OGILVIE, Madeleine",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        }
+      ]
+    },
+    {
+      "district": "Franklin",
+      "winners": [
+        {
+          "elected_name_as_published": "GEORGE, Peter",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "ABETZ, Eric",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "WOODRUFF, Rosalie",
+          "party": "Tasmanian Greens",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "O'BYRNE, David",
+          "party": "Independent",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "WINTER, Dean",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "PETRUSMA, Jacquie",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BROWN, Meg",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        }
+      ]
+    },
+    {
+      "district": "Lyons",
+      "winners": [
+        {
+          "elected_name_as_published": "BARNETT, Guy",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 1,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "HOWLETT, Jane",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 2,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BADGER, Tabatha",
+          "party": "Tasmanian Greens",
+          "party_abbr": null,
+          "order_elected": 3,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "BUTLER, Jen",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 4,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "MITCHELL, Brian",
+          "party": "Australian Labor Party",
+          "party_abbr": null,
+          "order_elected": 5,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "SHELTON, Mark",
+          "party": "Liberal Party",
+          "party_abbr": null,
+          "order_elected": 6,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        },
+        {
+          "elected_name_as_published": "DI FALCO, Carlo",
+          "party": "Shooters, Fishers, Farmers TAS",
+          "party_abbr": null,
+          "order_elected": 7,
+          "first_preference_votes": null,
+          "votes_after_distribution": null,
+          "margin": null,
+          "source": "Tasmanian Electoral Commission",
+          "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+        }
+      ]
+    }
+  ]
+}

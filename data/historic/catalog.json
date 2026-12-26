@@ -1,0 +1,131 @@
+{
+  "title": "Election history catalogue",
+  "fetched_at": "2026-12-26T02:37:05Z",
+  "default_election": "vic-la-2022",
+  "note": "List every stored election. Show a map only when has_map is true. Gaps are blank on purpose.",
+  "elections": [
+    {
+      "id": "vic-la-2022",
+      "file": "data/historic/vic_la_2022.json",
+      "parliament": "vic",
+      "chamber": "Legislative Assembly",
+      "chamber_id": "la",
+      "title": "Victoria Legislative Assembly — 2022 state election",
+      "election_date": "2022-11-26",
+      "has_map": true,
+      "areas": 88,
+      "winners": 88,
+      "source": "Victorian Electoral Commission",
+      "source_url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results",
+      "model": "pilot"
+    },
+    {
+      "id": "vic-la-2026",
+      "file": "data/historic/vic_la_2026.json",
+      "parliament": "vic",
+      "chamber": "Legislative Assembly",
+      "chamber_id": "la",
+      "title": "Victoria Legislative Assembly — 2026 state election",
+      "election_date": "2026-11-28",
+      "has_map": false,
+      "areas": 88,
+      "winners": 88,
+      "source": "Victorian Electoral Commission",
+      "source_url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+    },
+    {
+      "id": "vic-lc-2026",
+      "file": "data/historic/vic_lc_2026.json",
+      "parliament": "vic",
+      "chamber": "Legislative Council",
+      "chamber_id": "lc",
+      "title": "Victoria Legislative Council — 2026 state election",
+      "election_date": "2026-11-28",
+      "has_map": false,
+      "areas": 8,
+      "winners": 40,
+      "source": "Victorian Electoral Commission",
+      "source_url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page"
+    },
+    {
+      "id": "sa-ha-2026",
+      "file": "data/historic/sa_ha_2026.json",
+      "parliament": "sa",
+      "chamber": "House of Assembly",
+      "chamber_id": "ha",
+      "title": "South Australia House of Assembly — 2026 state election",
+      "election_date": "2026-03-21",
+      "has_map": true,
+      "areas": 47,
+      "winners": 47,
+      "source": "Electoral Commission of South Australia",
+      "source_url": "https://result.ecsa.sa.gov.au/"
+    },
+    {
+      "id": "sa-lc-2026",
+      "file": "data/historic/sa_lc_2026.json",
+      "parliament": "sa",
+      "chamber": "Legislative Council",
+      "chamber_id": "lc",
+      "title": "South Australia Legislative Council — 2026 state election",
+      "election_date": "2026-03-21",
+      "has_map": false,
+      "areas": 1,
+      "winners": 11,
+      "source": "Electoral Commission of South Australia",
+      "source_url": "https://www.ecsa.sa.gov.au/images/2026SE/2026SE%20StatementResultReport.pdf"
+    },
+    {
+      "id": "tas-ha-2025",
+      "file": "data/historic/tas_ha_2025.json",
+      "parliament": "tas",
+      "chamber": "House of Assembly",
+      "chamber_id": "ha",
+      "title": "Tasmania House of Assembly — 2025 state election",
+      "election_date": "2025-07-19",
+      "has_map": true,
+      "areas": 5,
+      "winners": 35,
+      "source": "Tasmanian Electoral Commission",
+      "source_url": "https://www.tec.tas.gov.au/house-of-assembly/elections-2025/candidates-elected.html"
+    }
+  ],
+  "gaps": [
+    {
+      "parliament": "vic",
+      "gap": "Assembly and Council elections before 2022, and 2022 Council, were not parsed in this run."
+    },
+    {
+      "parliament": "federal",
+      "gap": "AEC Tally Room redirected to the AEC homepage during the holiday shutdown. No members-elected file was stored."
+    },
+    {
+      "parliament": "nsw",
+      "gap": "NSW Electoral Commission detailed results were unavailable from 5pm 24 December 2026 until 9am 4 January 2027."
+    },
+    {
+      "parliament": "qld",
+      "gap": "ECQ disclaimer says copyright is reserved. Results pages were readable, but winner files were not stored."
+    },
+    {
+      "parliament": "wa",
+      "gap": "WAEC copyright requires prior written permission to reproduce or re-use material. Winner files were not stored."
+    },
+    {
+      "parliament": "sa",
+      "gap": "2022 House results had no elected flag in the change file. Earlier elections, including the Jaensch histories, were not stored."
+    },
+    {
+      "parliament": "tas",
+      "gap": "House elections before 2025, recounts, and Legislative Council periodic elections were not stored."
+    },
+    {
+      "parliament": "act",
+      "gap": "Script fetch met a Cloudflare challenge, no official result file was saved, and Elections ACT requires permission for publication beyond the uses on its copyright page."
+    },
+    {
+      "parliament": "nt",
+      "gap": "Unattended fetch of ntec.nt.gov.au returned HTTP 403. No official result file was saved. Winners were not inferred from vote tables."
+    }
+  ]
+}
